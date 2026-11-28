@@ -10,7 +10,7 @@
       "duration_seconds": 2792.943
     }
   ],
-  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio.",
+  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio. Clear non-English terms are marked with Markdown italics; uncertain readings are unchanged.",
   "speaker_method": "Provisional Pyannote Community-1 speaker turns. Speaker clusters are left unidentified pending family review.",
   "segments": [
     {
@@ -5508,7 +5508,7 @@
     {
       "start": 1581.46,
       "end": 1585.18,
-      "text": "On the way, they met somebody, and they told him Mazel Tov.",
+      "text": "On the way, they met somebody, and they told him *Mazel Tov*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 1581.46,
@@ -6953,7 +6953,7 @@
     {
       "start": 2084.16,
       "end": 2091.16,
-      "text": "It was a life in Krasnobród. We lived near a shul.",
+      "text": "It was a life in Krasnobród. We lived near a *shul*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 2084.16,
@@ -6978,7 +6978,7 @@
     {
       "start": 2091.16,
       "end": 2096.16,
-      "text": "In one side was a shul and one side was a besmedarish.",
+      "text": "In one side was a *shul* and one side was a *besmedarish*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 2091.16,
@@ -6993,7 +6993,7 @@
     {
       "start": 2096.16,
       "end": 2098.16,
-      "text": "What's a besmedarish?",
+      "text": "What's a *besmedarish*?",
       "speaker": "Multiple speakers",
       "source_track": "R08",
       "source_start": 2096.16,
@@ -7008,7 +7008,7 @@
     {
       "start": 2098.16,
       "end": 2104.16,
-      "text": "A besmedarish is a shul is a besmedarish.",
+      "text": "A *besmedarish* is a *shul* is a *besmedarish*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 2098.16,
@@ -7023,7 +7023,7 @@
     {
       "start": 2104.16,
       "end": 2108.16,
-      "text": "I cannot explain the difference between a shul.",
+      "text": "I cannot explain the difference between a *shul*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 2104.16,
@@ -7098,7 +7098,7 @@
     {
       "start": 2138.3799999999997,
       "end": 2143.3799999999997,
-      "text": "In the shul was no oven to warm up.",
+      "text": "In the *shul* was no oven to warm up.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 2138.3799999999997,
@@ -7323,7 +7323,7 @@
     {
       "start": 2199.5,
       "end": 2204.48,
-      "text": "So it happened, it was just a wedding, a chuppah in that place,",
+      "text": "So it happened, it was just a wedding, a *chuppah* in that place,",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 2199.5,
@@ -7348,7 +7348,7 @@
     {
       "start": 2204.48,
       "end": 2208.38,
-      "text": "because the Jewish people used to make chippahs by the shul.",
+      "text": "because the Jewish people used to make chippahs by the *shul*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 2204.48,
@@ -7393,7 +7393,7 @@
     {
       "start": 2218.0,
       "end": 2227.7999999999997,
-      "text": "Or they used to say, if you go 12 o'clock at night, you pass by the shul, the mice and",
+      "text": "Or they used to say, if you go 12 o'clock at night, you pass by the *shul*, the mice and",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 2218.0,
@@ -7408,7 +7408,7 @@
     {
       "start": 2227.7999999999997,
       "end": 2232.48,
-      "text": "the people who were dead come to pray in the shul.",
+      "text": "the people who were dead come to pray in the *shul*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 2227.7999999999997,

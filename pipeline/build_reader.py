@@ -54,7 +54,7 @@ def render_rows(rows, chapters):
             f'<div class="utterance{review}" data-key="{start:.3f}" data-start="{start}" data-end="{float(row["end"])}">'
             f'<button class="stamp" data-seek="{start}">{timestamp(start)}</button>'
             f'<div class="utterance-main"><p>{badge}<strong class="speaker">{speaker}:</strong> '
-            f'<span class="transcript-text">{inline_text(row["text"])}</span>{note}</p>'
+            f'<span class="transcript-text" data-markdown="{escaped(row["text"])}">{inline_text(row["text"])}</span>{note}</p>'
             '<button class="edit-toggle" type="button">Correct or annotate</button></div></div>'
         )
     if current is not None:

@@ -38,7 +38,7 @@
       "duration_seconds": 42.562177
     }
   ],
-  "method": "Continuous timeline assembled from supplied tracks. Draft recognition uses Whisper large-v3-turbo; obvious repetitive recognition failures are replaced with review markers.",
+  "method": "Continuous timeline assembled from supplied tracks. Draft recognition uses Whisper large-v3-turbo; obvious repetitive recognition failures are replaced with review markers. Clear non-English terms are marked with Markdown italics; uncertain readings are unchanged.",
   "speaker_method": "Provisional Pyannote Community-1 labels using automatic speaker counting. Only the stable Abe cluster is identified; other clusters remain unidentified pending family review.",
   "segments": [
     {
@@ -9562,7 +9562,7 @@
     {
       "start": 2367.74,
       "end": 2370.82,
-      "text": "She used to get up in the morning and go to shul.",
+      "text": "She used to get up in the morning and go to *shul*.",
       "speaker": "Abe",
       "source_track": "R07",
       "source_start": 2367.74,
@@ -9586,7 +9586,7 @@
     {
       "start": 2373.74,
       "end": 2381.8,
-      "text": "In, uh, in, uh, Saturday or holidays, she used the less to close up the, uh, the shul.",
+      "text": "In, uh, in, uh, Saturday or holidays, she used the less to close up the, uh, the *shul*.",
       "speaker": "Abe",
       "source_track": "R07",
       "source_start": 2373.74,
@@ -9622,7 +9622,7 @@
     {
       "start": 2386.66,
       "end": 2390.54,
-      "text": "He used to go in shul, but in Europe everybody had to go.",
+      "text": "He used to go in *shul*, but in Europe everybody had to go.",
       "speaker": "Abe",
       "source_track": "R07",
       "source_start": 2386.66,
@@ -9658,7 +9658,7 @@
     {
       "start": 2398.62,
       "end": 2401.06,
-      "text": "But when I was married, I used to go in shul.",
+      "text": "But when I was married, I used to go in *shul*.",
       "speaker": "Abe",
       "source_track": "R07",
       "source_start": 2398.62,
@@ -9694,7 +9694,7 @@
     {
       "start": 2405.18,
       "end": 2407.1,
-      "text": "Uh, had to go, shul.",
+      "text": "Uh, had to go, *shul*.",
       "speaker": "Abe",
       "source_track": "R07",
       "source_start": 2405.18,
@@ -9742,7 +9742,7 @@
     {
       "start": 2416.04,
       "end": 2416.44,
-      "text": "Shul.",
+      "text": "*Shul*.",
       "speaker": "Unclear speaker",
       "source_track": "R07",
       "source_start": 2416.04,
@@ -9766,7 +9766,7 @@
     {
       "start": 2421.48,
       "end": 2425.84,
-      "text": "If you believe or not, Friday night everybody would be shul.",
+      "text": "If you believe or not, Friday night everybody would be *shul*.",
       "speaker": "Abe",
       "source_track": "R07",
       "source_start": 2421.48,
@@ -10222,7 +10222,7 @@
     {
       "start": 2531.14,
       "end": 2540.58,
-      "text": "Friday, when, in Europe, if you made a Shabbos, like a Chassana, they call it, was more pleasant than doing the week.",
+      "text": "Friday, when, in Europe, if you made a *Shabbos*, like a Chassana, they call it, was more pleasant than doing the week.",
       "speaker": "Abe",
       "source_track": "R07",
       "source_start": 2531.14,
@@ -10342,7 +10342,7 @@
     {
       "start": 2572.82,
       "end": 2580.3,
-      "text": "And then, at night, after praying, they come home from shul, and you eat, they make sheve bruchas.",
+      "text": "And then, at night, after praying, they come home from *shul*, and you eat, they make *sheve bruchas*.",
       "speaker": "Abe",
       "source_track": "R07",
       "source_start": 2572.82,
@@ -12190,7 +12190,7 @@
     {
       "start": 2890.58,
       "end": 2893.3,
-      "text": "And the, and the other, and the other mishpucha didn't like horses.",
+      "text": "And the, and the other, and the other *mishpucha* didn't like horses.",
       "speaker": "Abe",
       "source_track": "R07",
       "source_start": 2890.58,

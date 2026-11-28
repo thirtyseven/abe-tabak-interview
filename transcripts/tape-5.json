@@ -10,7 +10,7 @@
       "duration_seconds": 3717.979
     }
   ],
-  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio.",
+  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio. Clear non-English terms are marked with Markdown italics; uncertain readings are unchanged.",
   "speaker_method": "Provisional Pyannote Community-1 speaker turns. Speaker clusters are left unidentified pending family review.",
   "segments": [
     {
@@ -61,7 +61,7 @@
     {
       "start": 19.0,
       "end": 27.0,
-      "text": "As they come to the chuppah, after the chuppah, they cut off her hair.",
+      "text": "As they come to the *chuppah*, after the *chuppah*, they cut off her hair.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 19.0,
@@ -1146,7 +1146,7 @@
     {
       "start": 280.48,
       "end": 289.48,
-      "text": "I went to shul and I met it. Before I met it I didn't go to shul.",
+      "text": "I went to *shul* and I met it. Before I met it I didn't go to *shul*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 280.48,
@@ -1176,7 +1176,7 @@
     {
       "start": 295.48,
       "end": 303.48,
-      "text": "the... they were staying just in the hall in the shul and talking with... not going in to pray.",
+      "text": "the... they were staying just in the hall in the *shul* and talking with... not going in to pray.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 295.48,
@@ -1266,7 +1266,7 @@
     {
       "start": 336.08000000000004,
       "end": 338.88,
-      "text": "before they finished praying to go up for dukhenen.",
+      "text": "before they finished praying to go up for *dukhenen*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 336.08000000000004,
@@ -1291,7 +1291,7 @@
     {
       "start": 340.0,
       "end": 342.86,
-      "text": "So. What is dukhenen mean?",
+      "text": "So. What is *dukhenen* mean?",
       "speaker": "Multiple speakers",
       "source_track": "R10",
       "source_start": 340.0,
@@ -1316,7 +1316,7 @@
     {
       "start": 342.86,
       "end": 346.48,
-      "text": "Dukhenen is a, you make, see the kohen.",
+      "text": "*Dukhenen* is a, you make, see the *kohen*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 342.86,
@@ -1392,7 +1392,7 @@
     {
       "start": 350.56,
       "end": 353.24,
-      "text": "For everybody, the Kohanim had to bless.",
+      "text": "For everybody, the *Kohanim* had to bless.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 350.56,
@@ -1407,7 +1407,7 @@
     {
       "start": 353.24,
       "end": 355.54,
-      "text": "You put on a tallis of what you had.",
+      "text": "You put on a *tallis* of what you had.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 353.24,
@@ -1538,7 +1538,7 @@
     {
       "start": 391.0,
       "end": 396.0,
-      "text": "In the city there was only two families, kohanim.",
+      "text": "In the city there was only two families, *kohanim*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 391.0,
@@ -1563,7 +1563,7 @@
     {
       "start": 396.0,
       "end": 402.0,
-      "text": "One was a melamed, you know, they used to teach children.",
+      "text": "One was a *melamed*, you know, they used to teach children.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 396.0,
@@ -1608,7 +1608,7 @@
     {
       "start": 412.0,
       "end": 415.0,
-      "text": "And Basri, you know, what a Levi is?",
+      "text": "And Basri, you know, what a *Levi* is?",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 412.0,
@@ -1633,7 +1633,7 @@
     {
       "start": 415.0,
       "end": 420.0,
-      "text": "As a Levi, he has to wash the kohen's hands.",
+      "text": "As a *Levi*, he has to wash the *kohen*'s hands.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 415.0,
@@ -1664,7 +1664,7 @@
     {
       "start": 420.0,
       "end": 426.0,
-      "text": "Before you went up to Dukhenen, the Levites washed your hands.",
+      "text": "Before you went up to *Dukhenen*, the Levites washed your hands.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 420.0,
@@ -1695,7 +1695,7 @@
     {
       "start": 426.0,
       "end": 432.0,
-      "text": "You had to be kosher to go up to Dukhenen.",
+      "text": "You had to be kosher to go up to *Dukhenen*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 426.0,
@@ -1735,7 +1735,7 @@
     {
       "start": 437.0,
       "end": 439.0,
-      "text": "didn't mean that you would be a kohen.",
+      "text": "didn't mean that you would be a *kohen*.",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 437.0,
@@ -1790,7 +1790,7 @@
     {
       "start": 445.0,
       "end": 447.0,
-      "text": "The Levi had nothing to do with that.",
+      "text": "The *Levi* had nothing to do with that.",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 445.0,
@@ -1830,7 +1830,7 @@
     {
       "start": 449.0,
       "end": 452.24,
-      "text": "How did you know if you were a kohen or a Levi?",
+      "text": "How did you know if you were a *kohen* or a *Levi*?",
       "speaker": "Multiple speakers",
       "source_track": "R10",
       "source_start": 449.0,
@@ -1900,7 +1900,7 @@
     {
       "start": 458.78,
       "end": 460.62,
-      "text": "No, kohen or Levi.",
+      "text": "No, *kohen* or *Levi*.",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 458.78,
@@ -1925,7 +1925,7 @@
     {
       "start": 460.62,
       "end": 464.38,
-      "text": "Well, the kohen was in thousands of years.",
+      "text": "Well, the *kohen* was in thousands of years.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 460.62,
@@ -1965,7 +1965,7 @@
     {
       "start": 465.38,
       "end": 469.48,
-      "text": "But how come you could be a Cohen but still not be a kohen?",
+      "text": "But how come you could be a Cohen but still not be a *kohen*?",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 465.38,
@@ -2065,7 +2065,7 @@
     {
       "start": 475.0,
       "end": 478.8,
-      "text": "But it must have come from being a kohen, no?",
+      "text": "But it must have come from being a *kohen*, no?",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 475.0,
@@ -2090,7 +2090,7 @@
     {
       "start": 478.8,
       "end": 481.90000000000003,
-      "text": "But not all the Cohns are kohanim.",
+      "text": "But not all the Cohns are *kohanim*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 478.8,
@@ -2136,7 +2136,7 @@
     {
       "start": 483.52000000000004,
       "end": 485.92,
-      "text": "How come not all the Cohns are kohanim?",
+      "text": "How come not all the Cohns are *kohanim*?",
       "speaker": "Multiple speakers",
       "source_track": "R10",
       "source_start": 483.52000000000004,
@@ -2347,7 +2347,7 @@
     {
       "start": 531.6,
       "end": 538.6,
-      "text": "But wouldn't the kohen or the Levi have something to do with what they were?",
+      "text": "But wouldn't the *kohen* or the *Levi* have something to do with what they were?",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 531.6,
@@ -2378,7 +2378,7 @@
     {
       "start": 538.6,
       "end": 545.6,
-      "text": "A kohen was...",
+      "text": "A *kohen* was...",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 538.6,
@@ -2493,7 +2493,7 @@
     {
       "start": 587.52,
       "end": 595.72,
-      "text": "You had to give that for God. Oh yeah. So what after they got smaller the kohen?",
+      "text": "You had to give that for God. Oh yeah. So what after they got smaller the *kohen*?",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 587.52,
@@ -2518,7 +2518,7 @@
     {
       "start": 595.72,
       "end": 605.72,
-      "text": "I started killing the child, I bought him a shepsel.",
+      "text": "I started killing the child, I bought him a *shepsel*.",
       "speaker": "Multiple speakers",
       "source_track": "R10",
       "source_start": 595.72,
@@ -2533,7 +2533,7 @@
     {
       "start": 605.72,
       "end": 608.72,
-      "text": "What's a shepsel?",
+      "text": "What's a *shepsel*?",
       "speaker": "Multiple speakers",
       "source_track": "R10",
       "source_start": 605.72,
@@ -2548,7 +2548,7 @@
     {
       "start": 608.72,
       "end": 611.72,
-      "text": "A shepsel is a sheep.",
+      "text": "A *shepsel* is a sheep.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 608.72,
@@ -2608,7 +2608,7 @@
     {
       "start": 621.72,
       "end": 625.9,
-      "text": "And that's what they used to bring to the kohen.",
+      "text": "And that's what they used to bring to the *kohen*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 621.72,
@@ -2633,7 +2633,7 @@
     {
       "start": 625.9,
       "end": 628.96,
-      "text": "And the kohen told them, this is enough.",
+      "text": "And the *kohen* told them, this is enough.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 625.9,
@@ -2658,7 +2658,7 @@
     {
       "start": 628.96,
       "end": 631.82,
-      "text": "The kohanim were the priest's work.",
+      "text": "The *kohanim* were the priest's work.",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 628.96,
@@ -2683,7 +2683,7 @@
     {
       "start": 631.82,
       "end": 636.76,
-      "text": "The kohen was the priest, yeah.",
+      "text": "The *kohen* was the priest, yeah.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 631.82,
@@ -2708,7 +2708,7 @@
     {
       "start": 636.76,
       "end": 644.34,
-      "text": "Moses' brother was a kohen.",
+      "text": "Moses' brother was a *kohen*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 636.76,
@@ -2793,7 +2793,7 @@
     {
       "start": 650.96,
       "end": 654.64,
-      "text": "It was his brother, Aaron, was a kohen, Aaron a kohen.",
+      "text": "It was his brother, Aaron, was a *kohen*, Aaron a *kohen*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 650.96,
@@ -2818,7 +2818,7 @@
     {
       "start": 654.64,
       "end": 659.64,
-      "text": "And from him it goes, it goes to the generations, the kohen.",
+      "text": "And from him it goes, it goes to the generations, the *kohen*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 654.64,
@@ -2888,7 +2888,7 @@
     {
       "start": 672.32,
       "end": 680.96,
-      "text": "See, a kohen, if his daughter have a child, even she's not married to a kohen,",
+      "text": "See, a *kohen*, if his daughter have a child, even she's not married to a *kohen*,",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 672.32,
@@ -2913,7 +2913,7 @@
     {
       "start": 680.96,
       "end": 687.96,
-      "text": "You know, when you're not a kohen's daughter, you have to make Sheve Bruchas for a baby.",
+      "text": "You know, when you're not a *kohen*'s daughter, you have to make *Sheve Bruchas* for a baby.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 680.96,
@@ -2953,7 +2953,7 @@
     {
       "start": 693.96,
       "end": 695.96,
-      "text": "Pidyon haben.",
+      "text": "*Pidyon haben*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 693.96,
@@ -2978,7 +2978,7 @@
     {
       "start": 695.96,
       "end": 701.96,
-      "text": "Four weeks later, after the Briss, you have to make a Pidyon haben.",
+      "text": "Four weeks later, after the *Briss*, you have to make a *Pidyon haben*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 695.96,
@@ -3018,7 +3018,7 @@
     {
       "start": 706.96,
       "end": 717.9200000000001,
-      "text": "But a kohen's daughter, even she was not married to a kohen, didn't have to make a pidyon",
+      "text": "But a *kohen*'s daughter, even she was not married to a *kohen*, didn't have to make a *pidyon*",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 706.96,
@@ -3049,7 +3049,7 @@
     {
       "start": 717.9200000000001,
       "end": 718.9200000000001,
-      "text": "haben.",
+      "text": "*haben*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 717.9200000000001,
@@ -3134,7 +3134,7 @@
     {
       "start": 723.9200000000001,
       "end": 730.82,
-      "text": "So here you are, a kohen, and you didn't believe in it, huh?",
+      "text": "So here you are, a *kohen*, and you didn't believe in it, huh?",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 723.9200000000001,
@@ -3159,7 +3159,7 @@
     {
       "start": 730.82,
       "end": 731.82,
-      "text": "Was that a shonda?",
+      "text": "Was that a *shonda*?",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 730.82,
@@ -3174,7 +3174,7 @@
     {
       "start": 731.82,
       "end": 738.9200000000001,
-      "text": "And when you make a pidyon haben, a kohen has to be present to make the price.",
+      "text": "And when you make a *pidyon haben*, a *kohen* has to be present to make the price.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 731.82,
@@ -3220,7 +3220,7 @@
     {
       "start": 743.88,
       "end": 744.88,
-      "text": "were a kohen.",
+      "text": "were a *kohen*.",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 743.88,
@@ -3635,7 +3635,7 @@
     {
       "start": 848.98,
       "end": 853.54,
-      "text": "Same thing as with the kohanim.",
+      "text": "Same thing as with the *kohanim*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 848.98,
@@ -3675,7 +3675,7 @@
     {
       "start": 858.58,
       "end": 863.38,
-      "text": "the kohen was like a king.",
+      "text": "the *kohen* was like a king.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 858.58,
@@ -3700,7 +3700,7 @@
     {
       "start": 863.38,
       "end": 867.62,
-      "text": "I have to think how to give to the kohen.",
+      "text": "I have to think how to give to the *kohen*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 863.38,
@@ -3755,7 +3755,7 @@
     {
       "start": 874.54,
       "end": 880.38,
-      "text": "And the sheep had a little sheep they used to bring to give it to the kohen.",
+      "text": "And the sheep had a little sheep they used to bring to give it to the *kohen*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 874.54,
@@ -3855,7 +3855,7 @@
     {
       "start": 903.38,
       "end": 904.38,
-      "text": "She'd go to shul.",
+      "text": "She'd go to *shul*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 903.38,

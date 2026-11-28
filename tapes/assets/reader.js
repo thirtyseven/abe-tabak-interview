@@ -32,7 +32,8 @@ function originalFor(row) {
   return {
     start: +row.dataset.start,
     end: +row.dataset.end,
-    text: row.querySelector(".transcript-text").textContent,
+    text: row.querySelector(".transcript-text").dataset.markdown ||
+      row.querySelector(".transcript-text").textContent,
     speaker: row.querySelector(".speaker").textContent.replace(/:$/, ""),
     note: row.querySelector(".editorial-note")?.textContent.replace(
       /^Family note: /,
@@ -53,7 +54,8 @@ Object.entries(corrections).forEach(([key, edit]) => {
   const base = originals[key];
   if (
     base && edit.speaker === base.speaker &&
-    String(edit.text || "").replaceAll("*", "") === base.text &&
+    String(edit.text || "").replaceAll("*", "") ===
+      base.text.replaceAll("*", "") &&
     String(edit.note || "").trim() === base.note
   ) delete corrections[key];
 });

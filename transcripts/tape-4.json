@@ -10,7 +10,7 @@
       "duration_seconds": 2785.001
     }
   ],
-  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio.",
+  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio. Clear non-English terms are marked with Markdown italics; uncertain readings are unchanged.",
   "speaker_method": "Provisional Pyannote Community-1 speaker turns. Speaker clusters are left unidentified pending family review.",
   "segments": [
     {
@@ -1316,7 +1316,7 @@
     {
       "start": 319.21999999999997,
       "end": 323.21999999999997,
-      "text": "I go over there for a mitzvah they used to do,",
+      "text": "I go over there for a *mitzvah* they used to do,",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 319.21999999999997,
@@ -8659,7 +8659,7 @@
     {
       "start": 2273.72,
       "end": 2294.54,
-      "text": "Once I went to that office, and Mama was staying and selling ice cream and lemonade and pretzels to the peasants. I got an answer from the Cheder. I figured I'll go to Mama.",
+      "text": "Once I went to that office, and Mama was staying and selling ice cream and lemonade and pretzels to the peasants. I got an answer from the *Cheder*. I figured I'll go to Mama.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 2273.72,

@@ -10,13 +10,13 @@
       "duration_seconds": 430.266
     }
   ],
-  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio.",
+  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio. Clear non-English terms are marked with Markdown italics; uncertain readings are unchanged.",
   "speaker_method": "Provisional Pyannote Community-1 speaker turns. Speaker clusters are left unidentified pending family review.",
   "segments": [
     {
       "start": 0.0,
       "end": 7.0,
-      "text": "The Belzer Rebbe. The Belzer Rebbe was the only Rebbe in Poland that could chase out a dybbuk.",
+      "text": "The Belzer *Rebbe*. The Belzer *Rebbe* was the only *Rebbe* in Poland that could chase out a *dybbuk*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R14",
       "source_start": 0.0,
@@ -41,7 +41,7 @@
     {
       "start": 7.0,
       "end": 11.0,
-      "text": "They used to bring him. He could drive out a dybbuk.",
+      "text": "They used to bring him. He could drive out a *dybbuk*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R14",
       "source_start": 7.0,
@@ -96,7 +96,7 @@
     {
       "start": 18.0,
       "end": 22.0,
-      "text": "The Belzer Rebbe, yeah.",
+      "text": "The Belzer *Rebbe*, yeah.",
       "speaker": "Multiple speakers",
       "source_track": "R14",
       "source_start": 18.0,
@@ -171,7 +171,7 @@
     {
       "start": 37.0,
       "end": 40.0,
-      "text": "But I said it was a Dybbuk in him.",
+      "text": "But I said it was a *Dybbuk* in him.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R14",
       "source_start": 37.0,
@@ -186,7 +186,7 @@
     {
       "start": 40.0,
       "end": 42.0,
-      "text": "So they took him to the Belzer Rebbe.",
+      "text": "So they took him to the Belzer *Rebbe*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R14",
       "source_start": 40.0,
@@ -211,7 +211,7 @@
     {
       "start": 42.0,
       "end": 45.0,
-      "text": "I don't know what happened if he just started in Dybbuk.",
+      "text": "I don't know what happened if he just started in *Dybbuk*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R14",
       "source_start": 42.0,
@@ -341,7 +341,7 @@
     {
       "start": 75.12,
       "end": 78.12,
-      "text": "after she came back from the Belzer Rebbe.",
+      "text": "after she came back from the Belzer *Rebbe*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R14",
       "source_start": 75.12,
@@ -366,7 +366,7 @@
     {
       "start": 78.12,
       "end": 83.12,
-      "text": "So she recommended to a Christian woman to go to the Belzer Rebbe also to go to the Belzer Rebbe.",
+      "text": "So she recommended to a Christian woman to go to the Belzer *Rebbe* also to go to the Belzer *Rebbe*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R14",
       "source_start": 78.12,
@@ -391,7 +391,7 @@
     {
       "start": 83.12,
       "end": 88.12,
-      "text": "So the Rabbi said to Siddhu, I say, if you go to the Belzer Rebbe, I'm not going to go.",
+      "text": "So the Rabbi said to Siddhu, I say, if you go to the Belzer *Rebbe*, I'm not going to go.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R14",
       "source_start": 83.12,

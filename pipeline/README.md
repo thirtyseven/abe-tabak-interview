@@ -35,6 +35,8 @@ python3 pipeline/build_remaining_transcripts.py \
   pipeline/output/transcripts-large \
   pipeline/output/diarization .
 python3 pipeline/apply_contextual_corrections.py
+python3 pipeline/mark_non_english_terms.py
+python3 pipeline/build_transcript_previews.py
 ```
 
 The ASR rerun uses cached `mlx-community/whisper-large-v3-mlx` weights. The
@@ -49,6 +51,10 @@ its original ASR wording and a correction record in canonical JSON, and is
 marked for audio review. The text drafts are regenerated from that JSON.
 In the priestly discussion, `kohen`/`kohanim` denote the religious status;
 `Cohen` and `Cohn` are retained when the speakers discuss surnames.
+The Markdown pass italicizes clearly identified non-English terms while leaving
+proper names and uncertain machine readings alone. The preview builder creates
+browser pages for Tapes 3–9 from canonical JSON. These pages display the
+transcript and review flags; they do not contain audio players.
 
 ## Rebuild readers
 
@@ -78,7 +84,8 @@ existing browser corrections and export files continue to work.
 
 ## Rebuild the collection homepage
 
-From the repository root, run `python3 pipeline/build_collection_homepage.py`.
+From the repository root, run `python3 pipeline/build_collection_homepage.py`
+after building the tape readers and transcript preview pages.
 It reads `site/collection.json` and `site/collection_template.html`, then writes
 the published root `index.html`. The homepage stylesheet and the original
 interview still are in `site/`. The original video reader remains unchanged at

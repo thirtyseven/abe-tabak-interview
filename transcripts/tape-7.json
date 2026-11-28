@@ -10,7 +10,7 @@
       "duration_seconds": 4046.983
     }
   ],
-  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio.",
+  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio. Clear non-English terms are marked with Markdown italics; uncertain readings are unchanged.",
   "speaker_method": "Provisional Pyannote Community-1 speaker turns. Speaker clusters are left unidentified pending family review.",
   "segments": [
     {
@@ -136,7 +136,7 @@
     {
       "start": 34.14,
       "end": 36.94,
-      "text": "the religious people, you go to shul,",
+      "text": "the religious people, you go to *shul*,",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 34.14,
@@ -166,7 +166,7 @@
     {
       "start": 41.6,
       "end": 43.96,
-      "text": "and you come in shul, you separate them.",
+      "text": "and you come in *shul*, you separate them.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 41.6,
@@ -346,7 +346,7 @@
     {
       "start": 99.76,
       "end": 103.4,
-      "text": "And they put up the Shul Medusa.",
+      "text": "And they put up the *Shul* Medusa.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 99.76,
@@ -436,7 +436,7 @@
     {
       "start": 119.25999999999999,
       "end": 127.42,
-      "text": "They have to, Friday, around three o'clock, they start to carry chairs in the shul.",
+      "text": "They have to, Friday, around three o'clock, they start to carry chairs in the *shul*.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 119.25999999999999,
@@ -466,7 +466,7 @@
     {
       "start": 133.01999999999998,
       "end": 136.98,
-      "text": "They take out all the chairs from the shul where they pray.",
+      "text": "They take out all the chairs from the *shul* where they pray.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 133.01999999999998,
@@ -2011,7 +2011,7 @@
     {
       "start": 508.98,
       "end": 514.98,
-      "text": "He gave, all the time he gave treife, treife meat.",
+      "text": "He gave, all the time he gave *treife*, *treife* meat.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 508.98,
@@ -2221,7 +2221,7 @@
     {
       "start": 556.0,
       "end": 562.8000000000001,
-      "text": "if you had a mitzvah on kusha, on kusha delicatessen.",
+      "text": "if you had a *mitzvah* on kusha, on kusha delicatessen.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 556.0,

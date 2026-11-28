@@ -77,14 +77,17 @@ def build():
         cards.append(card(record, image, href))
     rows = "".join(
         '<tr>'
-        f'<th scope="row"><span class="tape-number">{number:02}</span><span>Tape {number}</span></th>'
+        f'<th scope="row"><span class="tape-number">{number:02}</span><a href="tapes/tape-{number}/">Tape {number} transcript</a></th>'
         f'<td data-label="ASR">{esc(upcoming["asr"])}</td>'
         f'<td data-label="Speakers">{esc(upcoming["speakers"])}</td>'
-        f'<td data-label="Reader">{esc(upcoming["publication"])}</td>'
+        f'<td data-label="Access">{esc(upcoming["publication"])}</td>'
         f'<td data-label="Family review">{esc(upcoming["family_review"])}</td>'
         '</tr>'
         for number in upcoming["numbers"]
     )
+    for number in upcoming["numbers"]:
+        if not (ROOT / "tapes" / f"tape-{number}" / "index.html").is_file():
+            raise ValueError(f"Tape {number} transcript page is missing")
     upcoming_title = f'Tapes {min(upcoming["numbers"])}–{max(upcoming["numbers"])}'
     page = Template(TEMPLATE.read_text()).substitute(featured="".join(cards), upcoming_rows=rows, upcoming_title=upcoming_title)
     OUTPUT.write_text(page)

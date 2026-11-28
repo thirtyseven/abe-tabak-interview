@@ -17,7 +17,7 @@
       "duration_seconds": 3550.517
     }
   ],
-  "method": "Continuous Tape 1 timeline assembled from the two supplied audio tracks. Draft recognition uses Whisper large-v3-turbo; speaker labels and close-listening corrections are editorial work in progress.",
+  "method": "Continuous Tape 1 timeline assembled from the two supplied audio tracks. Draft recognition uses Whisper large-v3-turbo; speaker labels and close-listening corrections are editorial work in progress. Clear non-English terms are marked with Markdown italics; uncertain readings are unchanged.",
   "segments": [
     {
       "start": 7.36,
@@ -1346,7 +1346,7 @@
     {
       "start": 316.675,
       "end": 324.255,
-      "text": "Abe: a Jewish [child], when they were three years old, they took him to kheyder.\nBella: Why?\nAbe: That's how he starts.",
+      "text": "Abe: a Jewish [child], when they were three years old, they took him to *kheyder*.\nBella: Why?\nAbe: That's how he starts.",
       "speaker": "Multiple speakers",
       "source_track": "R02",
       "source_start": 50.76,
@@ -18823,7 +18823,7 @@
     {
       "start": 3642.765,
       "end": 3644.945,
-      "text": "the shul was burned up,",
+      "text": "the *shul* was burned up,",
       "speaker": "Abe",
       "source_track": "R02",
       "source_start": 3376.85,

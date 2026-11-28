@@ -10,7 +10,7 @@
       "duration_seconds": 4030.845
     }
   ],
-  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio.",
+  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio. Clear non-English terms are marked with Markdown italics; uncertain readings are unchanged.",
   "speaker_method": "Provisional Pyannote Community-1 speaker turns. Speaker clusters are left unidentified pending family review.",
   "segments": [
     {
@@ -326,7 +326,7 @@
     {
       "start": 128.96,
       "end": 132.96,
-      "text": "They used to go in the besmedrash at night and they used to make parties.",
+      "text": "They used to go in the *besmedrash* at night and they used to make parties.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 128.96,
@@ -416,7 +416,7 @@
     {
       "start": 144.96,
       "end": 147.96,
-      "text": "The besmedrash was a kind of community house.",
+      "text": "The *besmedrash* was a kind of community house.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R11",
       "source_start": 144.96,
@@ -446,7 +446,7 @@
     {
       "start": 149.96,
       "end": 151.96,
-      "text": "Besmedrash? You used to pray.",
+      "text": "*Besmedrash*? You used to pray.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 149.96,
@@ -461,7 +461,7 @@
     {
       "start": 151.96,
       "end": 153.96,
-      "text": "It was not as hollow as a shul.",
+      "text": "It was not as hollow as a *shul*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 151.96,
@@ -966,7 +966,7 @@
     {
       "start": 317.44,
       "end": 325.44,
-      "text": "They took out everybody from the shul, all men.",
+      "text": "They took out everybody from the *shul*, all men.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 317.44,
@@ -1006,7 +1006,7 @@
     {
       "start": 330.44,
       "end": 345.44,
-      "text": "And you, it's a religion, Shabbos, what they said, if the Kaiser gives out an order, you",
+      "text": "And you, it's a religion, *Shabbos*, what they said, if the Kaiser gives out an order, you",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 330.44,
@@ -3506,7 +3506,7 @@
     {
       "start": 1109.24,
       "end": 1116.24,
-      "text": "And then they made the chuppah for the night.",
+      "text": "And then they made the *chuppah* for the night.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 1109.24,
@@ -3531,7 +3531,7 @@
     {
       "start": 1116.24,
       "end": 1119.24,
-      "text": "What's the chuppah?",
+      "text": "What's the *chuppah*?",
       "speaker": "Multiple speakers",
       "source_track": "R11",
       "source_start": 1116.24,
@@ -3556,7 +3556,7 @@
     {
       "start": 1119.24,
       "end": 1122.24,
-      "text": "The chuppah. Don't you know the chuppah?",
+      "text": "The *chuppah*. Don't you know the *chuppah*?",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 1119.24,
@@ -3581,7 +3581,7 @@
     {
       "start": 1122.24,
       "end": 1126.24,
-      "text": "They used to make the chuppah by the mussel by the shield.",
+      "text": "They used to make the *chuppah* by the mussel by the shield.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 1122.24,
@@ -3606,7 +3606,7 @@
     {
       "start": 1126.24,
       "end": 1130.16,
-      "text": "I know what the chuppah is, but whoever's listening to this tape might not know.",
+      "text": "I know what the *chuppah* is, but whoever's listening to this tape might not know.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R11",
       "source_start": 1126.24,
@@ -3631,7 +3631,7 @@
     {
       "start": 1132.16,
       "end": 1134.32,
-      "text": "So how could I explain your chuppah?",
+      "text": "So how could I explain your *chuppah*?",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 1132.16,
@@ -3911,7 +3911,7 @@
     {
       "start": 1177.24,
       "end": 1182.24,
-      "text": "if that's a vedic, to the shul was maybe ten blocks or more.",
+      "text": "if that's a vedic, to the *shul* was maybe ten blocks or more.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 1177.24,
@@ -4046,7 +4046,7 @@
     {
       "start": 1218.24,
       "end": 1226.24,
-      "text": "First came in and all the machatunim came in and the people were going to watch, try to push themselves also.",
+      "text": "First came in and all the *machatunim* came in and the people were going to watch, try to push themselves also.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 1218.24,
@@ -4886,7 +4886,7 @@
     {
       "start": 1433.8400000000001,
       "end": 1437.5,
-      "text": "So before we left, they made a chuppah.",
+      "text": "So before we left, they made a *chuppah*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 1433.8400000000001,
@@ -4926,7 +4926,7 @@
     {
       "start": 1444.42,
       "end": 1445.88,
-      "text": "They called it sheva bruchas.",
+      "text": "They called it *sheva bruchas*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 1444.42,
@@ -7526,7 +7526,7 @@
     {
       "start": 2028.46,
       "end": 2031.04,
-      "text": "She came to Krasnobród, to the Mishpucha.",
+      "text": "She came to Krasnobród, to the *Mishpucha*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 2028.46,
@@ -13777,7 +13777,7 @@
     {
       "start": 3596.9,
       "end": 3599.5,
-      "text": "Usually, see, I'm a kohen.",
+      "text": "Usually, see, I'm a *kohen*.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 3596.9,
@@ -13877,7 +13877,7 @@
     {
       "start": 3610.3,
       "end": 3618.3,
-      "text": "I'm a kohen. A kohen. A certain title, a religious title. So the kohen then...",
+      "text": "I'm a *kohen*. A *kohen*. A certain title, a religious title. So the *kohen* then...",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 3610.3,
@@ -13902,7 +13902,7 @@
     {
       "start": 3618.3,
       "end": 3619.3,
-      "text": "Oh, the kohanim can't marry.",
+      "text": "Oh, the *kohanim* can't marry.",
       "speaker": "Multiple speakers",
       "source_track": "R11",
       "source_start": 3618.3,
@@ -14932,7 +14932,7 @@
     {
       "start": 3879.36,
       "end": 3884.54,
-      "text": "On Saturday they have a Shabbos holiday, which it stops on each floor.",
+      "text": "On Saturday they have a *Shabbos* holiday, which it stops on each floor.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 3879.36,
@@ -14962,7 +14962,7 @@
     {
       "start": 3885.54,
       "end": 3890.48,
-      "text": "So Shabbos is a, according to the Jewish religion, is a big holiday.",
+      "text": "So *Shabbos* is a, according to the Jewish religion, is a big holiday.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 3885.54,
@@ -15022,7 +15022,7 @@
     {
       "start": 3897.42,
       "end": 3903.2799999999997,
-      "text": "you are allowed to cook, and they have a Shabbos to go to later.",
+      "text": "you are allowed to cook, and they have a *Shabbos* to go to later.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 3897.42,

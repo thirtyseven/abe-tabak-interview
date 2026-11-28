@@ -10,7 +10,7 @@
       "duration_seconds": 3000.413
     }
   ],
-  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio.",
+  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio. Clear non-English terms are marked with Markdown italics; uncertain readings are unchanged.",
   "speaker_method": "Provisional Pyannote Community-1 speaker turns. Speaker clusters are left unidentified pending family review.",
   "segments": [
     {
@@ -10818,7 +10818,7 @@
     {
       "start": 2523.0,
       "end": 2525.52,
-      "text": "And they made the chuppah, they made it on the cemetery.",
+      "text": "And they made the *chuppah*, they made it on the cemetery.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2523.0,
@@ -11973,7 +11973,7 @@
     {
       "start": 2710.44,
       "end": 2713.3999999999996,
-      "text": "You heard about the Dybbuk?",
+      "text": "You heard about the *Dybbuk*?",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2710.44,
@@ -11988,7 +11988,7 @@
     {
       "start": 2714.72,
       "end": 2716.3199999999997,
-      "text": "The Shulansky Dybbuk.",
+      "text": "The Shulansky *Dybbuk*.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2714.72,
@@ -12003,7 +12003,7 @@
     {
       "start": 2717.08,
       "end": 2719.72,
-      "text": "You ever heard of Shul, the Dybbuk?",
+      "text": "You ever heard of Shul, the *Dybbuk*?",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2717.08,
@@ -12018,7 +12018,7 @@
     {
       "start": 2720.66,
       "end": 2722.66,
-      "text": "Dybbuk happened the same thing.",
+      "text": "*Dybbuk* happened the same thing.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2720.66,
@@ -12348,7 +12348,7 @@
     {
       "start": 2829.3199999999997,
       "end": 2830.74,
-      "text": "beshmedrash for the dance",
+      "text": "*beshmedrash* for the dance",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2829.3199999999997,
@@ -12423,7 +12423,7 @@
     {
       "start": 2839.48,
       "end": 2841.32,
-      "text": "When he dies, he becomes a dybbuk.",
+      "text": "When he dies, he becomes a *dybbuk*.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2839.48,
@@ -12438,7 +12438,7 @@
     {
       "start": 2842.7400000000002,
       "end": 2845.82,
-      "text": "And then, when it comes to the chuppah,",
+      "text": "And then, when it comes to the *chuppah*,",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2842.7400000000002,
@@ -12463,7 +12463,7 @@
     {
       "start": 2846.92,
       "end": 2850.82,
-      "text": "the dybbuk goes into the kolah.",
+      "text": "the *dybbuk* goes into the kolah.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2846.92,
@@ -12478,7 +12478,7 @@
     {
       "start": 2851.76,
       "end": 2855.62,
-      "text": "So they say, the kolah is on a dybbuk.",
+      "text": "So they say, the kolah is on a *dybbuk*.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2851.76,
@@ -12523,7 +12523,7 @@
     {
       "start": 2863.44,
       "end": 2865.26,
-      "text": "and they say, I'm a dybbuk.",
+      "text": "and they say, I'm a *dybbuk*.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2863.44,
@@ -12763,7 +12763,7 @@
     {
       "start": 2924.66,
       "end": 2928.66,
-      "text": "But the rabbi says the dybbuk missed the ice cream.",
+      "text": "But the rabbi says the *dybbuk* missed the ice cream.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2924.66,
@@ -12778,7 +12778,7 @@
     {
       "start": 2928.66,
       "end": 2932.66,
-      "text": "He's been off the goyzeh, he says the dybbuk missed the ice cream.",
+      "text": "He's been off the goyzeh, he says the *dybbuk* missed the ice cream.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2928.66,
@@ -12823,7 +12823,7 @@
     {
       "start": 2938.66,
       "end": 2944.66,
-      "text": "And he, yeah, there used to be that tannister ice cream, that dybbuk, you ever heard?",
+      "text": "And he, yeah, there used to be that tannister ice cream, that *dybbuk*, you ever heard?",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2938.66,
@@ -12838,7 +12838,7 @@
     {
       "start": 2944.66,
       "end": 2947.66,
-      "text": "So he chased her the dybbuk.",
+      "text": "So he chased her the *dybbuk*.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2944.66,
@@ -12883,7 +12883,7 @@
     {
       "start": 2951.66,
       "end": 2958.66,
-      "text": "has to be watched, the Dybbuk shouldn't go back in. So an old grandmother sits and watched",
+      "text": "has to be watched, the *Dybbuk* shouldn't go back in. So an old grandmother sits and watched",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2951.66,
@@ -12898,7 +12898,7 @@
     {
       "start": 2958.66,
       "end": 2963.66,
-      "text": "her. Why she watch? She says she fell asleep and the Dybbuk goes back in.",
+      "text": "her. Why she watch? She says she fell asleep and the *Dybbuk* goes back in.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2958.66,
@@ -12928,7 +12928,7 @@
     {
       "start": 2968.66,
       "end": 2975.66,
-      "text": "How they go to the cemetery and they have to bathe in the miretune. It was the Dybbuk,",
+      "text": "How they go to the cemetery and they have to bathe in the miretune. It was the *Dybbuk*,",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2968.66,

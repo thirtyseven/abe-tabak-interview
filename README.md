@@ -5,13 +5,15 @@ This repository preserves, transcribes, and annotates two related collections:
 - the July 1988 family-reunion video in which Abraham “Abe” Tabak discusses his early life in Krasnobród, Poland; and
 - nine later audio tapes of conversations among Abe, Bella (Rita), Nina, Len, and occasionally Dan.
 
-The public reader combines synchronized media and transcripts with a deliberately simple family-correction interface. The transcripts are working historical documents: machine output is published as a draft, family corrections are incorporated incrementally, and uncertain language remains marked for review.
+The public Tape 1 and 2 readers combine synchronized media and transcripts with a family-correction interface. Tapes 3–9 have browser-readable transcript drafts while their audio readers are being prepared. All transcripts remain working historical documents, with uncertain language marked for review.
 
 ## Read and review
 
 - [Collection homepage](https://thirtyseven.github.io/abe-tabak-interview/)
 - [Original July 1988 family video](https://thirtyseven.github.io/abe-tabak-interview/Abe_Tabak_interview.html)
 - [Tape 1 working transcript](https://thirtyseven.github.io/abe-tabak-interview/tapes/tape-1/)
+- [Tape 2 working transcript](https://thirtyseven.github.io/abe-tabak-interview/tapes/tape-2/)
+- [Tapes 3–9 transcript drafts](https://thirtyseven.github.io/abe-tabak-interview/#upcoming-title)
 - [Open work and feature requests](https://github.com/thirtyseven/abe-tabak-interview/issues)
 
 ## Current status
@@ -19,13 +21,13 @@ The public reader combines synchronized media and transcripts with a deliberatel
 The [collection homepage](https://thirtyseven.github.io/abe-tabak-interview/) lists
 the ASR, speaker, reader, and family-review status of each recording. Its source
 is [`site/collection.json`](site/collection.json). Tape 1 remains a working draft
-under family review; a published reader does not mean that review is complete.
+under family review; a published transcript does not mean that review is complete.
 
 The source collection contains 14 audio files because some numbered tapes have multiple tracks. Together they contain about 7.8 hours of audio.
 
 ## How family review works
 
-1. Open a tape reader and choose **Correct or annotate** beside a passage.
+1. Open the Tape 1 or 2 reader and choose **Correct or annotate** beside a passage.
 2. Correct the speaker or transcript and add an optional family note. The text editor includes clickable Polish place names that insert at the cursor. Changes remain in that browser's local storage.
 3. Use **Export transcript for Word (.rtf)** to download the latest transcript, including corrections saved in that browser, for reading or editing in Microsoft Word. Use **Export corrections (.json)** periodically and keep the downloaded file to share corrections with the repository maintainer.
 4. Send the correction export (.json) to the repository maintainer. The import script validates it, merges it into the canonical transcript, rebuilds the page, and publishes the result.
@@ -39,6 +41,7 @@ Exports are cumulative, so review can happen across many short sessions. Importi
 - `site/` contains the homepage source data, template, stylesheet, and existing
   interview still used on the homepage.
 - `tapes/` contains the published readers and downloadable draft transcripts.
+  Tapes 3–9 also have generated browser transcript pages without audio playback.
 - `transcripts/` contains canonical structured transcript data.
 - `recordings/` contains per-recording reader configuration, including media IDs,
   chapters, speaker choices, and browser storage keys.
