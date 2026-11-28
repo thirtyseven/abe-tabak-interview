@@ -35,18 +35,21 @@ RULES = [
     (8, 0, 3100, r"\bchippah\b", "chuppah", "Jewish wedding canopy"),
     (6, 1080, 1160, r"\bhippo\b", "chuppah", "four-post canopy described immediately afterward"),
     (6, 1080, 1160, r"\btap water\b", "chuppah", "question asks what the canopy looks like"),
-    # Tape 5: Aaron, the priestly blessing, and Levites washing hands fix the terms.
-    (5, 330, 880, r"\bcoins\b", "Cohens", "priestly family discussion"),
-    (5, 330, 880, r"\bcoin\b", "Cohen", "priestly family discussion"),
-    (5, 330, 880, r"\bKoans\b", "Cohens", "priestly family discussion"),
-    (5, 330, 880, r"\bKoan\b", "Cohen", "priestly family discussion"),
-    (5, 330, 880, r"\bKoin\b", "Cohen", "priestly family discussion"),
+    # Tape 5 distinguishes the hereditary status (kohen) from Cohen/Cohn as surnames.
+    (5, 465, 468, r"\bcould be a Koin but still not be a Koin\b", "could be a Cohen but still not be a kohen", "surname contrasted with priestly status"),
+    (5, 469, 475, r"\bKoin\b", "Cohen", "surname being explained"),
+    (5, 330, 880, r"\bcoins\b", "kohanim", "priestly family discussion"),
+    (5, 330, 880, r"\bcoin\b", "kohen", "priestly family discussion"),
+    (5, 330, 880, r"\bKoans\b", "kohanim", "priestly family discussion"),
+    (5, 330, 880, r"\bKoan\b", "kohen", "priestly family discussion"),
+    (5, 330, 880, r"\bKoin\b", "kohen", "priestly family discussion"),
     (5, 330, 880, r"\blaiv\b", "Levi", "Levites washing priests' hands"),
     (5, 330, 880, r"\bLevy\b", "Levi", "Levite title in religious discussion"),
     (5, 330, 880, r"\blivers\b", "Levites", "Levites washing priests' hands"),
+    (5, 430, 438, r"\bdidn't mean that you would be a Cohn\b", "didn't mean that you would be a kohen", "surname contrasted with priestly status"),
     (5, 475, 485, r"\bcones\b", "Cohns", "surname contrasted with priestly descent"),
-    (5, 525, 540, r"\bcone\b", "Cohen", "priestly family discussion"),
-    (5, 675, 688, r"\bKohn's\b", "Cohen's", "daughter's exemption from firstborn redemption"),
+    (5, 525, 540, r"\bcone\b", "kohen", "priestly family discussion"),
+    (5, 675, 688, r"\bKohn's\b", "kohen's", "daughter's exemption from firstborn redemption"),
     (5, 690, 735, r"\bPit and a Ben\b", "pidyon haben", "firstborn redemption named and timed in passage"),
     (5, 690, 735, r"\bpit in a bin\b", "pidyon haben", "firstborn redemption named and timed in passage"),
     (5, 705, 710, r"\bpit in a\b", "pidyon", "firstborn redemption split across two timed passages"),
@@ -90,9 +93,9 @@ RULES = [
     (4, 120, 250, r"\bRoss\b", "Warsaw", "operation destination named repeatedly"),
     (4, 2200, 2300, r"\bHaider\b", "cheder", "child returning from Jewish school"),
     # Tape 6: the title is explained by the speaker's marriage restriction.
-    (6, 3590, 3630, r"\bcoin\b", "Cohen", "priestly marriage restriction"),
-    (6, 3590, 3630, r"\bkoans\b", "Cohens", "priestly marriage restriction"),
-    (6, 3590, 3630, r"\bkoan\b", "Cohen", "priestly marriage restriction"),
+    (6, 3590, 3630, r"\bcoin\b", "kohen", "priestly marriage restriction"),
+    (6, 3590, 3630, r"\bkoans\b", "kohanim", "priestly marriage restriction"),
+    (6, 3590, 3630, r"\bkoan\b", "kohen", "priestly marriage restriction"),
     (6, 290, 330, r"\bshore\b", "shul", "men taken from synagogue on Shabbos"),
     (6, 1430, 1470, r"\bmade a lawn\b", "made a loan", "borrowing wedding expenses"),
     (6, 3920, 4000, r"\bvoid\b", "work", "effort of making a fire"),
@@ -143,6 +146,11 @@ def main():
                 if tape != number or not first <= segment["start"] < last:
                     continue
                 def match_case(match):
+                    if replacement in ("kohen", "kohanim", "kohen's"):
+                        preceding = segment["text"][:match.start()].rstrip()
+                        if not preceding or preceding.endswith((".", "?", "!")):
+                            return replacement[0].upper() + replacement[1:]
+                        return replacement
                     if match.group(0)[0].isupper() and replacement[0].islower():
                         return replacement[0].upper() + replacement[1:]
                     return replacement

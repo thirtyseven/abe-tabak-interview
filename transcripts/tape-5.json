@@ -1316,7 +1316,7 @@
     {
       "start": 342.86,
       "end": 346.48,
-      "text": "Dukhenen is a, you make, see the Cohen.",
+      "text": "Dukhenen is a, you make, see the kohen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 342.86,
@@ -1332,7 +1332,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         },
@@ -1538,7 +1538,7 @@
     {
       "start": 391.0,
       "end": 396.0,
-      "text": "In the city there was only two families, Cohens.",
+      "text": "In the city there was only two families, kohanim.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 391.0,
@@ -1554,7 +1554,7 @@
       "contextual_corrections": [
         {
           "from": "\\bKoans\\b",
-          "to": "Cohens",
+          "to": "kohanim",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -1633,7 +1633,7 @@
     {
       "start": 415.0,
       "end": 420.0,
-      "text": "As a Levi, he has to wash the Cohen's hands.",
+      "text": "As a Levi, he has to wash the kohen's hands.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 415.0,
@@ -1649,7 +1649,7 @@
       "contextual_corrections": [
         {
           "from": "\\bKoan\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         },
@@ -1735,7 +1735,7 @@
     {
       "start": 437.0,
       "end": 439.0,
-      "text": "didn't mean that you would be a Cohn.",
+      "text": "didn't mean that you would be a kohen.",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 437.0,
@@ -1744,7 +1744,17 @@
       "needs_review": true,
       "speaker_confidence": 0.764,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "didn't mean that you would be a Cohn.",
+      "contextual_corrections": [
+        {
+          "from": "\\bdidn't mean that you would be a Cohn\\b",
+          "to": "didn't mean that you would be a kohen",
+          "basis": "surname contrasted with priestly status",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -1820,7 +1830,7 @@
     {
       "start": 449.0,
       "end": 452.24,
-      "text": "How did you know if you were a Cohen or a Levi?",
+      "text": "How did you know if you were a kohen or a Levi?",
       "speaker": "Multiple speakers",
       "source_track": "R10",
       "source_start": 449.0,
@@ -1836,7 +1846,7 @@
       "contextual_corrections": [
         {
           "from": "\\bKoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -1890,7 +1900,7 @@
     {
       "start": 458.78,
       "end": 460.62,
-      "text": "No, Cohen or Levi.",
+      "text": "No, kohen or Levi.",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 458.78,
@@ -1906,7 +1916,7 @@
       "contextual_corrections": [
         {
           "from": "\\bKoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -1915,7 +1925,7 @@
     {
       "start": 460.62,
       "end": 464.38,
-      "text": "Well, the Cohen was in thousands of years.",
+      "text": "Well, the kohen was in thousands of years.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 460.62,
@@ -1931,7 +1941,7 @@
       "contextual_corrections": [
         {
           "from": "\\bKoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -1955,7 +1965,7 @@
     {
       "start": 465.38,
       "end": 469.48,
-      "text": "But how come you could be a Cohen but still not be a Cohen?",
+      "text": "But how come you could be a Cohen but still not be a kohen?",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 465.38,
@@ -1970,10 +1980,10 @@
       "asr_original_text": "But how come you could be a Koin but still not be a Koin?",
       "contextual_corrections": [
         {
-          "from": "\\bKoin\\b",
-          "to": "Cohen",
-          "basis": "priestly family discussion",
-          "occurrences": 2
+          "from": "\\bcould be a Koin but still not be a Koin\\b",
+          "to": "could be a Cohen but still not be a kohen",
+          "basis": "surname contrasted with priestly status",
+          "occurrences": 1
         }
       ]
     },
@@ -1997,7 +2007,7 @@
         {
           "from": "\\bKoin\\b",
           "to": "Cohen",
-          "basis": "priestly family discussion",
+          "basis": "surname being explained",
           "occurrences": 1
         }
       ]
@@ -2022,7 +2032,7 @@
         {
           "from": "\\bKoin\\b",
           "to": "Cohen",
-          "basis": "priestly family discussion",
+          "basis": "surname being explained",
           "occurrences": 1
         }
       ]
@@ -2047,7 +2057,7 @@
         {
           "from": "\\bKoin\\b",
           "to": "Cohen",
-          "basis": "priestly family discussion",
+          "basis": "surname being explained",
           "occurrences": 1
         }
       ]
@@ -2055,7 +2065,7 @@
     {
       "start": 475.0,
       "end": 478.8,
-      "text": "But it must have come from being a Cohen, no?",
+      "text": "But it must have come from being a kohen, no?",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 475.0,
@@ -2071,7 +2081,7 @@
       "contextual_corrections": [
         {
           "from": "\\bKoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -2080,7 +2090,7 @@
     {
       "start": 478.8,
       "end": 481.90000000000003,
-      "text": "But not all the Cohns are Cohens.",
+      "text": "But not all the Cohns are kohanim.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 478.8,
@@ -2096,7 +2106,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoins\\b",
-          "to": "Cohens",
+          "to": "kohanim",
           "basis": "priestly family discussion",
           "occurrences": 1
         },
@@ -2126,7 +2136,7 @@
     {
       "start": 483.52000000000004,
       "end": 485.92,
-      "text": "How come not all the Cohns are Cohens?",
+      "text": "How come not all the Cohns are kohanim?",
       "speaker": "Multiple speakers",
       "source_track": "R10",
       "source_start": 483.52000000000004,
@@ -2142,7 +2152,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoins\\b",
-          "to": "Cohens",
+          "to": "kohanim",
           "basis": "priestly family discussion",
           "occurrences": 1
         },
@@ -2337,7 +2347,7 @@
     {
       "start": 531.6,
       "end": 538.6,
-      "text": "But wouldn't the Cohen or the Levi have something to do with what they were?",
+      "text": "But wouldn't the kohen or the Levi have something to do with what they were?",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 531.6,
@@ -2359,7 +2369,7 @@
         },
         {
           "from": "\\bcone\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -2368,7 +2378,7 @@
     {
       "start": 538.6,
       "end": 545.6,
-      "text": "A Cohen was...",
+      "text": "A kohen was...",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 538.6,
@@ -2384,7 +2394,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -2483,7 +2493,7 @@
     {
       "start": 587.52,
       "end": 595.72,
-      "text": "You had to give that for God. Oh yeah. So what after they got smaller the Cohen?",
+      "text": "You had to give that for God. Oh yeah. So what after they got smaller the kohen?",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 587.52,
@@ -2499,7 +2509,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -2598,7 +2608,7 @@
     {
       "start": 621.72,
       "end": 625.9,
-      "text": "And that's what they used to bring to the Cohen.",
+      "text": "And that's what they used to bring to the kohen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 621.72,
@@ -2614,7 +2624,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -2623,7 +2633,7 @@
     {
       "start": 625.9,
       "end": 628.96,
-      "text": "And the Cohen told them, this is enough.",
+      "text": "And the kohen told them, this is enough.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 625.9,
@@ -2639,7 +2649,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -2648,7 +2658,7 @@
     {
       "start": 628.96,
       "end": 631.82,
-      "text": "The Cohens were the priest's work.",
+      "text": "The kohanim were the priest's work.",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 628.96,
@@ -2664,7 +2674,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoins\\b",
-          "to": "Cohens",
+          "to": "kohanim",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -2673,7 +2683,7 @@
     {
       "start": 631.82,
       "end": 636.76,
-      "text": "The Cohen was the priest, yeah.",
+      "text": "The kohen was the priest, yeah.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 631.82,
@@ -2689,7 +2699,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -2698,7 +2708,7 @@
     {
       "start": 636.76,
       "end": 644.34,
-      "text": "Moses' brother was a Cohen.",
+      "text": "Moses' brother was a kohen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 636.76,
@@ -2714,7 +2724,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -2783,7 +2793,7 @@
     {
       "start": 650.96,
       "end": 654.64,
-      "text": "It was his brother, Aaron, was a Cohen, Aaron a Cohen.",
+      "text": "It was his brother, Aaron, was a kohen, Aaron a kohen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 650.96,
@@ -2799,7 +2809,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 2
         }
@@ -2808,7 +2818,7 @@
     {
       "start": 654.64,
       "end": 659.64,
-      "text": "And from him it goes, it goes to the generations, the Cohen.",
+      "text": "And from him it goes, it goes to the generations, the kohen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 654.64,
@@ -2824,7 +2834,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -2878,7 +2888,7 @@
     {
       "start": 672.32,
       "end": 680.96,
-      "text": "See, a Cohen, if his daughter have a child, even she's not married to a Cohen,",
+      "text": "See, a kohen, if his daughter have a child, even she's not married to a kohen,",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 672.32,
@@ -2894,7 +2904,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 2
         }
@@ -2903,7 +2913,7 @@
     {
       "start": 680.96,
       "end": 687.96,
-      "text": "You know, when you're not a Cohen's daughter, you have to make Sheve Bruchas for a baby.",
+      "text": "You know, when you're not a kohen's daughter, you have to make Sheve Bruchas for a baby.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 680.96,
@@ -2919,7 +2929,7 @@
       "contextual_corrections": [
         {
           "from": "\\bKohn's\\b",
-          "to": "Cohen's",
+          "to": "kohen's",
           "basis": "daughter's exemption from firstborn redemption",
           "occurrences": 1
         }
@@ -3008,7 +3018,7 @@
     {
       "start": 706.96,
       "end": 717.9200000000001,
-      "text": "But a Cohen's daughter, even she was not married to a Cohen, didn't have to make a pidyon",
+      "text": "But a kohen's daughter, even she was not married to a kohen, didn't have to make a pidyon",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 706.96,
@@ -3024,7 +3034,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 2
         },
@@ -3124,7 +3134,7 @@
     {
       "start": 723.9200000000001,
       "end": 730.82,
-      "text": "So here you are, a Cohen, and you didn't believe in it, huh?",
+      "text": "So here you are, a kohen, and you didn't believe in it, huh?",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 723.9200000000001,
@@ -3140,7 +3150,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -3164,7 +3174,7 @@
     {
       "start": 731.82,
       "end": 738.9200000000001,
-      "text": "And when you make a pidyon haben, a Cohen has to be present to make the price.",
+      "text": "And when you make a pidyon haben, a kohen has to be present to make the price.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 731.82,
@@ -3180,7 +3190,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         },
@@ -3210,7 +3220,7 @@
     {
       "start": 743.88,
       "end": 744.88,
-      "text": "were a Cohen.",
+      "text": "were a kohen.",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 743.88,
@@ -3226,7 +3236,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -3625,7 +3635,7 @@
     {
       "start": 848.98,
       "end": 853.54,
-      "text": "Same thing as with the Cohens.",
+      "text": "Same thing as with the kohanim.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 848.98,
@@ -3641,7 +3651,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoins\\b",
-          "to": "Cohens",
+          "to": "kohanim",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -3665,7 +3675,7 @@
     {
       "start": 858.58,
       "end": 863.38,
-      "text": "the Cohen was like a king.",
+      "text": "the kohen was like a king.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 858.58,
@@ -3681,7 +3691,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -3690,7 +3700,7 @@
     {
       "start": 863.38,
       "end": 867.62,
-      "text": "I have to think how to give to the Cohen.",
+      "text": "I have to think how to give to the kohen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 863.38,
@@ -3706,7 +3716,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         }
@@ -3745,7 +3755,7 @@
     {
       "start": 874.54,
       "end": 880.38,
-      "text": "And the sheep had a little sheep they used to bring to give it to the Cohen.",
+      "text": "And the sheep had a little sheep they used to bring to give it to the kohen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 874.54,
@@ -3761,7 +3771,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly family discussion",
           "occurrences": 1
         }

@@ -47,6 +47,8 @@ The contextual pass applies narrowly scoped corrections supported by nearby
 conversation and recurring terms across the tapes. Each changed passage keeps
 its original ASR wording and a correction record in canonical JSON, and is
 marked for audio review. The text drafts are regenerated from that JSON.
+In the priestly discussion, `kohen`/`kohanim` denote the religious status;
+`Cohen` and `Cohn` are retained when the speakers discuss surnames.
 
 ## Rebuild readers
 

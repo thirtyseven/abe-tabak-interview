@@ -13777,7 +13777,7 @@
     {
       "start": 3596.9,
       "end": 3599.5,
-      "text": "Usually, see, I'm a Cohen.",
+      "text": "Usually, see, I'm a kohen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 3596.9,
@@ -13793,7 +13793,7 @@
       "contextual_corrections": [
         {
           "from": "\\bcoin\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly marriage restriction",
           "occurrences": 1
         }
@@ -13877,7 +13877,7 @@
     {
       "start": 3610.3,
       "end": 3618.3,
-      "text": "I'm a Cohen. A Cohen. A certain title, a religious title. So the Cohen then...",
+      "text": "I'm a kohen. A kohen. A certain title, a religious title. So the kohen then...",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 3610.3,
@@ -13893,7 +13893,7 @@
       "contextual_corrections": [
         {
           "from": "\\bkoan\\b",
-          "to": "Cohen",
+          "to": "kohen",
           "basis": "priestly marriage restriction",
           "occurrences": 3
         }
@@ -13902,7 +13902,7 @@
     {
       "start": 3618.3,
       "end": 3619.3,
-      "text": "Oh, the Cohens can't marry.",
+      "text": "Oh, the kohanim can't marry.",
       "speaker": "Multiple speakers",
       "source_track": "R11",
       "source_start": 3618.3,
@@ -13918,7 +13918,7 @@
       "contextual_corrections": [
         {
           "from": "\\bkoans\\b",
-          "to": "Cohens",
+          "to": "kohanim",
           "basis": "priestly marriage restriction",
           "occurrences": 1
         }
