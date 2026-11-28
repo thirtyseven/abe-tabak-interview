@@ -34,6 +34,7 @@ python3 pipeline/build_remaining_transcripts.py \
   "/path/to/Abe Tabak tapes" \
   pipeline/output/transcripts-large \
   pipeline/output/diarization .
+python3 pipeline/apply_contextual_corrections.py
 ```
 
 The ASR rerun uses cached `mlx-community/whisper-large-v3-mlx` weights. The
@@ -42,6 +43,10 @@ its clusters without guessing identities, marks low-confidence passages, and
 replaces clear repeated-recognition runs with audio-check markers. Its readable
 text exports group nearby turns into timestamped paragraphs; canonical JSON
 retains passage timing. These drafts still require family listening and review.
+The contextual pass applies narrowly scoped corrections supported by nearby
+conversation and recurring terms across the tapes. Each changed passage keeps
+its original ASR wording and a correction record in canonical JSON, and is
+marked for audio review. The text drafts are regenerated from that JSON.
 
 ## Rebuild readers
 

@@ -10,7 +10,7 @@
       "duration_seconds": 2785.001
     }
   ],
-  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers.",
+  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio.",
   "speaker_method": "Provisional Pyannote Community-1 speaker turns. Speaker clusters are left unidentified pending family review.",
   "segments": [
     {
@@ -676,7 +676,7 @@
     {
       "start": 153.12,
       "end": 160.12,
-      "text": "The second time I remember that she went away to Ross again.",
+      "text": "The second time I remember that she went away to Warsaw again.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 153.12,
@@ -685,7 +685,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "The second time I remember that she went away to Ross again.",
+      "contextual_corrections": [
+        {
+          "from": "\\bRoss\\b",
+          "to": "Warsaw",
+          "basis": "operation destination named repeatedly",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4102,7 +4112,7 @@
     {
       "start": 1185.2,
       "end": 1189.0800000000002,
-      "text": "She wanted to find out about Krasnoborod.",
+      "text": "She wanted to find out about Krasnobród.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 1185.2,
@@ -4111,13 +4121,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "She wanted to find out about Krasnoborod.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasnoborod|Krasnoyarsk|Carson Broad)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 1189.0800000000002,
       "end": 1193.3000000000002,
-      "text": "So she came into Krasnoborod society.",
+      "text": "So she came into Krasnobród society.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 1189.0800000000002,
@@ -4126,7 +4146,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "So she came into Krasnoborod society.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasnoborod|Krasnoyarsk|Carson Broad)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4162,7 +4192,7 @@
     {
       "start": 1207.9199999999998,
       "end": 1215.46,
-      "text": "But she came to the Krasnoyarsk and decided to find out if somebody's alive in her family.",
+      "text": "But she came to the Krasnobród and decided to find out if somebody's alive in her family.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 1207.9199999999998,
@@ -4171,13 +4201,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "But she came to the Krasnoyarsk and decided to find out if somebody's alive in her family.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasnoborod|Krasnoyarsk|Carson Broad)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 1215.46,
       "end": 1221.54,
-      "text": "So they asked her, who are you from Krasnoyarsk?",
+      "text": "So they asked her, who are you from Krasnobród?",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 1215.46,
@@ -4186,7 +4226,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "So they asked her, who are you from Krasnoyarsk?",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasnoborod|Krasnoyarsk|Carson Broad)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4282,7 +4332,7 @@
     {
       "start": 1258.1399999999999,
       "end": 1263.6399999999999,
-      "text": "She was ashamed to, because in Krasnoyarsk, she was ashamed, Yassel Lewis.",
+      "text": "She was ashamed to, because in Krasnobród, she was ashamed, Yassel Lewis.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 1258.1399999999999,
@@ -4291,7 +4341,17 @@
       "needs_review": true,
       "speaker_confidence": 0.9799,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "She was ashamed to, because in Krasnoyarsk, she was ashamed, Yassel Lewis.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasnoborod|Krasnoyarsk|Carson Broad)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4717,7 +4777,7 @@
     {
       "start": 1370.56,
       "end": 1376.56,
-      "text": "Finally they decided to leave her and then the noise had come.",
+      "text": "Finally they decided to leave her and then the nursing home.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 1370.56,
@@ -4726,13 +4786,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Finally they decided to leave her and then the noise had come.",
+      "contextual_corrections": [
+        {
+          "from": "\\bnoise had come\\b",
+          "to": "nursing home",
+          "basis": "elder care account",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 1376.56,
       "end": 1378.8999999999999,
-      "text": "And the noise had come, the memories.",
+      "text": "And the nursing home, the memories.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 1376.56,
@@ -4741,7 +4811,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And the noise had come, the memories.",
+      "contextual_corrections": [
+        {
+          "from": "\\bnoise had come\\b",
+          "to": "nursing home",
+          "basis": "elder care account",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4882,7 +4962,7 @@
     {
       "start": 1400.42,
       "end": 1401.42,
-      "text": "Nice and come, they gave her another nice and come.",
+      "text": "Nursing home, they gave her another nursing home.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 1400.42,
@@ -4891,7 +4971,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Nice and come, they gave her another nice and come.",
+      "contextual_corrections": [
+        {
+          "from": "\\bnice.and.come\\b",
+          "to": "nursing home",
+          "basis": "elder care account",
+          "occurrences": 2
+        }
       ]
     },
     {
@@ -5182,7 +5272,7 @@
     {
       "start": 1473.96,
       "end": 1477.96,
-      "text": "that nice-and-come, she introduced me to that man.",
+      "text": "that nursing home, she introduced me to that man.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 1473.96,
@@ -5191,7 +5281,17 @@
       "needs_review": true,
       "speaker_confidence": 0.857,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "that nice-and-come, she introduced me to that man.",
+      "contextual_corrections": [
+        {
+          "from": "\\bnice.and.come\\b",
+          "to": "nursing home",
+          "basis": "elder care account",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -5272,7 +5372,7 @@
     {
       "start": 1509.96,
       "end": 1512.96,
-      "text": "And I took her back to the ice and clam.",
+      "text": "And I took her back to the nursing home.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 1509.96,
@@ -5281,7 +5381,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And I took her back to the ice and clam.",
+      "contextual_corrections": [
+        {
+          "from": "\\bice and clam\\b",
+          "to": "nursing home",
+          "basis": "elder care account",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -5302,7 +5412,7 @@
     {
       "start": 1514.96,
       "end": 1517.96,
-      "text": "She didn't want to go in the ice and clam.",
+      "text": "She didn't want to go in the nursing home.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 1514.96,
@@ -5311,7 +5421,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "She didn't want to go in the ice and clam.",
+      "contextual_corrections": [
+        {
+          "from": "\\bice and clam\\b",
+          "to": "nursing home",
+          "basis": "elder care account",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -6054,7 +6174,7 @@
     {
       "start": 1715.04,
       "end": 1724.28,
-      "text": "And the beginning, when the noise had come, her mind was very good.",
+      "text": "And the beginning, when the nursing home, her mind was very good.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 1715.04,
@@ -6063,7 +6183,17 @@
       "needs_review": true,
       "speaker_confidence": 0.6971,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And the beginning, when the noise had come, her mind was very good.",
+      "contextual_corrections": [
+        {
+          "from": "\\bnoise had come\\b",
+          "to": "nursing home",
+          "basis": "elder care account",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -6519,7 +6649,7 @@
     {
       "start": 1816.6399999999999,
       "end": 1820.74,
-      "text": "That was the last. So how many Jews was in Krasnoyarsk?",
+      "text": "That was the last. So how many Jews was in Krasnobród?",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 1816.6399999999999,
@@ -6528,7 +6658,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "That was the last. So how many Jews was in Krasnoyarsk?",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasnoborod|Krasnoyarsk|Carson Broad)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7149,7 +7289,7 @@
     {
       "start": 1971.14,
       "end": 1973.1000000000001,
-      "text": "They used to live in Tom's Shelf.",
+      "text": "They used to live in Tomaszów.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 1971.14,
@@ -7158,7 +7298,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "They used to live in Tom's Shelf.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Tomšov|Tomscher|Tom's Shelf)\\b",
+          "to": "Tomaszów",
+          "basis": "established nearby town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7269,7 +7419,7 @@
     {
       "start": 1995.3000000000002,
       "end": 1997.7800000000002,
-      "text": "In Carson Broad, we had a lake.",
+      "text": "In Krasnobród, we had a lake.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 1995.3000000000002,
@@ -7278,7 +7428,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "In Carson Broad, we had a lake.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasnoborod|Krasnoyarsk|Carson Broad)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -8499,7 +8659,7 @@
     {
       "start": 2273.72,
       "end": 2294.54,
-      "text": "Once I went to that office, and Mama was staying and selling ice cream and lemonade and pretzels to the peasants. I got an answer from the Haider. I figured I'll go to Mama.",
+      "text": "Once I went to that office, and Mama was staying and selling ice cream and lemonade and pretzels to the peasants. I got an answer from the Cheder. I figured I'll go to Mama.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 2273.72,
@@ -8508,7 +8668,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Once I went to that office, and Mama was staying and selling ice cream and lemonade and pretzels to the peasants. I got an answer from the Haider. I figured I'll go to Mama.",
+      "contextual_corrections": [
+        {
+          "from": "\\bHaider\\b",
+          "to": "cheder",
+          "basis": "child returning from Jewish school",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -9609,7 +9779,7 @@
     {
       "start": 2581.6,
       "end": 2586.6,
-      "text": "And we moved to Tomšov.",
+      "text": "And we moved to Tomaszów.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 2581.6,
@@ -9618,7 +9788,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And we moved to Tomšov.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Tomšov|Tomscher|Tom's Shelf)\\b",
+          "to": "Tomaszów",
+          "basis": "established nearby town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -9669,7 +9849,7 @@
     {
       "start": 2596.6,
       "end": 2600.6,
-      "text": "Tomšov, they had those places for soldiers.",
+      "text": "Tomaszów, they had those places for soldiers.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 2596.6,
@@ -9678,7 +9858,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Tomšov, they had those places for soldiers.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Tomšov|Tomscher|Tom's Shelf)\\b",
+          "to": "Tomaszów",
+          "basis": "established nearby town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -9879,7 +10069,7 @@
     {
       "start": 2632.6,
       "end": 2634.6,
-      "text": "They were staying in Tomscher.",
+      "text": "They were staying in Tomaszów.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R09",
       "source_start": 2632.6,
@@ -9888,7 +10078,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "They were staying in Tomscher.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Tomšov|Tomscher|Tom's Shelf)\\b",
+          "to": "Tomaszów",
+          "basis": "established nearby town",
+          "occurrences": 1
+        }
       ]
     },
     {

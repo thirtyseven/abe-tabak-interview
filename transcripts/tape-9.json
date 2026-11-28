@@ -10,13 +10,13 @@
       "duration_seconds": 430.266
     }
   ],
-  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers.",
+  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio.",
   "speaker_method": "Provisional Pyannote Community-1 speaker turns. Speaker clusters are left unidentified pending family review.",
   "segments": [
     {
       "start": 0.0,
       "end": 7.0,
-      "text": "The Belzer Rebbe. The Belzer Rebbe was the only Rebbe in Poland that could chase out a baby.",
+      "text": "The Belzer Rebbe. The Belzer Rebbe was the only Rebbe in Poland that could chase out a dybbuk.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R14",
       "source_start": 0.0,
@@ -25,13 +25,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "The Belzer Rebbe. The Belzer Rebbe was the only Rebbe in Poland that could chase out a baby.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:a baby|the baby)\\b",
+          "to": "a dybbuk",
+          "basis": "possession story, dybbuk identified in next passage",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 7.0,
       "end": 11.0,
-      "text": "They used to bring him. He could drive out a baby.",
+      "text": "They used to bring him. He could drive out a dybbuk.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R14",
       "source_start": 7.0,
@@ -40,7 +50,17 @@
       "needs_review": true,
       "speaker_confidence": 0.8869,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "They used to bring him. He could drive out a baby.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:a baby|the baby)\\b",
+          "to": "a dybbuk",
+          "basis": "possession story, dybbuk identified in next passage",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -166,7 +186,7 @@
     {
       "start": 40.0,
       "end": 42.0,
-      "text": "So they took him to the Bells and Rabbits.",
+      "text": "So they took him to the Belzer Rebbe.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R14",
       "source_start": 40.0,
@@ -175,7 +195,17 @@
       "needs_review": true,
       "speaker_confidence": 0.8737,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "So they took him to the Bells and Rabbits.",
+      "contextual_corrections": [
+        {
+          "from": "\\bBells and Rabbits\\b",
+          "to": "Belzer Rebbe",
+          "basis": "same rabbi named in opening",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -211,7 +241,7 @@
     {
       "start": 48.0,
       "end": 52.24,
-      "text": "through he passed by to Belz to go to the rabbit.",
+      "text": "through he passed by to Belz to go to the rabbi.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R14",
       "source_start": 48.0,
@@ -220,7 +250,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "through he passed by to Belz to go to the rabbit.",
+      "contextual_corrections": [
+        {
+          "from": "\\brabbit\\b",
+          "to": "rabbi",
+          "basis": "religious leader in the same account",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -301,7 +341,7 @@
     {
       "start": 75.12,
       "end": 78.12,
-      "text": "after she came back from the Bells of Rabban.",
+      "text": "after she came back from the Belzer Rebbe.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R14",
       "source_start": 75.12,
@@ -310,13 +350,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "after she came back from the Bells of Rabban.",
+      "contextual_corrections": [
+        {
+          "from": "\\bBells of Rabban\\b",
+          "to": "Belzer Rebbe",
+          "basis": "same rabbi named in opening",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 78.12,
       "end": 83.12,
-      "text": "So she recommended to a Christian woman to go to the Bells of Rabban also to go to the Bells of Rabban.",
+      "text": "So she recommended to a Christian woman to go to the Belzer Rebbe also to go to the Belzer Rebbe.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R14",
       "source_start": 78.12,
@@ -325,13 +375,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "So she recommended to a Christian woman to go to the Bells of Rabban also to go to the Bells of Rabban.",
+      "contextual_corrections": [
+        {
+          "from": "\\bBells of Rabban\\b",
+          "to": "Belzer Rebbe",
+          "basis": "same rabbi named in opening",
+          "occurrences": 2
+        }
       ]
     },
     {
       "start": 83.12,
       "end": 88.12,
-      "text": "So the Rabbi said to Siddhu, I say, if you go to the Bells of Rabban, I'm not going to go.",
+      "text": "So the Rabbi said to Siddhu, I say, if you go to the Belzer Rebbe, I'm not going to go.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R14",
       "source_start": 83.12,
@@ -340,7 +400,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "So the Rabbi said to Siddhu, I say, if you go to the Bells of Rabban, I'm not going to go.",
+      "contextual_corrections": [
+        {
+          "from": "\\bBells of Rabban\\b",
+          "to": "Belzer Rebbe",
+          "basis": "same rabbi named in opening",
+          "occurrences": 1
+        }
       ]
     },
     {

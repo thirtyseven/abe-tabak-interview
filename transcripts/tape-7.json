@@ -10,7 +10,7 @@
       "duration_seconds": 4046.983
     }
   ],
-  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers.",
+  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio.",
   "speaker_method": "Provisional Pyannote Community-1 speaker turns. Speaker clusters are left unidentified pending family review.",
   "segments": [
     {
@@ -3871,7 +3871,7 @@
     {
       "start": 1004.1,
       "end": 1005.0600000000001,
-      "text": "Was it piece work?",
+      "text": "Was it piecework?",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 1004.1,
@@ -3880,13 +3880,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Was it piece work?",
+      "contextual_corrections": [
+        {
+          "from": "\\bpiece work\\b",
+          "to": "piecework",
+          "basis": "pay by number of shoes completed",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 1005.34,
       "end": 1005.94,
-      "text": "Piece work.",
+      "text": "Piecework.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 1005.34,
@@ -3895,7 +3905,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Piece work.",
+      "contextual_corrections": [
+        {
+          "from": "\\bpiece work\\b",
+          "to": "piecework",
+          "basis": "pay by number of shoes completed",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4141,7 +4161,7 @@
     {
       "start": 1057.96,
       "end": 1064.8,
-      "text": "I stayed there a day, and the farmer came all the time to take a look.",
+      "text": "I stayed there a day, and the foreman came all the time to take a look.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 1057.96,
@@ -4150,7 +4170,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "I stayed there a day, and the farmer came all the time to take a look.",
+      "contextual_corrections": [
+        {
+          "from": "\\bfarmer\\b",
+          "to": "foreman",
+          "basis": "shoe factory supervisor",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4456,7 +4486,7 @@
     {
       "start": 1160.16,
       "end": 1166.16,
-      "text": "I was the only one, whatever came in void, they gave it to me.",
+      "text": "I was the only one, whatever came in work, they gave it to me.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 1160.16,
@@ -4465,13 +4495,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "I was the only one, whatever came in void, they gave it to me.",
+      "contextual_corrections": [
+        {
+          "from": "\\bvoid\\b",
+          "to": "work",
+          "basis": "factory work allocation",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 1166.16,
       "end": 1170.16,
-      "text": "They used to put away by my table, the whole day void.",
+      "text": "They used to put away by my table, the whole day work.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 1166.16,
@@ -4480,7 +4520,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "They used to put away by my table, the whole day void.",
+      "contextual_corrections": [
+        {
+          "from": "\\bvoid\\b",
+          "to": "work",
+          "basis": "factory work allocation",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4531,7 +4581,7 @@
     {
       "start": 1186.16,
       "end": 1193.76,
-      "text": "long time and my grandma came that time from Europe and she asked me how much you make.",
+      "text": "long time and my Mama came that time from Europe and she asked me how much you make.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 1186.16,
@@ -4540,7 +4590,17 @@
       "needs_review": true,
       "speaker_confidence": 0.9539,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "long time and my grandma came that time from Europe and she asked me how much you make.",
+      "contextual_corrections": [
+        {
+          "from": "\\bgrandma\\b",
+          "to": "Mama",
+          "basis": "wife's arrival from Europe",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4756,7 +4816,7 @@
     {
       "start": 1263.76,
       "end": 1266.76,
-      "text": "So, and they made new less.",
+      "text": "So, and they made new lasts.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 1263.76,
@@ -4765,7 +4825,17 @@
       "needs_review": true,
       "speaker_confidence": 0.929,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "So, and they made new less.",
+      "contextual_corrections": [
+        {
+          "from": "\\bnew less\\b",
+          "to": "new lasts",
+          "basis": "new shoe forms after style change",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -5131,7 +5201,7 @@
     {
       "start": 1332.76,
       "end": 1335.76,
-      "text": "We finished the work and we used to go to Kuniyaga to bathe.",
+      "text": "We finished the work and we used to go to Coney Island to bathe.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 1332.76,
@@ -5140,7 +5210,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "We finished the work and we used to go to Kuniyaga to bathe.",
+      "contextual_corrections": [
+        {
+          "from": "\\bKuniyaga\\b",
+          "to": "Coney Island",
+          "basis": "New York bathing destination",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -5941,7 +6021,7 @@
     {
       "start": 1522.14,
       "end": 1523.2800000000002,
-      "text": "I want me I should be a farmer.",
+      "text": "I want me I should be a foreman.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 1522.14,
@@ -5950,7 +6030,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "I want me I should be a farmer.",
+      "contextual_corrections": [
+        {
+          "from": "\\bfarmer\\b",
+          "to": "foreman",
+          "basis": "shoe factory supervisor",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -6001,7 +6091,7 @@
     {
       "start": 1537.1000000000001,
       "end": 1542.8600000000001,
-      "text": "And I came up, he needed a man, a farmer.",
+      "text": "And I came up, he needed a man, a foreman.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 1537.1000000000001,
@@ -6010,7 +6100,17 @@
       "needs_review": true,
       "speaker_confidence": 0.906,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And I came up, he needed a man, a farmer.",
+      "contextual_corrections": [
+        {
+          "from": "\\bfarmer\\b",
+          "to": "foreman",
+          "basis": "shoe factory supervisor",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -6241,7 +6341,7 @@
     {
       "start": 1591.12,
       "end": 1599.66,
-      "text": "So I told him, if you have a job for me to work, peace work, I'll work.",
+      "text": "So I told him, if you have a job for me to work, piecework, I'll work.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 1591.12,
@@ -6250,7 +6350,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "So I told him, if you have a job for me to work, peace work, I'll work.",
+      "contextual_corrections": [
+        {
+          "from": "\\bpeace work\\b",
+          "to": "piecework",
+          "basis": "pay by number of shoes completed",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -6841,7 +6951,7 @@
     {
       "start": 1734.0400000000002,
       "end": 1737.7,
-      "text": "you know, wooden, wooden less when you make the shoes.",
+      "text": "you know, wooden, wooden lasts when you make the shoes.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 1734.0400000000002,
@@ -6850,7 +6960,17 @@
       "needs_review": true,
       "speaker_confidence": 0.9804,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "you know, wooden, wooden less when you make the shoes.",
+      "contextual_corrections": [
+        {
+          "from": "\\bwooden less\\b",
+          "to": "wooden lasts",
+          "basis": "shoe forms described explicitly",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7471,7 +7591,7 @@
     {
       "start": 1872.98,
       "end": 1876.98,
-      "text": "And that super tender told him,",
+      "text": "And that superintendent told him,",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 1872.98,
@@ -7480,7 +7600,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And that super tender told him,",
+      "contextual_corrections": [
+        {
+          "from": "\\bsuper tender\\b",
+          "to": "superintendent",
+          "basis": "factory supervisor",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7501,7 +7631,7 @@
     {
       "start": 1881.98,
       "end": 1885.98,
-      "text": "Do you have to pay for lust and you have to pay for that?",
+      "text": "Do you have to pay for lasts and you have to pay for that?",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 1881.98,
@@ -7510,7 +7640,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Do you have to pay for lust and you have to pay for that?",
+      "contextual_corrections": [
+        {
+          "from": "\\blust\\b",
+          "to": "lasts",
+          "basis": "shoe forms in factory bill",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7861,7 +8001,7 @@
     {
       "start": 1967.86,
       "end": 1970.86,
-      "text": "I went up to that place where I was a farmer,",
+      "text": "I went up to that place where I was a foreman,",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 1967.86,
@@ -7870,13 +8010,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "I went up to that place where I was a farmer,",
+      "contextual_corrections": [
+        {
+          "from": "\\bfarmer\\b",
+          "to": "foreman",
+          "basis": "shoe factory supervisor",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 1970.86,
       "end": 1974.86,
-      "text": "but I told him he doesn't need no farmer.",
+      "text": "but I told him he doesn't need no foreman.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 1970.86,
@@ -7885,7 +8035,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "but I told him he doesn't need no farmer.",
+      "contextual_corrections": [
+        {
+          "from": "\\bfarmer\\b",
+          "to": "foreman",
+          "basis": "shoe factory supervisor",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -8101,7 +8261,7 @@
     {
       "start": 2009.7199999999998,
       "end": 2012.36,
-      "text": "So you stopped doing piece work and were doing foreman stuff?",
+      "text": "So you stopped doing piecework and were doing foreman stuff?",
       "speaker": "Unidentified speaker 2",
       "source_track": "R12",
       "source_start": 2009.7199999999998,
@@ -8110,7 +8270,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "So you stopped doing piece work and were doing foreman stuff?",
+      "contextual_corrections": [
+        {
+          "from": "\\bpiece work\\b",
+          "to": "piecework",
+          "basis": "pay by number of shoes completed",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -8551,7 +8721,7 @@
     {
       "start": 2102.58,
       "end": 2106.84,
-      "text": "Just with your own piece work or being a foreman?",
+      "text": "Just with your own piecework or being a foreman?",
       "speaker": "Unidentified speaker 2",
       "source_track": "R12",
       "source_start": 2102.58,
@@ -8560,13 +8730,23 @@
       "needs_review": true,
       "speaker_confidence": 0.7984,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Just with your own piece work or being a foreman?",
+      "contextual_corrections": [
+        {
+          "from": "\\bpiece work\\b",
+          "to": "piecework",
+          "basis": "pay by number of shoes completed",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 2106.84,
       "end": 2109.14,
-      "text": "No, a foreman doesn't work piece work, big work.",
+      "text": "No, a foreman doesn't work piecework, big work.",
       "speaker": "Unidentified speaker 2",
       "source_track": "R12",
       "source_start": 2106.84,
@@ -8575,7 +8755,17 @@
       "needs_review": true,
       "speaker_confidence": 0.9039,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "No, a foreman doesn't work piece work, big work.",
+      "contextual_corrections": [
+        {
+          "from": "\\bpiece work\\b",
+          "to": "piecework",
+          "basis": "pay by number of shoes completed",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -10261,7 +10451,7 @@
     {
       "start": 2518.2400000000002,
       "end": 2523.2200000000003,
-      "text": "All the factors, practically all the factors moved out from New York.",
+      "text": "All the factories, practically all the factories moved out from New York.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R12",
       "source_start": 2518.2400000000002,
@@ -10270,7 +10460,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "All the factors, practically all the factors moved out from New York.",
+      "contextual_corrections": [
+        {
+          "from": "\\bfactors\\b",
+          "to": "factories",
+          "basis": "manufacturers relocating to Pennsylvania",
+          "occurrences": 2
+        }
       ]
     },
     {

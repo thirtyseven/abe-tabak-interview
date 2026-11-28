@@ -10,7 +10,7 @@
       "duration_seconds": 3000.413
     }
   ],
-  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers.",
+  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio.",
   "speaker_method": "Provisional Pyannote Community-1 speaker turns. Speaker clusters are left unidentified pending family review.",
   "segments": [
     {
@@ -1801,7 +1801,7 @@
     {
       "start": 458.98,
       "end": 460.98,
-      "text": "Triple East.",
+      "text": "Triple E's.",
       "speaker": "Unidentified speaker 5",
       "source_track": "R13",
       "source_start": 458.98,
@@ -1810,13 +1810,23 @@
       "needs_review": true,
       "speaker_confidence": 0.6625,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Triple East.",
+      "contextual_corrections": [
+        {
+          "from": "\\bTriple East\\b",
+          "to": "triple E's",
+          "basis": "wide shoe sizes",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 460.98,
       "end": 465.98,
-      "text": "So we ordered new lasts, triple East and East.",
+      "text": "So we ordered new lasts, triple E's and E's.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 460.98,
@@ -1825,13 +1835,29 @@
       "needs_review": true,
       "speaker_confidence": 0.9417,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "So we ordered new lasts, triple East and East.",
+      "contextual_corrections": [
+        {
+          "from": "\\bTriple East\\b",
+          "to": "triple E's",
+          "basis": "wide shoe sizes",
+          "occurrences": 1
+        },
+        {
+          "from": "\\band East\\b",
+          "to": "and E's",
+          "basis": "shoe sizes listed with triple E's",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 465.98,
       "end": 468.98,
-      "text": "Double East and triple East.",
+      "text": "Double E's and triple E's.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 465.98,
@@ -1840,13 +1866,29 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Double East and triple East.",
+      "contextual_corrections": [
+        {
+          "from": "\\bTriple East\\b",
+          "to": "triple E's",
+          "basis": "wide shoe sizes",
+          "occurrences": 1
+        },
+        {
+          "from": "\\bDouble East\\b",
+          "to": "double E's",
+          "basis": "wide shoe sizes",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 468.98,
       "end": 470.98,
-      "text": "And East, three.",
+      "text": "And E's, three.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 468.98,
@@ -1855,7 +1897,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And East, three.",
+      "contextual_corrections": [
+        {
+          "from": "\\band East\\b",
+          "to": "and E's",
+          "basis": "shoe sizes listed with triple E's",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -1891,7 +1943,7 @@
     {
       "start": 476.98,
       "end": 479.98,
-      "text": "We started to make those triple East shoes.",
+      "text": "We started to make those triple E's shoes.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 476.98,
@@ -1900,7 +1952,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "We started to make those triple East shoes.",
+      "contextual_corrections": [
+        {
+          "from": "\\bTriple East\\b",
+          "to": "triple E's",
+          "basis": "wide shoe sizes",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4366,7 +4428,7 @@
     {
       "start": 1082.66,
       "end": 1101.2,
-      "text": "So I go in, because I knew the father, it was the father of a son, the father died, but I knew the father. He needed a farmer. I go in to him, $150 a week. I stay a couple of weeks.",
+      "text": "So I go in, because I knew the father, it was the father of a son, the father died, but I knew the father. He needed a foreman. I go in to him, $150 a week. I stay a couple of weeks.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 1082.66,
@@ -4375,7 +4437,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "So I go in, because I knew the father, it was the father of a son, the father died, but I knew the father. He needed a farmer. I go in to him, $150 a week. I stay a couple of weeks.",
+      "contextual_corrections": [
+        {
+          "from": "\\bfarmer\\b",
+          "to": "foreman",
+          "basis": "factory supervisor job",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4621,7 +4693,7 @@
     {
       "start": 1169.9399999999998,
       "end": 1171.84,
-      "text": "at Wooden Hills from a German Jew.",
+      "text": "at Wooden heels from a German Jew.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 1169.9399999999998,
@@ -4630,7 +4702,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "at Wooden Hills from a German Jew.",
+      "contextual_corrections": [
+        {
+          "from": "\\bWooden Hills\\b",
+          "to": "wooden heels",
+          "basis": "shoe components sold by supplier",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4876,7 +4958,7 @@
     {
       "start": 1234.58,
       "end": 1241.22,
-      "text": "It's $275. I would give you, he said, but I have a super tender.",
+      "text": "It's $275. I would give you, he said, but I have a superintendent.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 1234.58,
@@ -4885,7 +4967,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "It's $275. I would give you, he said, but I have a super tender.",
+      "contextual_corrections": [
+        {
+          "from": "\\bsuper tender\\b",
+          "to": "superintendent",
+          "basis": "factory supervisor",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4951,7 +5043,7 @@
     {
       "start": 1257.62,
       "end": 1260.6399999999999,
-      "text": "Sunday I should go out there, meet the super tender.",
+      "text": "Sunday I should go out there, meet the superintendent.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 1257.62,
@@ -4960,7 +5052,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Sunday I should go out there, meet the super tender.",
+      "contextual_corrections": [
+        {
+          "from": "\\bsuper tender\\b",
+          "to": "superintendent",
+          "basis": "factory supervisor",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -5071,7 +5173,7 @@
     {
       "start": 1288.18,
       "end": 1293.0800000000002,
-      "text": "So the super told me, he bought a lot of lusts and they're too big.",
+      "text": "So the super told me, he bought a lot of lasts and they're too big.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 1288.18,
@@ -5080,7 +5182,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "So the super told me, he bought a lot of lusts and they're too big.",
+      "contextual_corrections": [
+        {
+          "from": "\\blusts\\b",
+          "to": "lasts",
+          "basis": "shoe forms being resized",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -6211,7 +6323,7 @@
     {
       "start": 1580.1599999999999,
       "end": 1582.4399999999998,
-      "text": "in this factory, they're going to make money.",
+      "text": "in this factor, they're going to make money.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 1580.1599999999999,
@@ -6220,7 +6332,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "in this factory, they're going to make money.",
+      "contextual_corrections": [
+        {
+          "from": "\\bfactory\\b",
+          "to": "factor",
+          "basis": "lender defined in the next exchange",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -6346,7 +6468,7 @@
     {
       "start": 1630.9,
       "end": 1636.9,
-      "text": "off our job, but the factory told us we have a too big expense.",
+      "text": "off our job, but the factor told us we have a too big expense.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 1630.9,
@@ -6355,7 +6477,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "off our job, but the factory told us we have a too big expense.",
+      "contextual_corrections": [
+        {
+          "from": "\\bfactory\\b",
+          "to": "factor",
+          "basis": "lender defined in the next exchange",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -6391,7 +6523,7 @@
     {
       "start": 1642.9,
       "end": 1644.9,
-      "text": "The factory's a wholesaling company?",
+      "text": "The factor's a wholesaling company?",
       "speaker": "Unidentified speaker 5",
       "source_track": "R13",
       "source_start": 1642.9,
@@ -6400,13 +6532,23 @@
       "needs_review": true,
       "speaker_confidence": 0.9716,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "The factory's a wholesaling company?",
+      "contextual_corrections": [
+        {
+          "from": "\\bfactory\\b",
+          "to": "factor",
+          "basis": "lender defined in the next exchange",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 1644.9,
       "end": 1646.66,
-      "text": "Factory is a place to factor.",
+      "text": "Factor is a place to factor.",
       "speaker": "Multiple speakers",
       "source_track": "R13",
       "source_start": 1644.9,
@@ -6415,7 +6557,17 @@
       "needs_review": true,
       "speaker_confidence": 0.6449,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Factory is a place to factor.",
+      "contextual_corrections": [
+        {
+          "from": "\\bfactory\\b",
+          "to": "factor",
+          "basis": "lender defined in the next exchange",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7846,7 +7998,7 @@
     {
       "start": 1943.26,
       "end": 1944.0600000000002,
-      "text": "it wasn't peace work",
+      "text": "it wasn't piecework",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 1943.26,
@@ -7855,13 +8007,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "it wasn't peace work",
+      "contextual_corrections": [
+        {
+          "from": "\\bpeace work\\b",
+          "to": "piecework",
+          "basis": "shoe factory pay by output",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 1944.0600000000002,
       "end": 1945.04,
-      "text": "it wasn't peace work",
+      "text": "it wasn't piecework",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 1944.0600000000002,
@@ -7870,7 +8032,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "it wasn't peace work",
+      "contextual_corrections": [
+        {
+          "from": "\\bpeace work\\b",
+          "to": "piecework",
+          "basis": "shoe factory pay by output",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -10561,7 +10733,7 @@
     {
       "start": 2504.38,
       "end": 2508.76,
-      "text": "And it was an art-hearted man in Tomšev.",
+      "text": "And it was an art-hearted man in Tomaszów.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2504.38,
@@ -10570,7 +10742,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And it was an art-hearted man in Tomšev.",
+      "contextual_corrections": [
+        {
+          "from": "\\bTomšev\\b",
+          "to": "Tomaszów",
+          "basis": "established nearby town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -10636,7 +10818,7 @@
     {
       "start": 2523.0,
       "end": 2525.52,
-      "text": "And they made the chippah, they made it on the cemetery.",
+      "text": "And they made the chuppah, they made it on the cemetery.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2523.0,
@@ -10645,7 +10827,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And they made the chippah, they made it on the cemetery.",
+      "contextual_corrections": [
+        {
+          "from": "\\bchippah\\b",
+          "to": "chuppah",
+          "basis": "Jewish wedding canopy",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -10996,7 +11188,7 @@
     {
       "start": 2583.7799999999997,
       "end": 2585.3999999999996,
-      "text": "She was a mate and a zamish.",
+      "text": "She was a mate and a Zamość.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2583.7799999999997,
@@ -11005,13 +11197,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "She was a mate and a zamish.",
+      "contextual_corrections": [
+        {
+          "from": "\\bzamish\\b",
+          "to": "Zamość",
+          "basis": "regional town in marriage account",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 2586.16,
       "end": 2588.3399999999997,
-      "text": "She was a mate and zamish.",
+      "text": "She was a mate and Zamość.",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2586.16,
@@ -11020,7 +11222,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "She was a mate and zamish.",
+      "contextual_corrections": [
+        {
+          "from": "\\bzamish\\b",
+          "to": "Zamość",
+          "basis": "regional town in marriage account",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -12226,7 +12438,7 @@
     {
       "start": 2842.7400000000002,
       "end": 2845.82,
-      "text": "And then, when it comes to the chippah,",
+      "text": "And then, when it comes to the chuppah,",
       "speaker": "Unidentified speaker 4",
       "source_track": "R13",
       "source_start": 2842.7400000000002,
@@ -12235,7 +12447,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And then, when it comes to the chippah,",
+      "contextual_corrections": [
+        {
+          "from": "\\bchippah\\b",
+          "to": "chuppah",
+          "basis": "Jewish wedding canopy",
+          "occurrences": 1
+        }
       ]
     },
     {

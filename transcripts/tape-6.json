@@ -10,7 +10,7 @@
       "duration_seconds": 4030.845
     }
   ],
-  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers.",
+  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio.",
   "speaker_method": "Provisional Pyannote Community-1 speaker turns. Speaker clusters are left unidentified pending family review.",
   "segments": [
     {
@@ -76,7 +76,7 @@
     {
       "start": 21.6,
       "end": 26.080000000000002,
-      "text": "In Krasnoborod there was no shoemaker put out any signs.",
+      "text": "In Krasnobród there was no shoemaker put out any signs.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 21.6,
@@ -85,7 +85,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "In Krasnoborod there was no shoemaker put out any signs.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasnoborod|Krasnobor|Krasnobot|Krasnoborz)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -886,7 +896,7 @@
     {
       "start": 303.42,
       "end": 306.42,
-      "text": "The war broke out in Krasnoborod.",
+      "text": "The war broke out in Krasnobród.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 303.42,
@@ -895,7 +905,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "The war broke out in Krasnoborod.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasnoborod|Krasnobor|Krasnobot|Krasnoborz)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -946,7 +966,7 @@
     {
       "start": 317.44,
       "end": 325.44,
-      "text": "They took out everybody from the shore, all men.",
+      "text": "They took out everybody from the shul, all men.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 317.44,
@@ -955,7 +975,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "They took out everybody from the shore, all men.",
+      "contextual_corrections": [
+        {
+          "from": "\\bshore\\b",
+          "to": "shul",
+          "basis": "men taken from synagogue on Shabbos",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -1561,7 +1591,7 @@
     {
       "start": 518.5,
       "end": 533.12,
-      "text": "They figured the Germans are going to come this way, to Tomshov, and the Russians will trap them. They just came another way. They didn't even use them.",
+      "text": "They figured the Germans are going to come this way, to Tomaszów, and the Russians will trap them. They just came another way. They didn't even use them.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 518.5,
@@ -1570,13 +1600,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "They figured the Germans are going to come this way, to Tomshov, and the Russians will trap them. They just came another way. They didn't even use them.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Tomshov|Tomshoff|Tom Shuff|Tomšov|Tomashov|Tomšev)\\b",
+          "to": "Tomaszów",
+          "basis": "established nearby town",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 533.12,
       "end": 549.12,
-      "text": "The Germans came to get us right. After they gave an order, all the people that live in Krasnobor have to evacuate.",
+      "text": "The Germans came to get us right. After they gave an order, all the people that live in Krasnobród have to evacuate.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 533.12,
@@ -1585,7 +1625,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "The Germans came to get us right. After they gave an order, all the people that live in Krasnobor have to evacuate.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasnoborod|Krasnobor|Krasnobot|Krasnoborz)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -2086,7 +2136,7 @@
     {
       "start": 695.82,
       "end": 699.82,
-      "text": "And they took us to Zamesh.",
+      "text": "And they took us to Zamość.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 695.82,
@@ -2095,13 +2145,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And they took us to Zamesh.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Zamesh|Zarmisch|Zamsk|Samish|Zamask)\\b",
+          "to": "Zamość",
+          "basis": "established regional town",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 699.82,
       "end": 706.82,
-      "text": "In Zamesh, my mom had a nephew there, that God also seen.",
+      "text": "In Zamość, my mom had a nephew there, that God also seen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 699.82,
@@ -2110,7 +2170,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "In Zamesh, my mom had a nephew there, that God also seen.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Zamesh|Zarmisch|Zamsk|Samish|Zamask)\\b",
+          "to": "Zamość",
+          "basis": "established regional town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -2926,7 +2996,7 @@
     {
       "start": 956.1600000000001,
       "end": 961.72,
-      "text": "Then we came back from Zarmisch for a little while till it started to get already, before",
+      "text": "Then we came back from Zamość for a little while till it started to get already, before",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 956.1600000000001,
@@ -2935,7 +3005,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Then we came back from Zarmisch for a little while till it started to get already, before",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Zamesh|Zarmisch|Zamsk|Samish|Zamask)\\b",
+          "to": "Zamość",
+          "basis": "established regional town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -3031,7 +3111,7 @@
     {
       "start": 988.94,
       "end": 990.94,
-      "text": "We used to carry it to Zamsk.",
+      "text": "We used to carry it to Zamość.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 988.94,
@@ -3040,13 +3120,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "We used to carry it to Zamsk.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Zamesh|Zarmisch|Zamsk|Samish|Zamask)\\b",
+          "to": "Zamość",
+          "basis": "established regional town",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 990.94,
       "end": 994.36,
-      "text": "This is our son, got married in Tomashov.",
+      "text": "This is our son, got married in Tomaszów.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 990.94,
@@ -3055,7 +3145,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "This is our son, got married in Tomashov.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Tomshov|Tomshoff|Tom Shuff|Tomšov|Tomashov|Tomšev)\\b",
+          "to": "Tomaszów",
+          "basis": "established nearby town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -3406,7 +3506,7 @@
     {
       "start": 1109.24,
       "end": 1116.24,
-      "text": "And then they made the hippo for the night.",
+      "text": "And then they made the chuppah for the night.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 1109.24,
@@ -3415,13 +3515,23 @@
       "needs_review": true,
       "speaker_confidence": 0.94,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And then they made the hippo for the night.",
+      "contextual_corrections": [
+        {
+          "from": "\\bhippo\\b",
+          "to": "chuppah",
+          "basis": "four-post canopy described immediately afterward",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 1116.24,
       "end": 1119.24,
-      "text": "What's the hippo?",
+      "text": "What's the chuppah?",
       "speaker": "Multiple speakers",
       "source_track": "R11",
       "source_start": 1116.24,
@@ -3430,13 +3540,23 @@
       "needs_review": true,
       "speaker_confidence": 0.6468,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "What's the hippo?",
+      "contextual_corrections": [
+        {
+          "from": "\\bhippo\\b",
+          "to": "chuppah",
+          "basis": "four-post canopy described immediately afterward",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 1119.24,
       "end": 1122.24,
-      "text": "The hippo. Don't you know the hippo?",
+      "text": "The chuppah. Don't you know the chuppah?",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 1119.24,
@@ -3445,13 +3565,23 @@
       "needs_review": true,
       "speaker_confidence": 0.9272,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "The hippo. Don't you know the hippo?",
+      "contextual_corrections": [
+        {
+          "from": "\\bhippo\\b",
+          "to": "chuppah",
+          "basis": "four-post canopy described immediately afterward",
+          "occurrences": 2
+        }
       ]
     },
     {
       "start": 1122.24,
       "end": 1126.24,
-      "text": "They used to make the hippo by the mussel by the shield.",
+      "text": "They used to make the chuppah by the mussel by the shield.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 1122.24,
@@ -3460,13 +3590,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "They used to make the hippo by the mussel by the shield.",
+      "contextual_corrections": [
+        {
+          "from": "\\bhippo\\b",
+          "to": "chuppah",
+          "basis": "four-post canopy described immediately afterward",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 1126.24,
       "end": 1130.16,
-      "text": "I know what the tap water is, but whoever's listening to this tape might not know.",
+      "text": "I know what the chuppah is, but whoever's listening to this tape might not know.",
       "speaker": "Unidentified speaker 3",
       "source_track": "R11",
       "source_start": 1126.24,
@@ -3475,13 +3615,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "I know what the tap water is, but whoever's listening to this tape might not know.",
+      "contextual_corrections": [
+        {
+          "from": "\\btap water\\b",
+          "to": "chuppah",
+          "basis": "question asks what the canopy looks like",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 1132.16,
       "end": 1134.32,
-      "text": "So how could I explain your tap water?",
+      "text": "So how could I explain your chuppah?",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 1132.16,
@@ -3490,7 +3640,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "So how could I explain your tap water?",
+      "contextual_corrections": [
+        {
+          "from": "\\btap water\\b",
+          "to": "chuppah",
+          "basis": "question asks what the canopy looks like",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4726,7 +4886,7 @@
     {
       "start": 1433.8400000000001,
       "end": 1437.5,
-      "text": "So before we left, they made a chippah.",
+      "text": "So before we left, they made a chuppah.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 1433.8400000000001,
@@ -4735,7 +4895,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "So before we left, they made a chippah.",
+      "contextual_corrections": [
+        {
+          "from": "\\bchippah\\b",
+          "to": "chuppah",
+          "basis": "Jewish wedding canopy",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4861,7 +5031,7 @@
     {
       "start": 1464.16,
       "end": 1465.98,
-      "text": "they made a lawn by friends,",
+      "text": "they made a loan by friends,",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 1464.16,
@@ -4870,7 +5040,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "they made a lawn by friends,",
+      "contextual_corrections": [
+        {
+          "from": "\\bmade a lawn\\b",
+          "to": "made a loan",
+          "basis": "borrowing wedding expenses",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -5611,7 +5791,7 @@
     {
       "start": 1615.98,
       "end": 1622.58,
-      "text": "Schleip was one of the best terrors in Tomshoff.",
+      "text": "Schleip was one of the best terrors in Tomaszów.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 1615.98,
@@ -5620,7 +5800,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Schleip was one of the best terrors in Tomshoff.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Tomshov|Tomshoff|Tom Shuff|Tomšov|Tomashov|Tomšev)\\b",
+          "to": "Tomaszów",
+          "basis": "established nearby town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -5941,7 +6131,7 @@
     {
       "start": 1743.3,
       "end": 1750.14,
-      "text": "And then it was a group, images and Tom Shuff organized.",
+      "text": "And then it was a group, images and Tomaszów organized.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 1743.3,
@@ -5950,7 +6140,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And then it was a group, images and Tom Shuff organized.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Tomshov|Tomshoff|Tom Shuff|Tomšov|Tomashov|Tomšev)\\b",
+          "to": "Tomaszów",
+          "basis": "established nearby town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -6106,7 +6306,7 @@
     {
       "start": 1806.42,
       "end": 1810.76,
-      "text": "They used to come from Samish girls to play with it.",
+      "text": "They used to come from Zamość girls to play with it.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 1806.42,
@@ -6115,7 +6315,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "They used to come from Samish girls to play with it.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Zamesh|Zarmisch|Zamsk|Samish|Zamask)\\b",
+          "to": "Zamość",
+          "basis": "established regional town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -6481,7 +6691,7 @@
     {
       "start": 1876.42,
       "end": 1879.42,
-      "text": "It happened. It happened in Krasnoborod.",
+      "text": "It happened. It happened in Krasnobród.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 1876.42,
@@ -6490,7 +6700,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "It happened. It happened in Krasnoborod.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasnoborod|Krasnobor|Krasnobot|Krasnoborz)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7306,7 +7526,7 @@
     {
       "start": 2028.46,
       "end": 2031.04,
-      "text": "She came to Krasnoborz, to the Mishpucha.",
+      "text": "She came to Krasnobród, to the Mishpucha.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 2028.46,
@@ -7315,7 +7535,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "She came to Krasnoborz, to the Mishpucha.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasnoborod|Krasnobor|Krasnobot|Krasnoborz)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7606,7 +7836,7 @@
     {
       "start": 2089.3,
       "end": 2091.3,
-      "text": "Took over our son from Krasnobor.",
+      "text": "Took over our son from Krasnobród.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 2089.3,
@@ -7615,7 +7845,17 @@
       "needs_review": true,
       "speaker_confidence": 0.9814,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Took over our son from Krasnobor.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasnoborod|Krasnobor|Krasnobot|Krasnoborz)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7636,7 +7876,7 @@
     {
       "start": 2092.3,
       "end": 2094.3,
-      "text": "The girl went to Krasnobor to marry the girl.",
+      "text": "The girl went to Krasnobród to marry the girl.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 2092.3,
@@ -7645,7 +7885,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "The girl went to Krasnobor to marry the girl.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasnoborod|Krasnobor|Krasnobot|Krasnoborz)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7996,7 +8246,7 @@
     {
       "start": 2175.6600000000003,
       "end": 2179.1,
-      "text": "Father died and the mother went away to Zamask to be a maid",
+      "text": "Father died and the mother went away to Zamość to be a maid",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 2175.6600000000003,
@@ -8005,7 +8255,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Father died and the mother went away to Zamask to be a maid",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Zamesh|Zarmisch|Zamsk|Samish|Zamask)\\b",
+          "to": "Zamość",
+          "basis": "established regional town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -8746,7 +9006,7 @@
     {
       "start": 2349.46,
       "end": 2354.66,
-      "text": "first World War he came back to Krasnoborod and then he disappeared again.",
+      "text": "first World War he came back to Krasnobród and then he disappeared again.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 2349.46,
@@ -8755,7 +9015,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "first World War he came back to Krasnoborod and then he disappeared again.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasnoborod|Krasnobor|Krasnobot|Krasnoborz)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -8791,7 +9061,7 @@
     {
       "start": 2366.42,
       "end": 2374.2599999999998,
-      "text": "Shoemaker and another, the older brother was a Shoemaker, good Shoemaker, and Samish.",
+      "text": "Shoemaker and another, the older brother was a Shoemaker, good Shoemaker, and Zamość.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 2366.42,
@@ -8800,7 +9070,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Shoemaker and another, the older brother was a Shoemaker, good Shoemaker, and Samish.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Zamesh|Zarmisch|Zamsk|Samish|Zamask)\\b",
+          "to": "Zamość",
+          "basis": "established regional town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -9001,7 +9281,7 @@
     {
       "start": 2449.62,
       "end": 2454.62,
-      "text": "After they grow it up, they went to Zamesh to be mates.",
+      "text": "After they grow it up, they went to Zamość to be mates.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 2449.62,
@@ -9010,7 +9290,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "After they grow it up, they went to Zamesh to be mates.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Zamesh|Zarmisch|Zamsk|Samish|Zamask)\\b",
+          "to": "Zamość",
+          "basis": "established regional town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -9241,7 +9531,7 @@
     {
       "start": 2504.4599999999996,
       "end": 2505.2,
-      "text": "in Tomshov",
+      "text": "in Tomaszów",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 2504.4599999999996,
@@ -9250,7 +9540,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "in Tomshov",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Tomshov|Tomshoff|Tom Shuff|Tomšov|Tomashov|Tomšev)\\b",
+          "to": "Tomaszów",
+          "basis": "established nearby town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -9901,7 +10201,7 @@
     {
       "start": 2700.4599999999996,
       "end": 2705.1,
-      "text": "When I came, Tom Shuff, Bob Collar,",
+      "text": "When I came, Tomaszów, Bob Collar,",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 2700.4599999999996,
@@ -9910,7 +10210,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "When I came, Tom Shuff, Bob Collar,",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Tomshov|Tomshoff|Tom Shuff|Tomšov|Tomashov|Tomšev)\\b",
+          "to": "Tomaszów",
+          "basis": "established nearby town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -10336,7 +10646,7 @@
     {
       "start": 2832.6000000000004,
       "end": 2836.1400000000003,
-      "text": "He had a brother in Krasnobot and had a sister.",
+      "text": "He had a brother in Krasnobród and had a sister.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 2832.6000000000004,
@@ -10345,7 +10655,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "He had a brother in Krasnobot and had a sister.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasnoborod|Krasnobor|Krasnobot|Krasnoborz)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -10456,7 +10776,7 @@
     {
       "start": 2866.08,
       "end": 2875.58,
-      "text": "And he, then he came in, Tomšov, Kazamysh, Finzamysh, Krasnobor, he came in with a carriage,",
+      "text": "And he, then he came in, Tomaszów, Kazamysh, Finzamysh, Krasnobród, he came in with a carriage,",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 2866.08,
@@ -10465,7 +10785,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And he, then he came in, Tomšov, Kazamysh, Finzamysh, Krasnobor, he came in with a carriage,",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasnoborod|Krasnobor|Krasnobot|Krasnoborz)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        },
+        {
+          "from": "\\b(?:Tomshov|Tomshoff|Tom Shuff|Tomšov|Tomashov|Tomšev)\\b",
+          "to": "Tomaszów",
+          "basis": "established nearby town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -10486,7 +10822,7 @@
     {
       "start": 2884.02,
       "end": 2892.44,
-      "text": "But they couldn't hold him. He put right of a bail. And then a lawyer came from Zamesh",
+      "text": "But they couldn't hold him. He put right of a bail. And then a lawyer came from Zamość",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 2884.02,
@@ -10495,7 +10831,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "But they couldn't hold him. He put right of a bail. And then a lawyer came from Zamesh",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Zamesh|Zarmisch|Zamsk|Samish|Zamask)\\b",
+          "to": "Zamość",
+          "basis": "established regional town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -10516,7 +10862,7 @@
     {
       "start": 2901.58,
       "end": 2904.14,
-      "text": "I met him in Zamesh.",
+      "text": "I met him in Zamość.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 2901.58,
@@ -10525,7 +10871,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "I met him in Zamesh.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Zamesh|Zarmisch|Zamsk|Samish|Zamask)\\b",
+          "to": "Zamość",
+          "basis": "established regional town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -10636,7 +10992,7 @@
     {
       "start": 2926.62,
       "end": 2928.46,
-      "text": "Zamesh the barber.",
+      "text": "Zamość the barber.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 2926.62,
@@ -10645,7 +11001,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Zamesh the barber.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Zamesh|Zarmisch|Zamsk|Samish|Zamask)\\b",
+          "to": "Zamość",
+          "basis": "established regional town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -13411,7 +13777,7 @@
     {
       "start": 3596.9,
       "end": 3599.5,
-      "text": "Usually, see, I'm a coin.",
+      "text": "Usually, see, I'm a Cohen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 3596.9,
@@ -13420,7 +13786,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Usually, see, I'm a coin.",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoin\\b",
+          "to": "Cohen",
+          "basis": "priestly marriage restriction",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -13501,7 +13877,7 @@
     {
       "start": 3610.3,
       "end": 3618.3,
-      "text": "I'm a koan. A koan. A certain title, a religious title. So the koan then...",
+      "text": "I'm a Cohen. A Cohen. A certain title, a religious title. So the Cohen then...",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 3610.3,
@@ -13510,13 +13886,23 @@
       "needs_review": true,
       "speaker_confidence": 0.9696,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "I'm a koan. A koan. A certain title, a religious title. So the koan then...",
+      "contextual_corrections": [
+        {
+          "from": "\\bkoan\\b",
+          "to": "Cohen",
+          "basis": "priestly marriage restriction",
+          "occurrences": 3
+        }
       ]
     },
     {
       "start": 3618.3,
       "end": 3619.3,
-      "text": "Oh, the koans can't marry.",
+      "text": "Oh, the Cohens can't marry.",
       "speaker": "Multiple speakers",
       "source_track": "R11",
       "source_start": 3618.3,
@@ -13525,7 +13911,17 @@
       "needs_review": true,
       "speaker_confidence": 0.611,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Oh, the koans can't marry.",
+      "contextual_corrections": [
+        {
+          "from": "\\bkoans\\b",
+          "to": "Cohens",
+          "basis": "priestly marriage restriction",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -14941,7 +15337,7 @@
     {
       "start": 3955.8199999999997,
       "end": 3956.8199999999997,
-      "text": "It was void.",
+      "text": "It was work.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R11",
       "source_start": 3955.8199999999997,
@@ -14950,7 +15346,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "It was void.",
+      "contextual_corrections": [
+        {
+          "from": "\\bvoid\\b",
+          "to": "work",
+          "basis": "effort of making a fire",
+          "occurrences": 1
+        }
       ]
     },
     {

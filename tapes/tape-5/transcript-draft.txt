@@ -1,11 +1,11 @@
 Abe Tabak tapes — Tape 5
-Automatic transcript draft · Whisper large-v3
+Automatic transcript draft · Whisper large-v3 with contextual corrections
 Source: Tape 501 Track 1.m4a
 Speaker turns: Pyannote Community-1. Speaker names are unidentified pending family review.
 This draft has not been proofread against the audio. Repeated recognition failures are marked for review.
 
 [00:00:00] Unclear speaker: The Muslim woman
-[00:00:07] Unidentified speaker 1: Slim, dark hair, but she got shaved off the hair because she was religious. A religious woman didn't allow to wear hair. As they come to the chippah, after the chippah, they cut off her hair.
+[00:00:07] Unidentified speaker 1: Slim, dark hair, but she got shaved off the hair because she was religious. A religious woman didn't allow to wear hair. As they come to the chuppah, after the chuppah, they cut off her hair.
 [00:00:27] Unidentified speaker 2: Did they cut off Mama's hair too?
 [00:00:29] Unidentified speaker 1: Mama's hair, no. Later on, girls were smarter than themselves. Cut off the hair. It's a god. You have to be religious to do that.
 [00:00:45] Unidentified speaker 1: She, her nose was a little bit up.
@@ -30,7 +30,7 @@ This draft has not been proofread against the audio. Repeated recognition failur
 [00:01:49] Unidentified speaker 1: Long dress, sure.
 [00:01:52] Unidentified speaker 2: Bright colors, dull colors?
 [00:01:55] Multiple speakers: Sometimes bright, very bright.
-[00:01:58] Unidentified speaker 1: She had a certain taste in chlorine. I remember was a woman tailor. She used to go to him and he made a dress. Once I remember he made a dress and she wasn't satisfied with it. It's very hard to describe. My father, I remember how...
+[00:01:58] Unidentified speaker 1: She had a certain taste in clothing. I remember was a woman tailor. She used to go to him and he made a dress. Once I remember he made a dress and she wasn't satisfied with it. It's very hard to describe. My father, I remember how...
 [00:02:34] Unidentified speaker 2: You don't remember him.
 [00:02:35] Unidentified speaker 1: I remember so good. I remember, but not like my father.
 [00:02:46] Unidentified speaker 2: Why do you think that is?
@@ -47,55 +47,55 @@ This draft has not been proofread against the audio. Repeated recognition failur
 [00:04:12] Unclear speaker: No. I didn't believe.
 [00:04:14] Unidentified speaker 1: I didn't believe my... Even though your mother was so religious? Even my mother was so religious. From earliest child? From earliest child. I didn't believe that... to me it looked all... everything looked not...
 [00:04:34] Unidentified speaker 1: I didn't believe it. As I was young, I didn't believe in it. I went to shul and I met it. Before I met it I didn't go to shul. Sometimes just to show my faith, just the... the... they were staying just in the hall in the shul and talking with... not going in to pray. But when I knew my father has to . I didn't want to embarrass him. I didn't want the mama should know because she would have aggravations. So when I used to go in the morning for thatch in the May, he used to go in the woods.
-[00:05:30] Unidentified speaker 1: So I was rushing home before they had, before they finished praying to go up for deacon.
-[00:05:40] Multiple speakers: So. What is deacon mean?
-[00:05:42] Unidentified speaker 1: Deacon is a, you make, see the coin.
+[00:05:30] Unidentified speaker 1: So I was rushing home before they had, before they finished praying to go up for dukhenen.
+[00:05:40] Multiple speakers: So. What is dukhenen mean?
+[00:05:42] Unidentified speaker 1: Dukhenen is a, you make, see the Cohen.
 [00:05:46] Multiple speakers: You spread your hands and you, and blessing.
 [00:05:48] Unidentified speaker 1: Spread your hands like that, and it's a blessing.
 [00:05:49] Unidentified speaker 2: Mm-hm.
-[00:05:50] Unidentified speaker 1: For everybody, the Kohanim had to bless. You put on a talus of what you had. You had to cover your head also.
+[00:05:50] Unidentified speaker 1: For everybody, the Kohanim had to bless. You put on a tallis of what you had. You had to cover your head also.
 [00:05:58] Unidentified speaker 2: Mm-hm.
-[00:05:59] Unidentified speaker 1: And he said, he used to sing, I will not pray, but that was the melody. And he was proud, my father, of going up with three, with six sons. And then, Humbera Schmidt had already a son. So, we all went up in the Aspectus, the city. In the city there was only two families, Koans. One was a melamed, you know, they used to teach children. A religious, no religious family. And the, that's the only two families. And Basri, you know, what a laiv is? As a laiv, he has to wash the Koan's hands.
-[00:07:00] Unidentified speaker 1: Before you went up to Dieren, the livers washed your hands. You had to be kosher to go up to Dieren.
+[00:05:59] Unidentified speaker 1: And he said, he used to sing, I will not pray, but that was the melody. And he was proud, my father, of going up with three, with six sons. And then, Humbera Schmidt had already a son. So, we all went up in the Aspectus, the city. In the city there was only two families, Cohens. One was a melamed, you know, they used to teach children. A religious, no religious family. And the, that's the only two families. And Basri, you know, what a Levi is? As a Levi, he has to wash the Cohen's hands.
+[00:07:00] Unidentified speaker 1: Before you went up to Dukhenen, the Levites washed your hands. You had to be kosher to go up to Dukhenen.
 [00:07:12] Unidentified speaker 2: Your name could be Cohn, but you still could not... didn't mean that you would be a Cohn.
 [00:07:19] Unidentified speaker 1: No, you only had Cohn religious. The name, the Cohn, has nothing to do with that.
-[00:07:25] Unidentified speaker 2: The Levy had nothing to do with that. No, no.
-[00:07:29] Multiple speakers: How did you know if you were a Koin or a Levi?
+[00:07:25] Unidentified speaker 2: The Levi had nothing to do with that. No, no.
+[00:07:29] Multiple speakers: How did you know if you were a Cohen or a Levi?
 [00:07:32] Unidentified speaker 1: It goes in generation to generation.
 [00:07:35] Unidentified speaker 2: And how did the name start?
 [00:07:37] Multiple speakers: The name Tabak?
-[00:07:38] Unidentified speaker 2: No, Koin or Levi.
-[00:07:40] Unidentified speaker 1: Well, the Koin was in thousands of years.
-[00:07:44] Unidentified speaker 2: Yeah. But how come you could be a Koin but still not be a Koin?
-[00:07:49] Unidentified speaker 1: A Koin is the name. A Koin is a second name. It's a Koin.
-[00:07:55] Unidentified speaker 2: But it must have come from being a Koin, no?
-[00:07:58] Unidentified speaker 1: But not all the cones are coins. Yeah, that's what I'm trying to figure out.
-[00:08:03] Multiple speakers: How come not all the cones are coins?
+[00:07:38] Unidentified speaker 2: No, Cohen or Levi.
+[00:07:40] Unidentified speaker 1: Well, the Cohen was in thousands of years.
+[00:07:44] Unidentified speaker 2: Yeah. But how come you could be a Cohen but still not be a Cohen?
+[00:07:49] Unidentified speaker 1: A Cohen is the name. A Cohen is a second name. It's a Cohen.
+[00:07:55] Unidentified speaker 2: But it must have come from being a Cohen, no?
+[00:07:58] Unidentified speaker 1: But not all the Cohns are Cohens. Yeah, that's what I'm trying to figure out.
+[00:08:03] Multiple speakers: How come not all the Cohns are Cohens?
 [00:08:05] Unidentified speaker 1: Years ago, before they used second names. It was a time when there was no second names. When they started to make second names, let's say my great-grandfather, their name probably Schmecktabek. So he came in with a piskle.
 [00:08:22] Multiple speakers: With snuff.
 [00:08:23] Unidentified speaker 1: With snuff tabek, they named him Tabek. They used to have a Jewish name, Kasher, Goldsmith. If somebody was a goldsmith, they named him Goldsmith, Goldboy. All kind of names. As they came in, they made up the name. That's how it remains.
-[00:08:51] Unidentified speaker 2: But wouldn't the cone or the levy have something to do with what they were?
-[00:08:58] Unidentified speaker 1: A coin was... It was like a king in time in Israel. When you had a piece of land and you took off from the piece of land Whatever was grown, you had to give a certain amount on the corn. Years ago, they had, at that time they had, if a first child was born, you had to kill it, you know.
+[00:08:51] Unidentified speaker 2: But wouldn't the Cohen or the Levi have something to do with what they were?
+[00:08:58] Unidentified speaker 1: A Cohen was... It was like a king in time in Israel. When you had a piece of land and you took off from the piece of land Whatever was grown, you had to give a certain amount on the corn. Years ago, they had, at that time they had, if a first child was born, you had to kill it, you know.
 [00:09:37] Unidentified speaker 2: Kill the first born child?
-[00:09:39] Unidentified speaker 1: born child. In order the other children should remain. That was a lose for God. You had to give that for God. Oh yeah. So what after they got smaller the coin?
+[00:09:39] Unidentified speaker 1: born child. In order the other children should remain. That was a lose for God. You had to give that for God. Oh yeah. So what after they got smaller the Cohen?
 [00:09:55] Multiple speakers: I started killing the child, I bought him a shepsel. What's a shepsel?
 [00:10:08] Unidentified speaker 1: A shepsel is a sheep.
 [00:10:11] Unidentified speaker 2: A sheep.
-[00:10:12] Unidentified speaker 1: A sheep. They used to bring him a baby sheep. And the baby sheep was killed as far as the... And that's what they used to bring to the coin. And the coin told them, this is enough.
-[00:10:28] Unidentified speaker 2: The coins were the priest's work.
-[00:10:31] Unidentified speaker 1: The coin was the priest, yeah. Moses' brother was a coin.
+[00:10:12] Unidentified speaker 1: A sheep. They used to bring him a baby sheep. And the baby sheep was killed as far as the... And that's what they used to bring to the Cohen. And the Cohen told them, this is enough.
+[00:10:28] Unidentified speaker 2: The Cohens were the priest's work.
+[00:10:31] Unidentified speaker 1: The Cohen was the priest, yeah. Moses' brother was a Cohen.
 [00:10:44] Unclear speaker: Moshe?
 [00:10:45] Unidentified speaker 2: Which Moshe?
 [00:10:47] Unidentified speaker 1: Moses?
 [00:10:48] Multiple speakers: Oh, Moses' brother.
-[00:10:50] Unidentified speaker 1: It was his brother, Aaron, was a coin, Aaron a coin. And from him it goes, it goes to the generations, the coin.
+[00:10:50] Unidentified speaker 1: It was his brother, Aaron, was a Cohen, Aaron a Cohen. And from him it goes, it goes to the generations, the Cohen.
 [00:10:59] Unidentified speaker 2: How did you know that you, you just knew that you were from this class?
 [00:11:04] Multiple speakers: Just by word of mouth from one generation to the next?
-[00:11:08] Unidentified speaker 1: I told you, from one generation to the other generation. See, a coin, if his daughter have a child, even she's not married to a coin, You know, when you're not a Kohn's daughter, you have to make Sheve Bruchas for a baby. A certain, no, I forgot how you call it. Pit and a Ben. Four weeks later, after the Briss, you have to make a Pit and a Ben. That's also a certain tray for the child. But a coin's daughter, even she was not married to a coin, didn't have to make a pit in a bin.
+[00:11:08] Unidentified speaker 1: I told you, from one generation to the other generation. See, a Cohen, if his daughter have a child, even she's not married to a Cohen, You know, when you're not a Cohen's daughter, you have to make Sheve Bruchas for a baby. A certain, no, I forgot how you call it. Pidyon haben. Four weeks later, after the Briss, you have to make a Pidyon haben. That's also a certain tray for the child. But a Cohen's daughter, even she was not married to a Cohen, didn't have to make a pidyon haben.
 [00:11:58] Unidentified speaker 1: It was holy enough. It was holy enough. Yeah.
-[00:12:01] Unidentified speaker 2: So we're a holy family here. So here you are, a coin, and you didn't believe in it, huh?
-[00:12:10] Unidentified speaker 1: Was that a shonda? And when you make a pit in a bin, a coin has to be present to make the price.
-[00:12:18] Unidentified speaker 2: So you could be poor as a church mouse and you'd still be somebody special because you were a coin.
+[00:12:01] Unidentified speaker 2: So we're a holy family here. So here you are, a Cohen, and you didn't believe in it, huh?
+[00:12:10] Unidentified speaker 1: Was that a shonda? And when you make a pidyon haben, a Cohen has to be present to make the price.
+[00:12:18] Unidentified speaker 2: So you could be poor as a church mouse and you'd still be somebody special because you were a Cohen.
 [00:12:24] Unclear speaker: Yeah. You'd still be...
 [00:12:26] Multiple speakers: Like in Poland.
 [00:12:29] Unidentified speaker 1: In Poland used to be poor peasants. They had a title. They had the title of a yashapan.
@@ -105,12 +105,12 @@ This draft has not been proofread against the audio. Repeated recognition failur
 [00:12:59] Unidentified speaker 1: The lords have titles. They could ride with four horses, nashpits they called. Not everybody, but a lot. You're right, four horses. Four horses and a carriage. Only those big shots with the panniers. But it happened that the panniers became somebody poor. But he carried the title. another time, it was a very poor man, but he had a title. I used to make fun of him, he used to come in the store, how much is a pound of butter? If they told him a pound of butter is a ruble,
 [00:13:49] Unidentified speaker 1: so he said, so he said, so sell me a Lloyd, an ounce. He forgot how they used to call him. But he had a title. If he would be rich, he could have right.
 [00:14:06] Multiple speakers: He had the horses he could have ridden four horses in.
-[00:14:08] Unidentified speaker 1: Same thing as with the coins. Years ago when they had the the coin was like a king. I have to think how to give to the coin.
+[00:14:08] Unidentified speaker 1: Same thing as with the Cohens. Years ago when they had the the Cohen was like a king. I have to think how to give to the Cohen.
 [00:14:27] Unidentified speaker 2: Mm-hm.
-[00:14:29] Unidentified speaker 1: I have to have the sheep's. And the sheep had a little sheep they used to bring to give it to the coin.
+[00:14:29] Unidentified speaker 1: I have to have the sheep's. And the sheep had a little sheep they used to bring to give it to the Cohen.
 [00:14:40] Unidentified speaker 2: Well, there we are. Aristocracy, hm?
 [00:14:49] Unidentified speaker 1: Hm.
-[00:14:53] Unidentified speaker 1: Mama used to get up in the morning. She was so religious. She'd go to church. And she didn't know how to pray.
+[00:14:53] Unidentified speaker 1: Mama used to get up in the morning. She was so religious. She'd go to shul. And she didn't know how to pray.
 [00:15:10] Unidentified speaker 2: Why didn't she know how to pray?
 [00:15:14] Unidentified speaker 1: Now that girl, to learn how to pray, had to send them in a Hebrew. But she was an orphan. Because most of women didn't know how to pray. But used to be one, two or three women, they were staying and praying.
 [00:15:37] Unidentified speaker 1: She prayed loud and they captured the voice from her and they repeated. That was the- Women's prayer. The woman's prayer.
@@ -129,7 +129,7 @@ This draft has not been proofread against the audio. Repeated recognition failur
 [00:17:33] Unidentified speaker 2: Really?
 [00:17:34] Unidentified speaker 1: Yeah. When I came, they came on Ellis Island to take me off. I told them on the way, I told them. You said go back? Huh? He said go back? He didn't mind. Mostly she minded.
 [00:17:50] Multiple speakers: Why would she mind?
-[00:17:51] Unidentified speaker 1: She mind, she thought, I'll come here, I'll marry Seder.
+[00:17:51] Unidentified speaker 1: She mind, she thought, I'll come here, I'll marry Sadie.
 [00:17:55] Multiple speakers: Oh, she had to say it to somebody else.
 [00:17:58] Unidentified speaker 1: That's right. So on the way, it happened that time just...
 [00:18:05] Unidentified speaker 2: Sadie was your sister, huh?
@@ -151,15 +151,15 @@ This draft has not been proofread against the audio. Repeated recognition failur
 [00:22:33] Unidentified speaker 2: So what was your impression when you came here? What did you think of what it looked like? What did New York look like to you?
 [00:22:45] Unidentified speaker 1: Well, listen, I had a dream when I was in Belgium, in Antwerp. I had a dream I'm no rather New York, and it looked to me when I came in, it was exactly the way I had it in me.
 [00:23:00] Unidentified speaker 2: And what was it like?
-[00:23:03] Unidentified speaker 1: Rewinken Street, Zinden Street, Schaaf Street. Rewinken Street with the pushcarts and Deutz. I didn't...
+[00:23:03] Unidentified speaker 1: Rivington Street, Zinden Street, Schaaf Street. Rivington Street with the pushcarts and Deutz. I didn't...
 [00:23:15] Unidentified speaker 2: You didn't think you were coming to a... streets were going to be paved with gold?
 [00:23:20] Unidentified speaker 1: Oh, God, my God. In Belgium, when I was in Antwerp, it was so beautiful, clean. They washed the streets every morning in the buildings. I figured America should also be there.
-[00:23:44] Unidentified speaker 1: And then at the end of the night, one of Victor's partners opened up. They split. There were three partners and I got two. Victor and Joe first. So the union didn't want me to picket my brother, you know, to stay on the picket line. So they sent me over. Also was my landsman. He opened a little shop in a store. He sold shoes. And made some long shoes. So I started to earn a lot of money. The first week he gave me ten dollars. The second week I was working at a peace work and I made fifty dollars.
+[00:23:44] Unidentified speaker 1: And then at the end of the night, one of Victor's partners opened up. They split. There were three partners and I got two. Victor and Joe first. So the union didn't want me to picket my brother, you know, to stay on the picket line. So they sent me over. Also was my landsman. He opened a little shop in a store. He sold shoes. And made some long shoes. So I started to earn a lot of money. The first week he gave me ten dollars. The second week I was working at a piecework and I made fifty dollars.
 [00:24:41] Unidentified speaker 2: Fifty?
 [00:24:42] Unclear speaker: That's a lot of money.
 [00:24:45] Unidentified speaker 1: Kind of a lot of money. I had to make seventy, seventy-two pair of shoes, children's shoes I had to make that day. Every day.
 [00:24:59] Unidentified speaker 2: In one day?
-[00:25:01] Unidentified speaker 1: Yeah. Well, it's not like in Europe you may have to make the shoe. Here they made them with nails. Fold them around and then you put on the saw and then it goes to the stitching. The saw would be stitched on a McKay machine. Then you have to, used to be, the saw used to be split and then you had to cement and cover the stitches and put them back on the last. It was a job, but you had to be very fast and I could run right away. I made very fast. What happened? Once I made some match.
+[00:25:01] Unidentified speaker 1: Yeah. Well, it's not like in Europe you may have to make the shoe. Here they made them with nails. Fold them around and then you put on the sole and then it goes to the stitching. The sole would be stitched on a McKay machine. Then you have to, used to be, the sole used to be split and then you had to cement and cover the stitches and put them back on the last. It was a job, but you had to be very fast and I could run right away. I made very fast. What happened? Once I made some match.
 [00:25:56] Unidentified speaker 1: It was another man, a slow man, so he took the mine rat shoes and he put them on his Then they count the shoes. I had less. I said, I made that time 90 pair. They count only 70. It took off the mind. All right. It was a...
 [00:26:22] Unidentified speaker 2: Did you argue with him?
 [00:26:23] Unidentified speaker 1: I argued with him.
@@ -184,19 +184,19 @@ This draft has not been proofread against the audio. Repeated recognition failur
 [00:35:31] Unidentified speaker 2: Where were you sleeping?
 [00:35:33] Unidentified speaker 1: I slept by my friend in Williamsburg in Toys... in South Toys Strait.
 [00:35:42] Unidentified speaker 1: Then, but I wasn't satisfied. I, I called it, my friends used to tell me the color, I used to make $80, $75, $38, $40 a minute. I take the money, and look for a job. I say, I'm going to test. In 17th Street, Lucille Slipper Company. Over there, in 80th Street, they make cheap slippers. It was a very large factory, six floors. I come in, Foreman Jack comes over and he takes me over to show me what kind of shoes they make, if I'll be able to do it. I think, tell him I'll try it.
-[00:36:32] Unidentified speaker 1: I worked that day and he came over, he liked my work. that came out, they made petal leather shoes and slippers for mason, for big, used to be a hilt to pull out a hill, you don't know. I did it but when I finished the work and dressed myself, was the next for me was Steiner, a young fellow, Jewish fellow, a very strong guy, he asked me, are you Jewish? He never looked like a Jew. Blunt hair. I says, yeah. What is your name? I told him. Are you going to come in tomorrow? I told him, I don't know.
-[00:37:24] Unidentified speaker 1: Too hard for me to work. He says, you come in and you stay. And he showed me how much makes. $900, $100 a week. And I came in and I was working there. And I was, I became the head.
+[00:36:32] Unidentified speaker 1: I worked that day and he came over, he liked my work. that came out, they made patent leather shoes and slippers for mason, for big, used to be a hilt to pull out a heel, you don't know. I did it but when I finished the work and dressed myself, was the next for me was Steiner, a young fellow, Jewish fellow, a very strong guy, he asked me, are you Jewish? He never looked like a Jew. Blond hair. I says, yeah.
+[00:37:17] Unidentified speaker 1: What is your name? I told him. Are you going to come in tomorrow? I told him, I don't know. Too hard for me to work. He says, you come in and you stay. And he showed me how much makes. $900, $100 a week. And I came in and I was working there. And I was, I became the head.
 [00:37:47] Multiple speakers: So it wasn't too hard for you, cordoning?
-[00:37:52] Unidentified speaker 1: After I cordoned, it wasn't hard. I used to make hill slippers. So this hill slippers, All that he made. He had every hill slipper that was easy working, he made more money. For me, they gave mules. Mules without bags. After that, after you lost them, you steam them out. They used to put on high hills on them. So he gave me this. It wasn't also so bad, but but the other work was better. And I used to make children zippers, leather zippers, and the men's shoes, hard work. Was there in Thailand.
+[00:37:52] Unidentified speaker 1: After I cordoned, it wasn't hard. I used to make heel slippers. So this heel slippers, All that he made. He had every heel slipper that was easy working, he made more money. For me, they gave mules. Mules without backs. After that, after you lost them, you steam them out. They used to put on high heels on them. So he gave me this. It wasn't also so bad, but but the other work was better. And I used to make children zippers, leather zippers, and the men's shoes, hard work. Was there in Thailand.
 [00:38:39] Unidentified speaker 1: They paid him $60 a week. He used to make one case a day.
-[00:38:47] Unidentified speaker 1: In the farm and so, I make five, six cases kind of work a day. So, it couldn't, somehow they didn't send away till Christmas that man. And I was working till Christmas, Christmas time. Nobody worked there. Me, the farmer, said, you come in to work. Whatever work it was, they put on my table. The other people came in. I felt very bad about it. Other people came in and they looked at me, and they released the whole work. It wasn't a union shop that she had to
+[00:38:47] Unidentified speaker 1: In the farm and so, I make five, six cases kind of work a day. So, it couldn't, somehow they didn't send away till Christmas that man. And I was working till Christmas, Christmas time. Nobody worked there. Me, the foreman, said, you come in to work. Whatever work it was, they put on my table. The other people came in. I felt very bad about it. Other people came in and they looked at me, and they released the whole work. It wasn't a union shop that she had to
 [00:39:28] Unidentified speaker 1: devise the work. But the only thing they used to take ten dollars a week from my pay till Christmas. I shouldn't leave doing the chism. Right after that they paid me with interest. I came in after New Year's. They gave me a check with interest. Then they changed the styles, different styles, different styles. And I met a boss, Pfeiffer Brothers. They knew me. I go, I am the train one of the Pfeiffer brothers met me. He said, where do you work? I said, in Lucille.
-[00:40:13] Unidentified speaker 1: How about you should come up? He wanted to go in the hillshoes but he didn't know how. I should come up and show him how. He said, so what? So we took me and the other fellow who worked with me took contracting. All the whole ship, all the whole shoes were there made, the five of brothers. Only Vito was supposed to do it. So we then bought the pretty job of the Lucille.
+[00:40:13] Unidentified speaker 1: How about you should come up? He wanted to go in the heel shoes but he didn't know how. I should come up and show him how. He said, so what? So we took me and the other fellow who worked with me took contracting. All the whole ship, all the whole shoes were there made, the five of brothers. Only Vito was supposed to do it. So we then bought the pretty job of the Lucille.
 [00:40:48] Unidentified speaker 1: He was such healthy, healthy and the shoes didn't fit so good because, you know, when you go in in a new item. The operators didn't know how to do it. And it was very hard. But I told Harry, what can we do? We have to wait till they improve it. Meanwhile we have to do the job. I was staying at work and he used to go around with his shoe. You know, to criticize. Well, the work piled up and I was trying to work and then I got mad.
 [00:41:35] Unidentified speaker 1: I came home, the foreman came over from the Lucille, they started to work already. I was about to come back to work to us. I left them, the five of them, and they're contracting, and I went back there.
 [00:42:02] Unidentified speaker 1: They're still my friends. He used to, when Mama came from Europe, he used to come.
-[00:42:07] Unidentified speaker 2: The five of brothers?
-[00:42:09] Unidentified speaker 1: No, the five of brothers. Hell yeah. My partner, we're supposed to be partners. They're contracting all the hillshoes we're supposed to do. I see. And he used to fight. He used to take, it was rags, you know, when you strip the shoes, shoes goes in a steam, then you take them out and dry out, then you have to strip them and put them on rags. So he took all the rags. The other lastest one, they didn't do it hot, the hill shoes.
+[00:42:07] Unidentified speaker 2: The Pfeiffer Brothers?
+[00:42:09] Unidentified speaker 1: No, the Pfeiffer Brothers. Hell yeah. My partner, we're supposed to be partners. They're contracting all the heel shoes we're supposed to do. I see. And he used to fight. He used to take, it was rags, you know, when you strip the shoes, shoes goes in a steam, then you take them out and dry out, then you have to strip them and put them on rags. So he took all the rags. The other lastest one, they didn't do it hot, the heel shoes.
 [00:42:40] Unidentified speaker 1: They need us rags. He took all the rags and tied them down. And he didn't let nobody take it. It was almost fights. I didn't like that. I went back to the seal to work. Then Mama came from Europe.
 [00:42:59] Unidentified speaker 2: That was five years later. What did you do besides working all the time?
 [00:43:04] Unidentified speaker 1: Besides working? We used to go out. We had a club every Saturday, Friday night. We had dancing, then music.
@@ -217,7 +217,7 @@ This draft has not been proofread against the audio. Repeated recognition failur
 [00:47:17] Unidentified speaker 1: I came there, it was a Jewish man, he has a factory in Pennsylvania, big factory. He bought a little shop and he sent in a man, a Christian man to take charge. He came over to me, I told him, I come in to work 20 weeks. He said, so, after 20 weeks you have to lay me off.
 [00:47:42] Unidentified speaker 1: Okay, he agrees on that.
 [00:47:47] Unidentified speaker 1: He says, a couple of weeks before, before I had to go away, six weeks before I came over, how many more weeks do you have? I told him six. So he called up the union. The union should have somebody to send them. So they send them up. I call up Boy. And I show them to call up Boy. The last day before I go away, I show them how to do it and everything. And I go away. She goes and says, Hey, Golda. It's okay, Golda. Now I'm going. Oh, I talk to her.
-[00:48:22] Unidentified speaker 1: I go to the unemployment and I sign up. They laid me off. I go a week later, they called me back, says, you said they laid you off. They didn't lay you off. You quit the job by yourself. So So they asked me, you want to protest? Protest means I had to go to church. I told them, yeah. But I knew I'm going to lose. Because, so I called up one of my friends, had a factor in Long Island, Mr. Fogel. His brother rides in forwards. I called up a very nice boy.
+[00:48:22] Unidentified speaker 1: I go to the unemployment and I sign up. They laid me off. I go a week later, they called me back, says, you said they laid you off. They didn't lay you off. You quit the job by yourself. So So they asked me, you want to protest? Protest means I had to go to court. I told them, yeah. But I knew I'm going to lose. Because, so I called up one of my friends, had a factor in Long Island, Mr. Fogel. His brother rides in forwards. I called up a very nice boy.
 [00:49:13] Unidentified speaker 1: I call up Mr. Fogelhoff, I need a job for two weeks. If you, you, I don't want anything, but you have to put me over $100 a week. Come over to Habak. I come over, he says, he introduced me to his partner in Tallinn, give him anything to do. And I stayed there two weeks, they put me $100 and they gave me $75. I didn't do anything except for that. Never mind, I'm a kid. You cannot... I have to pay something, $75. After two weeks, while I took that job, I had to go for the church.
 [00:50:05] Unidentified speaker 1: I come in, that man from the shop, but he hired me, but he took charge.
 [00:50:15] Unidentified speaker 1: I thought he's not going to come. If he wouldn't come, I figure I'm going to win the case. He comes in, I go, why do you do it? He says, listen to me, he says, if we have a lot of people on unemployment, you have to pay higher taxes. And I couldn't do anything. In the same thing he says, once we tolerate it, we cannot change. The judge asked me, how many votes did you vote last year? I had to tell him. So he says, you've only collected unemployment, social security,
@@ -226,8 +226,8 @@ This draft has not been proofread against the audio. Repeated recognition failur
 [00:51:53] Multiple speakers: So what kind of dances did you have and all that? What kind of music was it?
 [00:51:59] Unidentified speaker 1: We had lectures. We had Saturday night dancing. Friday night we had lectures. What kind of lectures? Film writers used to come. That Fogel's brother used to come. He used to give us lectures. Sometimes on a Saturday night, we didn't have no dance. we used to go. Used to be both. The dance hall we used to go. We had nice entertainment.
 [00:52:30] Multiple speakers: And then what happened when Mama came? That was the end.
-[00:52:34] Unidentified speaker 1: That was the end. That was the end. A lot of the boys and girls met there and they got married. Then the club. They didn't go back. They didn't go to the dances anymore after they were married. No. After a day, this couple married, this couple married, the clock dissolved. And it was already a change. But they used to come in our house. Jack Levine, it's not for you time, Francis remembers. I've got this man, Joe Klein, that's McShariff. He's had a lot of fun, but little by little.
-[00:53:19] Unidentified speaker 1: I've been on the way and we stayed there a long time together. McShariff lived close and I assumed. And I didn't agree with him. First of all, on Helen, next child's wife, she was jealous. Because when Mama was in Europe, I used to go out with her.
+[00:52:34] Unidentified speaker 1: That was the end. That was the end. A lot of the boys and girls met there and they got married. Then the club. They didn't go back. They didn't go to the dances anymore after they were married. No. After a day, this couple married, this couple married, the club dissolved. And it was already a change. But they used to come in our house. Jack Levine, it's not for you time, Francis remembers. I've got this man, Joe Klein, that's Max Scharf. He's had a lot of fun, but little by little.
+[00:53:19] Unidentified speaker 1: I've been on the way and we stayed there a long time together. Max Scharf lived close and I assumed. And I didn't agree with him. First of all, on Helen, next child's wife, she was jealous. Because when Mama was in Europe, I used to go out with her.
 [00:53:47] Unidentified speaker 2: Before you went out with Mom?
 [00:53:49] Unidentified speaker 1: No, Mama was in Europe.
 [00:53:51] Unidentified speaker 2: Oh, you used to go out with Helen here.
@@ -236,7 +236,7 @@ This draft has not been proofread against the audio. Repeated recognition failur
 [00:53:56] Unidentified speaker 1: I went out a couple times with her, and I saw she was serious. I told the boys to tell her I'm a married man.
 [00:54:05] Unidentified speaker 2: So you couldn't tell her yourself? Coward.
 [00:54:10] Unidentified speaker 1: No. If I'll tell her, if I'll tell her, she might not believe me. Probably she'll say, probably wants to get rid of me, but if somebody else will tell her. But she didn't believe her now. Until I told her it's true, and I posed a shot to introduce her to Max. So when Mama came home, somebody told her. And she was very jealous of her. And she tried to find all kinds of things, Mama, against them, that we should stay away.
-[00:54:59] Unidentified speaker 2: Against Max Schau.
+[00:54:59] Unidentified speaker 2: Against Max Scharf.
 [00:55:01] Unidentified speaker 1: And Max Scharf was very, you were a child. You vomited, you got sick. And Max Scharf came in, he used to diaper you, he used to, he was a very handy man. He used to give us doctors to call for you.
 [00:55:28] Unidentified speaker 2: It was a problem, huh?
 [00:55:30] Unidentified speaker 1: You were a problem child. If mama, you was laying in the carriage, mama walked away, and I used to sit by the, by the... carriage, or how you call it, the... where you slept?

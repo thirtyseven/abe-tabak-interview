@@ -10,7 +10,7 @@
       "duration_seconds": 2792.943
     }
   ],
-  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers.",
+  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio.",
   "speaker_method": "Provisional Pyannote Community-1 speaker turns. Speaker clusters are left unidentified pending family review.",
   "segments": [
     {
@@ -976,7 +976,7 @@
     {
       "start": 287.04,
       "end": 291.04,
-      "text": "And we went to Prague.",
+      "text": "And we went to Praga.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 287.04,
@@ -985,13 +985,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And we went to Prague.",
+      "contextual_corrections": [
+        {
+          "from": "\\bPrague\\b",
+          "to": "Praga",
+          "basis": "Warsaw district named in the same passage",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 291.04,
       "end": 295.04,
-      "text": "Warsaw had two cities, Prague and Warsaw.",
+      "text": "Warsaw had two cities, Praga and Warsaw.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 291.04,
@@ -1000,13 +1010,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Warsaw had two cities, Prague and Warsaw.",
+      "contextual_corrections": [
+        {
+          "from": "\\bPrague\\b",
+          "to": "Praga",
+          "basis": "Warsaw district named in the same passage",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 295.04,
       "end": 302.04,
-      "text": "And Prague was a music place like Cuny Island.",
+      "text": "And Praga was a music place like Coney Island.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 295.04,
@@ -1015,7 +1035,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And Prague was a music place like Cuny Island.",
+      "contextual_corrections": [
+        {
+          "from": "\\bPrague\\b",
+          "to": "Praga",
+          "basis": "Warsaw district named in the same passage",
+          "occurrences": 1
+        },
+        {
+          "from": "\\bCuny Island\\b",
+          "to": "Coney Island",
+          "basis": "New York amusement-park comparison",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -1141,7 +1177,7 @@
     {
       "start": 329.56,
       "end": 334.86,
-      "text": "Another girl from Tom Shove was a maid there.",
+      "text": "Another girl from Tomaszów was a maid there.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 329.56,
@@ -1150,7 +1186,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Another girl from Tom Shove was a maid there.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Tom Shove|Tumshuf|tom-shof|Tom Shuff)\\b",
+          "to": "Tomaszów",
+          "basis": "established nearby town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -1456,7 +1502,7 @@
     {
       "start": 459.23999999999995,
       "end": 462.79999999999995,
-      "text": "Friday he took us in a Russian-Turkish bed.",
+      "text": "Friday he took us in a Russian-Turkish bath.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 459.23999999999995,
@@ -1465,7 +1511,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Friday he took us in a Russian-Turkish bed.",
+      "contextual_corrections": [
+        {
+          "from": "\\bRussian-Turkish bed\\b",
+          "to": "Russian-Turkish bath",
+          "basis": "visit to a bathhouse",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -1501,7 +1557,7 @@
     {
       "start": 477.48,
       "end": 479.28000000000003,
-      "text": "I went back to Tumshuf.",
+      "text": "I went back to Tomaszów.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 477.48,
@@ -1510,7 +1566,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "I went back to Tumshuf.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Tom Shove|Tumshuf|tom-shof|Tom Shuff)\\b",
+          "to": "Tomaszów",
+          "basis": "established nearby town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -2296,7 +2362,7 @@
     {
       "start": 673.58,
       "end": 679.82,
-      "text": "And... but I made arrangements. I went to Karsenburg to",
+      "text": "And... but I made arrangements. I went to Krasnobród to",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 673.58,
@@ -2305,7 +2371,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And... but I made arrangements. I went to Karsenburg to",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasenwort|Krasnoborz|Karsenburg|Krasnoport|Krasenbord)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -2986,7 +3062,7 @@
     {
       "start": 944.08,
       "end": 945.58,
-      "text": "you stole my letter",
+      "text": "you stole my leather",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 944.08,
@@ -2995,7 +3071,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "you stole my letter",
+      "contextual_corrections": [
+        {
+          "from": "\\bstole my letter\\b",
+          "to": "stole my leather",
+          "basis": "shoemaking materials",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -3136,7 +3222,7 @@
     {
       "start": 976.48,
       "end": 984.08,
-      "text": "so I had to go to Zamesh. I used to belong, Krasnoport belonged to Zamesh. So I went to",
+      "text": "so I had to go to Zamość. I used to belong, Krasnobród belonged to Zamość. So I went to",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 976.48,
@@ -3145,13 +3231,29 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "so I had to go to Zamesh. I used to belong, Krasnoport belonged to Zamesh. So I went to",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasenwort|Krasnoborz|Karsenburg|Krasnoport|Krasenbord)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        },
+        {
+          "from": "\\b(?:Zamesh|Samish|Samish)\\b",
+          "to": "Zamość",
+          "basis": "established regional town",
+          "occurrences": 2
+        }
       ]
     },
     {
       "start": 984.08,
       "end": 991.48,
-      "text": "Zamesh to renew the passport. So I had to go to the draft board. They should give me",
+      "text": "Zamość to renew the passport. So I had to go to the draft board. They should give me",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 984.08,
@@ -3160,7 +3262,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Zamesh to renew the passport. So I had to go to the draft board. They should give me",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Zamesh|Samish|Samish)\\b",
+          "to": "Zamość",
+          "basis": "established regional town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -3181,7 +3293,7 @@
     {
       "start": 998.0600000000001,
       "end": 1002.6,
-      "text": "So I come to Zamesh, and I go over to the draft board,",
+      "text": "So I come to Zamość, and I go over to the draft board,",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 998.0600000000001,
@@ -3190,7 +3302,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "So I come to Zamesh, and I go over to the draft board,",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Zamesh|Samish|Samish)\\b",
+          "to": "Zamość",
+          "basis": "established regional town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4021,7 +4143,7 @@
     {
       "start": 1211.66,
       "end": 1216.58,
-      "text": "And I left Samish, left my mother, Bamindlan,",
+      "text": "And I left Zamość, left my mother, Bamindlan,",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 1211.66,
@@ -4030,7 +4152,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And I left Samish, left my mother, Bamindlan,",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Zamesh|Samish|Samish)\\b",
+          "to": "Zamość",
+          "basis": "established regional town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4201,7 +4333,7 @@
     {
       "start": 1287.62,
       "end": 1297.62,
-      "text": "accepted me. And while I was away, a shoemaker, a tom-shof came and talked to the murder.",
+      "text": "accepted me. And while I was away, a shoemaker, a Tomaszów came and talked to the murder.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 1287.62,
@@ -4210,7 +4342,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "accepted me. And while I was away, a shoemaker, a tom-shof came and talked to the murder.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Tom Shove|Tumshuf|tom-shof|Tom Shuff)\\b",
+          "to": "Tomaszów",
+          "basis": "established nearby town",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4606,7 +4748,7 @@
     {
       "start": 1413.2,
       "end": 1419.2,
-      "text": "In Krasenwort, a smaller town, there was a toilet to go.",
+      "text": "In Krasnobród, a smaller town, there was a toilet to go.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 1413.2,
@@ -4615,7 +4757,17 @@
       "needs_review": true,
       "speaker_confidence": 0.98,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "In Krasenwort, a smaller town, there was a toilet to go.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasenwort|Krasnoborz|Karsenburg|Krasnoport|Krasenbord)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -5461,7 +5613,7 @@
     {
       "start": 1610.72,
       "end": 1615.72,
-      "text": "Because from Lundley, the horses, this Krasnobor took a long time.",
+      "text": "Because from Lublin, the horses, this Krasnobor took a long time.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 1610.72,
@@ -5470,7 +5622,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Because from Lundley, the horses, this Krasnobor took a long time.",
+      "contextual_corrections": [
+        {
+          "from": "\\bLundley\\b",
+          "to": "Lublin",
+          "basis": "same city named in adjacent passage",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -5551,7 +5713,7 @@
     {
       "start": 1630.72,
       "end": 1641.72,
-      "text": "He used to work in a, he used to make whiskey in a mill with flowers and what else?",
+      "text": "He used to work in a, he used to make whiskey in a mill with flour and what else?",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 1630.72,
@@ -5560,7 +5722,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "He used to work in a, he used to make whiskey in a mill with flowers and what else?",
+      "contextual_corrections": [
+        {
+          "from": "\\bflowers\\b",
+          "to": "flour",
+          "basis": "mill used to make whiskey",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -6781,7 +6953,7 @@
     {
       "start": 2084.16,
       "end": 2091.16,
-      "text": "It was a life in Krasnoborz. We lived near a shul.",
+      "text": "It was a life in Krasnobród. We lived near a shul.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 2084.16,
@@ -6790,7 +6962,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "It was a life in Krasnoborz. We lived near a shul.",
+      "contextual_corrections": [
+        {
+          "from": "\\b(?:Krasenwort|Krasnoborz|Karsenburg|Krasnoport|Krasenbord)\\b",
+          "to": "Krasnobród",
+          "basis": "established hometown",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7141,7 +7323,7 @@
     {
       "start": 2199.5,
       "end": 2204.48,
-      "text": "So it happened, it was just a wedding, a chippah in that place,",
+      "text": "So it happened, it was just a wedding, a chuppah in that place,",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 2199.5,
@@ -7150,7 +7332,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "So it happened, it was just a wedding, a chippah in that place,",
+      "contextual_corrections": [
+        {
+          "from": "\\bchippah\\b",
+          "to": "chuppah",
+          "basis": "Jewish wedding canopy",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -8161,7 +8353,7 @@
     {
       "start": 2456.16,
       "end": 2459.6,
-      "text": "They used to make horse relishes by themselves.",
+      "text": "They used to make horseradishes by themselves.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 2456.16,
@@ -8170,7 +8362,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "They used to make horse relishes by themselves.",
+      "contextual_corrections": [
+        {
+          "from": "\\bhorse relishes\\b",
+          "to": "horseradishes",
+          "basis": "wild root gathered for food",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -8251,7 +8453,7 @@
     {
       "start": 2467.3999999999996,
       "end": 2472.5,
-      "text": "I used to make horse relishes.",
+      "text": "I used to make horseradishes.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R08",
       "source_start": 2467.3999999999996,
@@ -8260,7 +8462,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "I used to make horse relishes.",
+      "contextual_corrections": [
+        {
+          "from": "\\bhorse relishes\\b",
+          "to": "horseradishes",
+          "basis": "wild root gathered for food",
+          "occurrences": 1
+        }
       ]
     },
     {

@@ -1,5 +1,5 @@
 Abe Tabak tapes — Tape 4
-Automatic transcript draft · Whisper large-v3
+Automatic transcript draft · Whisper large-v3 with contextual corrections
 Source: tape 4 01 Track 01.m4a
 Speaker turns: Pyannote Community-1. Speaker names are unidentified pending family review.
 This draft has not been proofread against the audio. Repeated recognition failures are marked for review.
@@ -20,7 +20,7 @@ This draft has not been proofread against the audio. Repeated recognition failur
 [00:01:44] Unidentified speaker 2: Somebody doesn't watch for a minute you fall down. I only heard the story,
 [00:01:48] Unidentified speaker 3: how I fall down.
 [00:01:55] Unidentified speaker 2: So you fell.
-[00:01:57] Unidentified speaker 3: They told me I fell off the table. And then she came home. I don't remember also when she came home, but I remember she was wearing a steel brace to hold her leg straight. After a year, she thought she's already all right. This I remember when she was wearing that brace, and then she took off the brace and she started losing it. It happened the same thing again. The foot started to grow back. The second time I remember that she went away to Ross again.
+[00:01:57] Unidentified speaker 3: They told me I fell off the table. And then she came home. I don't remember also when she came home, but I remember she was wearing a steel brace to hold her leg straight. After a year, she thought she's already all right. This I remember when she was wearing that brace, and then she took off the brace and she started losing it. It happened the same thing again. The foot started to grow back. The second time I remember that she went away to Warsaw again.
 [00:02:40] Unidentified speaker 3: And she left me, it was that time or that year, maybe about five years old.
 [00:02:49] Unclear speaker: Yeah.
 [00:02:50] Unidentified speaker 3: And...
@@ -84,32 +84,32 @@ This draft has not been proofread against the audio. Repeated recognition failur
 [00:19:02] Multiple speakers: Mm-hmm. Yeah.
 [00:19:04] Unidentified speaker 2: Yeah?
 [00:19:05] Multiple speakers: Mm-hmm.
-[00:19:06] Unidentified speaker 3: I hear. Huh? I hear. Yeah. When they used to run up on a hill, they used to run fast. But when they run down a hill, they used to turn over because the front feet was shorter. That's the color who is... The father was a water carrier to the richer people, the little brothers and his brothers. And he became a Shumach, not married of the other. And the girl came here to America. She was in Russia then, but the parents got . So she came there. She wanted to find out about Krasnoborod.
-[00:19:49] Unidentified speaker 3: So she came into Krasnoborod society. They didn't know Tauber, Erhamimeh, Tauber, Kalman, her uncle, and Leibel, you know. So she wanted to find out if somebody, she didn't know if they're here in this country. But she came to the Krasnoyarsk and decided to find out if somebody's alive in her family. So they asked her, who are you from Krasnoyarsk? she says Yossel. She didn't have this nickname. She was ashamed to tell.
+[00:19:06] Unidentified speaker 3: I hear. Huh? I hear. Yeah. When they used to run up on a hill, they used to run fast. But when they run down a hill, they used to turn over because the front feet was shorter. That's the color who is... The father was a water carrier to the richer people, the little brothers and his brothers. And he became a Shumach, not married of the other. And the girl came here to America. She was in Russia then, but the parents got . So she came there. She wanted to find out about Krasnobród.
+[00:19:49] Unidentified speaker 3: So she came into Krasnobród society. They didn't know Tauber, Erhamimeh, Tauber, Kalman, her uncle, and Leibel, you know. So she wanted to find out if somebody, she didn't know if they're here in this country. But she came to the Krasnobród and decided to find out if somebody's alive in her family. So they asked her, who are you from Krasnobród? she says Yossel. She didn't have this nickname. She was ashamed to tell.
 [00:20:30] Unidentified speaker 3: Yossel here, Yossel here. Nobody knew. If she would say Yossel who is, they would know. So finally they took Yossel. We don't know who Yossel is. Finally she started complaining. to who and she came out of the house, oh, Yassel Lewis, you have here turbans, you have colmans, you have libels.
 [00:20:56] Unidentified speaker 2: She knew the nickname, but she didn't want to use it.
-[00:20:58] Unidentified speaker 3: She was ashamed to, because in Krasnoyarsk, she was ashamed, Yassel Lewis. He was a poor man, not a good shoemaker. You know, he felt a schluggen, you know. So she was ashamed. That's what Toby told me. Her libel told me the story. She came here to society and she yassle yassle hey, yassle hee, and everybody knows from yassle. Till final she say yassloons.
+[00:20:58] Unidentified speaker 3: She was ashamed to, because in Krasnobród, she was ashamed, Yassel Lewis. He was a poor man, not a good shoemaker. You know, he felt a schluggen, you know. So she was ashamed. That's what Toby told me. Her libel told me the story. She came here to society and she yassle yassle hey, yassle hee, and everybody knows from yassle. Till final she say yassloons.
 [00:21:33] Unidentified speaker 2: So Toby, you say he's alive. How old is she? She told him must be in the eighties. How long How long has she not had her right mind?
 [00:21:42] Unidentified speaker 3: Since Coleman died, two years later, my...
 [00:21:47] Unidentified speaker 2: My friend. ...died. She was still attached to him all those years?
 [00:21:52] Multiple speakers: Mm-hmm.
 [00:21:53] Unidentified speaker 3: She was... No, they used to fight around. They used to fight around. But they stick together, and after he died, She said she gave back also. She had nothing to... Even the children of Genya takes... She's a very good devoted daughter. Better than... Lybal was also a devoted son. He took her in. He told her, you could stay by me as long as you want. But she didn't like to stay by Lybal, So she went to Ganyu and she was staying with Ganyu and she didn't like Ganyu.
-[00:22:40] Unidentified speaker 3: And Ganyu is a business lady, she can stay with her. And then she forgot, left the memory, they couldn't leave her alone in the house. Finally they decided to leave her and then the noise had come. And the noise had come, the memories. So she fell in love with the man there. And she was talking about that man whenever the children came, they didn't like her.
+[00:22:40] Unidentified speaker 3: And Ganyu is a business lady, she can stay with her. And then she forgot, left the memory, they couldn't leave her alone in the house. Finally they decided to leave her and then the nursing home. And the nursing home, the memories. So she fell in love with the man there. And she was talking about that man whenever the children came, they didn't like her.
 [00:23:11] Multiple speakers: They took her out of that.
 [00:23:13] Unidentified speaker 2: Why?
 [00:23:14] Multiple speakers: Why should you?
 [00:23:15] Unidentified speaker 3: It was not already normal.
 [00:23:17] Multiple speakers: Well, so why?
 [00:23:18] Unidentified speaker 2: It keeps her interested. And they took her out of that.
-[00:23:20] Unidentified speaker 3: Nice and come, they gave her another nice and come. That's mean. Nice and come to Gabriel, and I said, nice and come. I saw a Bible's son made a bar mitzvah, a bar mitzvah, a Francis Bar Mitzvah. She recognizes me. Any time she saws me, why don't you get married again, she asked me. I told her, today is another surprise. If I would get somebody, you know, she used to tell when Kalman died, if I would want to marry, she would like to marry me. With the woman, she would any time marry.
+[00:23:20] Unidentified speaker 3: Nursing home, they gave her another nursing home. That's mean. Nice and come to Gabriel, and I said, nice and come. I saw a Bible's son made a bar mitzvah, a bar mitzvah, a Francis Bar Mitzvah. She recognizes me. Any time she saws me, why don't you get married again, she asked me. I told her, today is another surprise. If I would get somebody, you know, she used to tell when Kalman died, if I would want to marry, she would like to marry me. With the woman, she would any time marry.
 [00:24:03] Multiple speakers: Why did they feel it was not normal that she should be attached to another man?
 [00:24:08] Unidentified speaker 3: It is normal. Yeah, probably her mind wasn't already good.
 [00:24:14] Unidentified speaker 2: You sure it's not their prejudice about...
 [00:24:16] Unidentified speaker 3: No.
 [00:24:17] Unidentified speaker 2: Older people falling in love?
-[00:24:19] Unidentified speaker 3: No, no. She... it was not normal the way she... That's what I told me. I... when Ivan wants to visit her, that nice-and-come, she introduced me to that man.
+[00:24:19] Unidentified speaker 3: No, no. She... it was not normal the way she... That's what I told me. I... when Ivan wants to visit her, that nursing home, she introduced me to that man.
 [00:24:37] Unidentified speaker 2: Was he normal, nice-and-come?
-[00:24:40] Unidentified speaker 3: I don't know. I didn't talk to him. And after Leibel's son's bal-mitzvah, I went home. I went there because she lives in Staten Island. I went there with, we were talking at that time, with Leibel's daughter's husband. I went with him. Going back to Kenya, I went home to Kenya. And I took her back to the ice and clam. I then put her in the car. She didn't want to go in the ice and clam. She wanted to stay with Kenya, but Kenya says, I have to take her home. I have to go to business.
+[00:24:40] Unidentified speaker 3: I don't know. I didn't talk to him. And after Leibel's son's bal-mitzvah, I went home. I went there because she lives in Staten Island. I went there with, we were talking at that time, with Leibel's daughter's husband. I went with him. Going back to Kenya, I went home to Kenya. And I took her back to the nursing home. I then put her in the car. She didn't want to go in the nursing home. She wanted to stay with Kenya, but Kenya says, I have to take her home. I have to go to business.
 [00:25:27] Unidentified speaker 3: Leave her alone. You can't leave her alone. So the doctor, it was very hard to talk to her, and she didn't want to go back in the nursing home. But she didn't have any choice.
 [00:25:42] Unidentified speaker 2: Couldn't they take somebody to look after her and give you stuff?
 [00:25:47] Unidentified speaker 3: How about they wanted to stay with her?
@@ -122,7 +122,7 @@ This draft has not been proofread against the audio. Repeated recognition failur
 [00:27:26] Unidentified speaker 3: Wigler doesn't know anything. I come there, I ask him this. The brother come to visit you now. Maria, they come to visit. [Automatic transcript unreliable; check audio.] But I come out from the elevator and he sits on a wheelchair. Oh, a worm guide. I go away, he doesn't know. He doesn't know. He keeps on telling me stories. Crazy stories. And I told him it's not true. she fell in love with a Spanish shaggot and she tells me he fell in love with a shiksa
 [00:28:18] Unidentified speaker 3: and the problem is he goes with her in church and he is there together with her and not in one room. They had to separate and they couldn't get along.
 [00:28:34] Unidentified speaker 2: They were fighting?
-[00:28:35] Unidentified speaker 3: And the beginning, when the noise had come, her mind was very good. She shakes, but the mind, she used to go out from the room. He didn't know which room to go back. So she used to. And then somehow, they got in a fall, and he got violent.
+[00:28:35] Unidentified speaker 3: And the beginning, when the nursing home, her mind was very good. She shakes, but the mind, she used to go out from the room. He didn't know which room to go back. So she used to. And then somehow, they got in a fall, and he got violent.
 [00:29:00] Unidentified speaker 2: Violent.
 [00:29:01] Multiple speakers: Huh?
 [00:29:02] Unidentified speaker 2: He got violent?
@@ -136,7 +136,7 @@ This draft has not been proofread against the audio. Repeated recognition failur
 [00:29:41] Unidentified speaker 1: But back to the bath, just in terms of what it was like. Nobody had a bath in the house. So how often?
 [00:29:50] Unidentified speaker 3: Every Friday.
 [00:29:52] Unidentified speaker 1: Everybody went every Friday? Was the bath big enough to hold the whole town on Friday?
-[00:29:59] Unidentified speaker 3: It was about the same time. It opened up 12 o'clock. You couldn't stay there more than an hour, an hour and a half. Every time, different people came. To Lech Ben-Shin. That was the last. So how many Jews was in Krasnoyarsk?
+[00:29:59] Unidentified speaker 3: It was about the same time. It opened up 12 o'clock. You couldn't stay there more than an hour, an hour and a half. Every time, different people came. To Lech Ben-Shin. That was the last. So how many Jews was in Krasnobród?
 [00:30:21] Unidentified speaker 2: I don't know. How many?
 [00:30:22] Unidentified speaker 3: Let's say it was 300 families. So how many, they made it, not everybody. Some business people couldn't go. Maybe somebody had bath tops and then they took baths. Baths at home? You know, heated up water on it.
 [00:30:44] Unidentified speaker 2: But mostly people didn't.
@@ -157,9 +157,9 @@ This draft has not been proofread against the audio. Repeated recognition failur
 [00:32:46] Unidentified speaker 1: In a well?
 [00:32:47] Unidentified speaker 3: A well.
 [00:32:47] Unidentified speaker 1: Did you have a well in front of each house?
-[00:32:50] Unidentified speaker 3: Yeah. They used to live in Tom's Shelf. It was right out in there. It was a pump.
+[00:32:50] Unidentified speaker 3: Yeah. They used to live in Tomaszów. It was right out in there. It was a pump.
 [00:32:58] Unidentified speaker 2: A well.
-[00:32:59] Unidentified speaker 3: Yeah, but the water was no good. Going a couple blocks was a well between Davir. It used to be the best for like spring water. So we had to go there. In Carson Broad, we had a lake. There was good water from the lake. We used to go to the lake for water.
+[00:32:59] Unidentified speaker 3: Yeah, but the water was no good. Going a couple blocks was a well between Davir. It used to be the best for like spring water. So we had to go there. In Krasnobród, we had a lake. There was good water from the lake. We used to go to the lake for water.
 [00:33:23] Multiple speakers: Once- You would drink it straight from the lake?
 [00:33:26] Unclear speaker: Yeah.
 [00:33:26] Unidentified speaker 3: We used to drink it from the lake. Nobody got sick from it. Once, I went with my sister. In the wintertime it freezes, so we cut a hole in the ice. Nice. And in the village, in the lake. And I took a piece of wood, and I tried to skate, to skate, you know?
@@ -197,7 +197,7 @@ This draft has not been proofread against the audio. Repeated recognition failur
 [00:37:01] Unidentified speaker 2: They knew he was swimming, did they anyway see him drowning? They saw him there.
 [00:37:05] Unidentified speaker 3: They saw him there, and then he didn't come out no more.
 [00:37:10] Unclear speaker: Yes.
-[00:37:11] Unidentified speaker 3: It was very deep in that place. See, it is. You're supposed to know. It was for me the first time. You're supposed to know. On one side it's deep, and on one side it's accessible. Now you jump down on the other side. Because the plane is very deep, that means to bring the horses to the bed. There's other things I get. Once I went to that office, and Mama was staying and selling ice cream and lemonade and pretzels to the peasants. I got an answer from the Haider. I figured I'll go to Mama.
+[00:37:11] Unidentified speaker 3: It was very deep in that place. See, it is. You're supposed to know. It was for me the first time. You're supposed to know. On one side it's deep, and on one side it's accessible. Now you jump down on the other side. Because the plane is very deep, that means to bring the horses to the bed. There's other things I get. Once I went to that office, and Mama was staying and selling ice cream and lemonade and pretzels to the peasants. I got an answer from the Cheder. I figured I'll go to Mama.
 [00:38:14] Unidentified speaker 3: While I was walking, middle of the block, in the middle of the street, a man, a Polish man with horses, with a wagon, ride into me. And I fall under the wagon, and the wagon went through me, and I get up and...
 [00:38:36] Unidentified speaker 2: Didn't run over you?
 [00:38:38] Unidentified speaker 3: Didn't run over me. I just was in the middle. In the middle.
@@ -226,9 +226,9 @@ This draft has not been proofread against the audio. Repeated recognition failur
 [00:42:50] Unidentified speaker 3: She looked like...
 [00:42:52] Unidentified speaker 2: You don't have any good history.
 [00:42:54] Unidentified speaker 3: Not from the father or nothing. The father,
-[00:42:59] Unidentified speaker 3: when the Austrians came in, And we moved to Tomšov. The way I told you about that. And my father went in a place where the soldiers were staying. They had like four digs. Tomšov, they had those places for soldiers. Barracks. Barracks. And the officers lived in a nice place. When I passed by with my father, I think we went to pick wood. We passed by. A general called him over. Must have been a Jewish general. Looked like Jewish.
+[00:42:59] Unidentified speaker 3: when the Austrians came in, And we moved to Tomaszów. The way I told you about that. And my father went in a place where the soldiers were staying. They had like four digs. Tomaszów, they had those places for soldiers. Barracks. Barracks. And the officers lived in a nice place. When I passed by with my father, I think we went to pick wood. We passed by. A general called him over. Must have been a Jewish general. Looked like Jewish.
 [00:43:42] Multiple speakers: Did they have Jewish generals?
-[00:43:44] Unidentified speaker 3: Oh, yeah. The Austrian Army. Not in the Russian. The Austrian Army was a lot of Jewish lieutenants. They were staying in Tomscher. The Jewish officers used to stay with Jewish people. There was one officer, his name was Lublina. There was a lot of Jewish, a lot of Jewish one, that Lublina Fulton loved a Jewish girl. Her father was a barber. But she was, I can say, she couldn't win the prize for the ice. Beautiful girl, fallen in love. He was also a nice looking, fallen in love.
+[00:43:44] Unidentified speaker 3: Oh, yeah. The Austrian Army. Not in the Russian. The Austrian Army was a lot of Jewish lieutenants. They were staying in Tomaszów. The Jewish officers used to stay with Jewish people. There was one officer, his name was Lublina. There was a lot of Jewish, a lot of Jewish one, that Lublina Fulton loved a Jewish girl. Her father was a barber. But she was, I can say, she couldn't win the prize for the ice. Beautiful girl, fallen in love. He was also a nice looking, fallen in love.
 [00:44:33] Unidentified speaker 3: Then he got married with her and then they were finished. I don't know if they were very familiar. I think he was from Vienna. And that general called up my father, put him away with a hand chair, and he draw a picture of him.
 [00:44:56] Unidentified speaker 3: He must be, he was a nice looking man, my department, if he was interested, he gave him that time a couple, a couple crowns for that.
 [00:45:09] Unidentified speaker 2: So what did he look like?

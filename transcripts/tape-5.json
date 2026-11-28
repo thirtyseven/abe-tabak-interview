@@ -10,7 +10,7 @@
       "duration_seconds": 3717.979
     }
   ],
-  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers.",
+  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers. Contextual corrections are recorded per passage and have not been verified against the audio.",
   "speaker_method": "Provisional Pyannote Community-1 speaker turns. Speaker clusters are left unidentified pending family review.",
   "segments": [
     {
@@ -61,7 +61,7 @@
     {
       "start": 19.0,
       "end": 27.0,
-      "text": "As they come to the chippah, after the chippah, they cut off her hair.",
+      "text": "As they come to the chuppah, after the chuppah, they cut off her hair.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 19.0,
@@ -70,7 +70,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "As they come to the chippah, after the chippah, they cut off her hair.",
+      "contextual_corrections": [
+        {
+          "from": "\\bchippah\\b",
+          "to": "chuppah",
+          "basis": "Jewish wedding canopy",
+          "occurrences": 2
+        }
       ]
     },
     {
@@ -541,7 +551,7 @@
     {
       "start": 118.9,
       "end": 122.60000000000001,
-      "text": "She had a certain taste in chlorine.",
+      "text": "She had a certain taste in clothing.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 118.9,
@@ -550,7 +560,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "She had a certain taste in chlorine.",
+      "contextual_corrections": [
+        {
+          "from": "\\bchlorine\\b",
+          "to": "clothing",
+          "basis": "dress and tailor discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -1246,7 +1266,7 @@
     {
       "start": 336.08000000000004,
       "end": 338.88,
-      "text": "before they finished praying to go up for deacon.",
+      "text": "before they finished praying to go up for dukhenen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 336.08000000000004,
@@ -1255,13 +1275,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "before they finished praying to go up for deacon.",
+      "contextual_corrections": [
+        {
+          "from": "\\bDeacon\\b",
+          "to": "dukhenen",
+          "basis": "priestly blessing with raised hands",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 340.0,
       "end": 342.86,
-      "text": "So. What is deacon mean?",
+      "text": "So. What is dukhenen mean?",
       "speaker": "Multiple speakers",
       "source_track": "R10",
       "source_start": 340.0,
@@ -1270,13 +1300,23 @@
       "needs_review": true,
       "speaker_confidence": 0.5097,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "So. What is deacon mean?",
+      "contextual_corrections": [
+        {
+          "from": "\\bDeacon\\b",
+          "to": "dukhenen",
+          "basis": "priestly blessing with raised hands",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 342.86,
       "end": 346.48,
-      "text": "Deacon is a, you make, see the coin.",
+      "text": "Dukhenen is a, you make, see the Cohen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 342.86,
@@ -1285,7 +1325,23 @@
       "needs_review": true,
       "speaker_confidence": 0.9668,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Deacon is a, you make, see the coin.",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        },
+        {
+          "from": "\\bDeacon\\b",
+          "to": "dukhenen",
+          "basis": "priestly blessing with raised hands",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -1351,7 +1407,7 @@
     {
       "start": 353.24,
       "end": 355.54,
-      "text": "You put on a talus of what you had.",
+      "text": "You put on a tallis of what you had.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 353.24,
@@ -1360,7 +1416,17 @@
       "needs_review": true,
       "speaker_confidence": 0.8457,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "You put on a talus of what you had.",
+      "contextual_corrections": [
+        {
+          "from": "\\btalus\\b",
+          "to": "tallis",
+          "basis": "prayer shawl covering the head",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -1472,7 +1538,7 @@
     {
       "start": 391.0,
       "end": 396.0,
-      "text": "In the city there was only two families, Koans.",
+      "text": "In the city there was only two families, Cohens.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 391.0,
@@ -1481,7 +1547,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "In the city there was only two families, Koans.",
+      "contextual_corrections": [
+        {
+          "from": "\\bKoans\\b",
+          "to": "Cohens",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -1532,7 +1608,7 @@
     {
       "start": 412.0,
       "end": 415.0,
-      "text": "And Basri, you know, what a laiv is?",
+      "text": "And Basri, you know, what a Levi is?",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 412.0,
@@ -1541,13 +1617,23 @@
       "needs_review": true,
       "speaker_confidence": 0.8974,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And Basri, you know, what a laiv is?",
+      "contextual_corrections": [
+        {
+          "from": "\\blaiv\\b",
+          "to": "Levi",
+          "basis": "Levites washing priests' hands",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 415.0,
       "end": 420.0,
-      "text": "As a laiv, he has to wash the Koan's hands.",
+      "text": "As a Levi, he has to wash the Cohen's hands.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 415.0,
@@ -1556,13 +1642,29 @@
       "needs_review": true,
       "speaker_confidence": 0.9205,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "As a laiv, he has to wash the Koan's hands.",
+      "contextual_corrections": [
+        {
+          "from": "\\bKoan\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        },
+        {
+          "from": "\\blaiv\\b",
+          "to": "Levi",
+          "basis": "Levites washing priests' hands",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 420.0,
       "end": 426.0,
-      "text": "Before you went up to Dieren, the livers washed your hands.",
+      "text": "Before you went up to Dukhenen, the Levites washed your hands.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 420.0,
@@ -1571,13 +1673,29 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Before you went up to Dieren, the livers washed your hands.",
+      "contextual_corrections": [
+        {
+          "from": "\\blivers\\b",
+          "to": "Levites",
+          "basis": "Levites washing priests' hands",
+          "occurrences": 1
+        },
+        {
+          "from": "\\bDieren\\b",
+          "to": "dukhenen",
+          "basis": "priestly blessing after Levite handwashing",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 426.0,
       "end": 432.0,
-      "text": "You had to be kosher to go up to Dieren.",
+      "text": "You had to be kosher to go up to Dukhenen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 426.0,
@@ -1586,7 +1704,17 @@
       "needs_review": true,
       "speaker_confidence": 0.8822,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "You had to be kosher to go up to Dieren.",
+      "contextual_corrections": [
+        {
+          "from": "\\bDieren\\b",
+          "to": "dukhenen",
+          "basis": "priestly blessing after Levite handwashing",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -1652,7 +1780,7 @@
     {
       "start": 445.0,
       "end": 447.0,
-      "text": "The Levy had nothing to do with that.",
+      "text": "The Levi had nothing to do with that.",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 445.0,
@@ -1661,7 +1789,17 @@
       "needs_review": true,
       "speaker_confidence": 0.6705,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "The Levy had nothing to do with that.",
+      "contextual_corrections": [
+        {
+          "from": "\\bLevy\\b",
+          "to": "Levi",
+          "basis": "Levite title in religious discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -1682,7 +1820,7 @@
     {
       "start": 449.0,
       "end": 452.24,
-      "text": "How did you know if you were a Koin or a Levi?",
+      "text": "How did you know if you were a Cohen or a Levi?",
       "speaker": "Multiple speakers",
       "source_track": "R10",
       "source_start": 449.0,
@@ -1691,7 +1829,17 @@
       "needs_review": true,
       "speaker_confidence": 0.6065,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "How did you know if you were a Koin or a Levi?",
+      "contextual_corrections": [
+        {
+          "from": "\\bKoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -1742,7 +1890,7 @@
     {
       "start": 458.78,
       "end": 460.62,
-      "text": "No, Koin or Levi.",
+      "text": "No, Cohen or Levi.",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 458.78,
@@ -1751,13 +1899,23 @@
       "needs_review": true,
       "speaker_confidence": 0.9348,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "No, Koin or Levi.",
+      "contextual_corrections": [
+        {
+          "from": "\\bKoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 460.62,
       "end": 464.38,
-      "text": "Well, the Koin was in thousands of years.",
+      "text": "Well, the Cohen was in thousands of years.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 460.62,
@@ -1766,7 +1924,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Well, the Koin was in thousands of years.",
+      "contextual_corrections": [
+        {
+          "from": "\\bKoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -1787,7 +1955,7 @@
     {
       "start": 465.38,
       "end": 469.48,
-      "text": "But how come you could be a Koin but still not be a Koin?",
+      "text": "But how come you could be a Cohen but still not be a Cohen?",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 465.38,
@@ -1796,13 +1964,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "But how come you could be a Koin but still not be a Koin?",
+      "contextual_corrections": [
+        {
+          "from": "\\bKoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 2
+        }
       ]
     },
     {
       "start": 469.48,
       "end": 471.92,
-      "text": "A Koin is the name.",
+      "text": "A Cohen is the name.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 469.48,
@@ -1811,13 +1989,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "A Koin is the name.",
+      "contextual_corrections": [
+        {
+          "from": "\\bKoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 471.92,
       "end": 473.6,
-      "text": "A Koin is a second name.",
+      "text": "A Cohen is a second name.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 471.92,
@@ -1826,13 +2014,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "A Koin is a second name.",
+      "contextual_corrections": [
+        {
+          "from": "\\bKoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 473.6,
       "end": 475.0,
-      "text": "It's a Koin.",
+      "text": "It's a Cohen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 473.6,
@@ -1841,13 +2039,23 @@
       "needs_review": true,
       "speaker_confidence": 0.8568,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "It's a Koin.",
+      "contextual_corrections": [
+        {
+          "from": "\\bKoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 475.0,
       "end": 478.8,
-      "text": "But it must have come from being a Koin, no?",
+      "text": "But it must have come from being a Cohen, no?",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 475.0,
@@ -1856,13 +2064,23 @@
       "needs_review": true,
       "speaker_confidence": 0.9308,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "But it must have come from being a Koin, no?",
+      "contextual_corrections": [
+        {
+          "from": "\\bKoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 478.8,
       "end": 481.90000000000003,
-      "text": "But not all the cones are coins.",
+      "text": "But not all the Cohns are Cohens.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 478.8,
@@ -1871,7 +2089,23 @@
       "needs_review": true,
       "speaker_confidence": 0.9555,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "But not all the cones are coins.",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoins\\b",
+          "to": "Cohens",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        },
+        {
+          "from": "\\bcones\\b",
+          "to": "Cohns",
+          "basis": "surname contrasted with priestly descent",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -1892,7 +2126,7 @@
     {
       "start": 483.52000000000004,
       "end": 485.92,
-      "text": "How come not all the cones are coins?",
+      "text": "How come not all the Cohns are Cohens?",
       "speaker": "Multiple speakers",
       "source_track": "R10",
       "source_start": 483.52000000000004,
@@ -1901,7 +2135,23 @@
       "needs_review": true,
       "speaker_confidence": 0.5204,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "How come not all the cones are coins?",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoins\\b",
+          "to": "Cohens",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        },
+        {
+          "from": "\\bcones\\b",
+          "to": "Cohns",
+          "basis": "surname contrasted with priestly descent",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -2087,7 +2337,7 @@
     {
       "start": 531.6,
       "end": 538.6,
-      "text": "But wouldn't the cone or the levy have something to do with what they were?",
+      "text": "But wouldn't the Cohen or the Levi have something to do with what they were?",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 531.6,
@@ -2096,13 +2346,29 @@
       "needs_review": true,
       "speaker_confidence": 0.8562,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "But wouldn't the cone or the levy have something to do with what they were?",
+      "contextual_corrections": [
+        {
+          "from": "\\bLevy\\b",
+          "to": "Levi",
+          "basis": "Levite title in religious discussion",
+          "occurrences": 1
+        },
+        {
+          "from": "\\bcone\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 538.6,
       "end": 545.6,
-      "text": "A coin was...",
+      "text": "A Cohen was...",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 538.6,
@@ -2111,7 +2377,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "A coin was...",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -2207,7 +2483,7 @@
     {
       "start": 587.52,
       "end": 595.72,
-      "text": "You had to give that for God. Oh yeah. So what after they got smaller the coin?",
+      "text": "You had to give that for God. Oh yeah. So what after they got smaller the Cohen?",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 587.52,
@@ -2216,7 +2492,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "You had to give that for God. Oh yeah. So what after they got smaller the coin?",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -2312,7 +2598,7 @@
     {
       "start": 621.72,
       "end": 625.9,
-      "text": "And that's what they used to bring to the coin.",
+      "text": "And that's what they used to bring to the Cohen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 621.72,
@@ -2321,13 +2607,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And that's what they used to bring to the coin.",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 625.9,
       "end": 628.96,
-      "text": "And the coin told them, this is enough.",
+      "text": "And the Cohen told them, this is enough.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 625.9,
@@ -2336,13 +2632,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And the coin told them, this is enough.",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 628.96,
       "end": 631.82,
-      "text": "The coins were the priest's work.",
+      "text": "The Cohens were the priest's work.",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 628.96,
@@ -2351,13 +2657,23 @@
       "needs_review": true,
       "speaker_confidence": 0.8394,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "The coins were the priest's work.",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoins\\b",
+          "to": "Cohens",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 631.82,
       "end": 636.76,
-      "text": "The coin was the priest, yeah.",
+      "text": "The Cohen was the priest, yeah.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 631.82,
@@ -2366,13 +2682,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "The coin was the priest, yeah.",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 636.76,
       "end": 644.34,
-      "text": "Moses' brother was a coin.",
+      "text": "Moses' brother was a Cohen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 636.76,
@@ -2381,7 +2707,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Moses' brother was a coin.",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -2447,7 +2783,7 @@
     {
       "start": 650.96,
       "end": 654.64,
-      "text": "It was his brother, Aaron, was a coin, Aaron a coin.",
+      "text": "It was his brother, Aaron, was a Cohen, Aaron a Cohen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 650.96,
@@ -2456,13 +2792,23 @@
       "needs_review": true,
       "speaker_confidence": 0.8339,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "It was his brother, Aaron, was a coin, Aaron a coin.",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 2
+        }
       ]
     },
     {
       "start": 654.64,
       "end": 659.64,
-      "text": "And from him it goes, it goes to the generations, the coin.",
+      "text": "And from him it goes, it goes to the generations, the Cohen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 654.64,
@@ -2471,7 +2817,17 @@
       "needs_review": true,
       "speaker_confidence": 0.9379,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And from him it goes, it goes to the generations, the coin.",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -2522,7 +2878,7 @@
     {
       "start": 672.32,
       "end": 680.96,
-      "text": "See, a coin, if his daughter have a child, even she's not married to a coin,",
+      "text": "See, a Cohen, if his daughter have a child, even she's not married to a Cohen,",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 672.32,
@@ -2531,13 +2887,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "See, a coin, if his daughter have a child, even she's not married to a coin,",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 2
+        }
       ]
     },
     {
       "start": 680.96,
       "end": 687.96,
-      "text": "You know, when you're not a Kohn's daughter, you have to make Sheve Bruchas for a baby.",
+      "text": "You know, when you're not a Cohen's daughter, you have to make Sheve Bruchas for a baby.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 680.96,
@@ -2546,7 +2912,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "You know, when you're not a Kohn's daughter, you have to make Sheve Bruchas for a baby.",
+      "contextual_corrections": [
+        {
+          "from": "\\bKohn's\\b",
+          "to": "Cohen's",
+          "basis": "daughter's exemption from firstborn redemption",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -2567,7 +2943,7 @@
     {
       "start": 693.96,
       "end": 695.96,
-      "text": "Pit and a Ben.",
+      "text": "Pidyon haben.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 693.96,
@@ -2576,13 +2952,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Pit and a Ben.",
+      "contextual_corrections": [
+        {
+          "from": "\\bPit and a Ben\\b",
+          "to": "pidyon haben",
+          "basis": "firstborn redemption named and timed in passage",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 695.96,
       "end": 701.96,
-      "text": "Four weeks later, after the Briss, you have to make a Pit and a Ben.",
+      "text": "Four weeks later, after the Briss, you have to make a Pidyon haben.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 695.96,
@@ -2591,7 +2977,17 @@
       "needs_review": true,
       "speaker_confidence": 0.8684,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Four weeks later, after the Briss, you have to make a Pit and a Ben.",
+      "contextual_corrections": [
+        {
+          "from": "\\bPit and a Ben\\b",
+          "to": "pidyon haben",
+          "basis": "firstborn redemption named and timed in passage",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -2612,7 +3008,7 @@
     {
       "start": 706.96,
       "end": 717.9200000000001,
-      "text": "But a coin's daughter, even she was not married to a coin, didn't have to make a pit in a",
+      "text": "But a Cohen's daughter, even she was not married to a Cohen, didn't have to make a pidyon",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 706.96,
@@ -2621,13 +3017,29 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "But a coin's daughter, even she was not married to a coin, didn't have to make a pit in a",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 2
+        },
+        {
+          "from": "\\bpit in a\\b",
+          "to": "pidyon",
+          "basis": "firstborn redemption split across two timed passages",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 717.9200000000001,
       "end": 718.9200000000001,
-      "text": "bin.",
+      "text": "haben.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 717.9200000000001,
@@ -2636,7 +3048,17 @@
       "needs_review": true,
       "speaker_confidence": 0.696,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "bin.",
+      "contextual_corrections": [
+        {
+          "from": "\\bbin\\b",
+          "to": "haben",
+          "basis": "firstborn redemption split across two timed passages",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -2702,7 +3124,7 @@
     {
       "start": 723.9200000000001,
       "end": 730.82,
-      "text": "So here you are, a coin, and you didn't believe in it, huh?",
+      "text": "So here you are, a Cohen, and you didn't believe in it, huh?",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 723.9200000000001,
@@ -2711,7 +3133,17 @@
       "needs_review": true,
       "speaker_confidence": 0.7137,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "So here you are, a coin, and you didn't believe in it, huh?",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -2732,7 +3164,7 @@
     {
       "start": 731.82,
       "end": 738.9200000000001,
-      "text": "And when you make a pit in a bin, a coin has to be present to make the price.",
+      "text": "And when you make a pidyon haben, a Cohen has to be present to make the price.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 731.82,
@@ -2741,7 +3173,23 @@
       "needs_review": true,
       "speaker_confidence": 0.9127,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And when you make a pit in a bin, a coin has to be present to make the price.",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        },
+        {
+          "from": "\\bpit in a bin\\b",
+          "to": "pidyon haben",
+          "basis": "firstborn redemption named and timed in passage",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -2762,7 +3210,7 @@
     {
       "start": 743.88,
       "end": 744.88,
-      "text": "were a coin.",
+      "text": "were a Cohen.",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 743.88,
@@ -2771,7 +3219,17 @@
       "needs_review": true,
       "speaker_confidence": 0.7312,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "were a coin.",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -3167,7 +3625,7 @@
     {
       "start": 848.98,
       "end": 853.54,
-      "text": "Same thing as with the coins.",
+      "text": "Same thing as with the Cohens.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 848.98,
@@ -3176,7 +3634,17 @@
       "needs_review": true,
       "speaker_confidence": 0.9968,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Same thing as with the coins.",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoins\\b",
+          "to": "Cohens",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -3197,7 +3665,7 @@
     {
       "start": 858.58,
       "end": 863.38,
-      "text": "the coin was like a king.",
+      "text": "the Cohen was like a king.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 858.58,
@@ -3206,13 +3674,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "the coin was like a king.",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 863.38,
       "end": 867.62,
-      "text": "I have to think how to give to the coin.",
+      "text": "I have to think how to give to the Cohen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 863.38,
@@ -3221,7 +3699,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "I have to think how to give to the coin.",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -3257,7 +3745,7 @@
     {
       "start": 874.54,
       "end": 880.38,
-      "text": "And the sheep had a little sheep they used to bring to give it to the coin.",
+      "text": "And the sheep had a little sheep they used to bring to give it to the Cohen.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 874.54,
@@ -3266,7 +3754,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "And the sheep had a little sheep they used to bring to give it to the coin.",
+      "contextual_corrections": [
+        {
+          "from": "\\bcoin\\b",
+          "to": "Cohen",
+          "basis": "priestly family discussion",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -3347,7 +3845,7 @@
     {
       "start": 903.38,
       "end": 904.38,
-      "text": "She'd go to church.",
+      "text": "She'd go to shul.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 903.38,
@@ -3356,7 +3854,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "She'd go to church.",
+      "contextual_corrections": [
+        {
+          "from": "\\bchurch\\b",
+          "to": "shul",
+          "basis": "Jewish mother going to prayer",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -3902,7 +4410,7 @@
     {
       "start": 1071.9,
       "end": 1075.9,
-      "text": "She mind, she thought, I'll come here, I'll marry Seder.",
+      "text": "She mind, she thought, I'll come here, I'll marry Sadie.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 1071.9,
@@ -3911,7 +4419,17 @@
       "needs_review": true,
       "speaker_confidence": 0.8467,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "She mind, she thought, I'll come here, I'll marry Seder.",
+      "contextual_corrections": [
+        {
+          "from": "\\bmarry Seder\\b",
+          "to": "marry Sadie",
+          "basis": "Sadie identified in the next exchange",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -4729,7 +5247,7 @@
     {
       "start": 1383.0,
       "end": 1387.0,
-      "text": "Rewinken Street, Zinden Street, Schaaf Street.",
+      "text": "Rivington Street, Zinden Street, Schaaf Street.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 1383.0,
@@ -4738,13 +5256,23 @@
       "needs_review": true,
       "speaker_confidence": 0.9663,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Rewinken Street, Zinden Street, Schaaf Street.",
+      "contextual_corrections": [
+        {
+          "from": "\\bRewinken Street\\b",
+          "to": "Rivington Street",
+          "basis": "Lower East Side street with pushcarts",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 1387.0,
       "end": 1391.0,
-      "text": "Rewinken Street with the pushcarts and Deutz.",
+      "text": "Rivington Street with the pushcarts and Deutz.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 1387.0,
@@ -4753,7 +5281,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Rewinken Street with the pushcarts and Deutz.",
+      "contextual_corrections": [
+        {
+          "from": "\\bRewinken Street\\b",
+          "to": "Rivington Street",
+          "basis": "Lower East Side street with pushcarts",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -5029,7 +5567,7 @@
     {
       "start": 1473.94,
       "end": 1481.24,
-      "text": "The second week I was working at a peace work and I made fifty dollars.",
+      "text": "The second week I was working at a piecework and I made fifty dollars.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 1473.94,
@@ -5038,7 +5576,17 @@
       "needs_review": true,
       "speaker_confidence": 0.9679,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "The second week I was working at a peace work and I made fifty dollars.",
+      "contextual_corrections": [
+        {
+          "from": "\\bpeace work\\b",
+          "to": "piecework",
+          "basis": "shoe factory pay by output",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -5149,7 +5697,7 @@
     {
       "start": 1514.12,
       "end": 1524.9599999999998,
-      "text": "Fold them around and then you put on the saw and then it goes to the stitching.",
+      "text": "Fold them around and then you put on the sole and then it goes to the stitching.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 1514.12,
@@ -5158,13 +5706,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Fold them around and then you put on the saw and then it goes to the stitching.",
+      "contextual_corrections": [
+        {
+          "from": "\\bthe saw\\b",
+          "to": "the sole",
+          "basis": "shoe part stitched on a McKay machine",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 1524.9599999999998,
       "end": 1528.4799999999998,
-      "text": "The saw would be stitched on a McKay machine.",
+      "text": "The sole would be stitched on a McKay machine.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 1524.9599999999998,
@@ -5173,13 +5731,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "The saw would be stitched on a McKay machine.",
+      "contextual_corrections": [
+        {
+          "from": "\\bthe saw\\b",
+          "to": "the sole",
+          "basis": "shoe part stitched on a McKay machine",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 1528.4799999999998,
       "end": 1538.1,
-      "text": "Then you have to, used to be, the saw used to be split and then you had to cement and",
+      "text": "Then you have to, used to be, the sole used to be split and then you had to cement and",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 1528.4799999999998,
@@ -5188,7 +5756,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Then you have to, used to be, the saw used to be split and then you had to cement and",
+      "contextual_corrections": [
+        {
+          "from": "\\bthe saw\\b",
+          "to": "the sole",
+          "basis": "shoe part stitched on a McKay machine",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7144,7 +7722,7 @@
     {
       "start": 2200.54,
       "end": 2209.22,
-      "text": "that came out, they made petal leather shoes and slippers for mason, for big, used to be",
+      "text": "that came out, they made patent leather shoes and slippers for mason, for big, used to be",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 2200.54,
@@ -7153,13 +7731,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "that came out, they made petal leather shoes and slippers for mason, for big, used to be",
+      "contextual_corrections": [
+        {
+          "from": "\\bpetal leather\\b",
+          "to": "patent leather",
+          "basis": "shoe material",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 2209.22,
       "end": 2219.58,
-      "text": "a hilt to pull out a hill, you don't know. I did it but when I finished the work and",
+      "text": "a hilt to pull out a heel, you don't know. I did it but when I finished the work and",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 2209.22,
@@ -7168,7 +7756,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "a hilt to pull out a hill, you don't know. I did it but when I finished the work and",
+      "contextual_corrections": [
+        {
+          "from": "\\bpull out a hill\\b",
+          "to": "pull out a heel",
+          "basis": "shoe construction",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7189,7 +7787,7 @@
     {
       "start": 2228.94,
       "end": 2235.94,
-      "text": "guy, he asked me, are you Jewish? He never looked like a Jew. Blunt hair. I says, yeah.",
+      "text": "guy, he asked me, are you Jewish? He never looked like a Jew. Blond hair. I says, yeah.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 2228.94,
@@ -7198,7 +7796,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "guy, he asked me, are you Jewish? He never looked like a Jew. Blunt hair. I says, yeah.",
+      "contextual_corrections": [
+        {
+          "from": "\\bblunt hair\\b",
+          "to": "blond hair",
+          "basis": "physical description",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7264,7 +7872,7 @@
     {
       "start": 2272.26,
       "end": 2279.54,
-      "text": "After I cordoned, it wasn't hard. I used to make hill slippers. So this hill slippers,",
+      "text": "After I cordoned, it wasn't hard. I used to make heel slippers. So this heel slippers,",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 2272.26,
@@ -7273,13 +7881,23 @@
       "needs_review": true,
       "speaker_confidence": 0.9968,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "After I cordoned, it wasn't hard. I used to make hill slippers. So this hill slippers,",
+      "contextual_corrections": [
+        {
+          "from": "\\bhill slippers\\b",
+          "to": "heel slippers",
+          "basis": "shoe construction",
+          "occurrences": 2
+        }
       ]
     },
     {
       "start": 2279.54,
       "end": 2288.58,
-      "text": "All that he made. He had every hill slipper that was easy working, he made more money.",
+      "text": "All that he made. He had every heel slipper that was easy working, he made more money.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 2279.54,
@@ -7288,13 +7906,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "All that he made. He had every hill slipper that was easy working, he made more money.",
+      "contextual_corrections": [
+        {
+          "from": "\\bhill slipper\\b",
+          "to": "heel slipper",
+          "basis": "shoe construction",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 2289.46,
       "end": 2297.62,
-      "text": "For me, they gave mules. Mules without bags. After that, after you lost them, you steam them out.",
+      "text": "For me, they gave mules. Mules without backs. After that, after you lost them, you steam them out.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 2289.46,
@@ -7303,13 +7931,23 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "For me, they gave mules. Mules without bags. After that, after you lost them, you steam them out.",
+      "contextual_corrections": [
+        {
+          "from": "\\bmules without bags\\b",
+          "to": "mules without backs",
+          "basis": "backless shoe style",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 2297.62,
       "end": 2303.46,
-      "text": "They used to put on high hills on them. So he gave me this. It wasn't also so bad, but",
+      "text": "They used to put on high heels on them. So he gave me this. It wasn't also so bad, but",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 2297.62,
@@ -7318,7 +7956,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "They used to put on high hills on them. So he gave me this. It wasn't also so bad, but",
+      "contextual_corrections": [
+        {
+          "from": "\\bhigh hills\\b",
+          "to": "high heels",
+          "basis": "shoe construction",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7444,7 +8092,7 @@
     {
       "start": 2339.46,
       "end": 2349.86,
-      "text": "man. And I was working till Christmas, Christmas time. Nobody worked there. Me, the farmer,",
+      "text": "man. And I was working till Christmas, Christmas time. Nobody worked there. Me, the foreman,",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 2339.46,
@@ -7453,7 +8101,17 @@
       "needs_review": true,
       "speaker_confidence": 0.9608,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "man. And I was working till Christmas, Christmas time. Nobody worked there. Me, the farmer,",
+      "contextual_corrections": [
+        {
+          "from": "\\bfarmer\\b",
+          "to": "foreman",
+          "basis": "shoe factory supervisor",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7594,7 +8252,7 @@
     {
       "start": 2413.72,
       "end": 2419.88,
-      "text": "How about you should come up? He wanted to go in the hillshoes but he",
+      "text": "How about you should come up? He wanted to go in the heel shoes but he",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 2413.72,
@@ -7603,7 +8261,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "How about you should come up? He wanted to go in the hillshoes but he",
+      "contextual_corrections": [
+        {
+          "from": "\\bhillshoes\\b",
+          "to": "heel shoes",
+          "basis": "shoe construction",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7834,7 +8502,7 @@
     {
       "start": 2527.78,
       "end": 2529.28,
-      "text": "The five of brothers?",
+      "text": "The Pfeiffer Brothers?",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 2527.78,
@@ -7843,13 +8511,23 @@
       "needs_review": true,
       "speaker_confidence": 0.8343,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "The five of brothers?",
+      "contextual_corrections": [
+        {
+          "from": "\\bfive of brothers\\b",
+          "to": "Pfeiffer Brothers",
+          "basis": "firm named immediately before",
+          "occurrences": 1
+        }
       ]
     },
     {
       "start": 2529.28,
       "end": 2531.28,
-      "text": "No, the five of brothers.",
+      "text": "No, the Pfeiffer Brothers.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 2529.28,
@@ -7858,7 +8536,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "No, the five of brothers.",
+      "contextual_corrections": [
+        {
+          "from": "\\bfive of brothers\\b",
+          "to": "Pfeiffer Brothers",
+          "basis": "firm named immediately before",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7894,7 +8582,7 @@
     {
       "start": 2534.78,
       "end": 2538.78,
-      "text": "They're contracting all the hillshoes we're supposed to do.",
+      "text": "They're contracting all the heel shoes we're supposed to do.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 2534.78,
@@ -7903,7 +8591,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "They're contracting all the hillshoes we're supposed to do.",
+      "contextual_corrections": [
+        {
+          "from": "\\bhillshoes\\b",
+          "to": "heel shoes",
+          "basis": "shoe construction",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -7939,7 +8637,7 @@
     {
       "start": 2553.32,
       "end": 2560.82,
-      "text": "So he took all the rags. The other lastest one, they didn't do it hot, the hill shoes.",
+      "text": "So he took all the rags. The other lastest one, they didn't do it hot, the heel shoes.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 2553.32,
@@ -7948,7 +8646,17 @@
       "needs_review": true,
       "speaker_confidence": 0.9422,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "So he took all the rags. The other lastest one, they didn't do it hot, the hill shoes.",
+      "contextual_corrections": [
+        {
+          "from": "\\bhill shoes\\b",
+          "to": "heel shoes",
+          "basis": "shoe construction",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -9364,7 +10072,7 @@
     {
       "start": 2927.82,
       "end": 2933.3,
-      "text": "Protest means I had to go to church.",
+      "text": "Protest means I had to go to court.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 2927.82,
@@ -9373,7 +10081,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Protest means I had to go to church.",
+      "contextual_corrections": [
+        {
+          "from": "\\bchurch\\b",
+          "to": "court",
+          "basis": "unemployment hearing before a judge",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -10099,7 +10817,7 @@
     {
       "start": 3168.26,
       "end": 3174.26,
-      "text": "No. After a day, this couple married, this couple married, the clock dissolved.",
+      "text": "No. After a day, this couple married, this couple married, the club dissolved.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 3168.26,
@@ -10108,7 +10826,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "No. After a day, this couple married, this couple married, the clock dissolved.",
+      "contextual_corrections": [
+        {
+          "from": "\\bclock dissolved\\b",
+          "to": "club dissolved",
+          "basis": "dance club after marriages",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -10129,7 +10857,7 @@
     {
       "start": 3187.26,
       "end": 3194.26,
-      "text": "I've got this man, Joe Klein, that's McShariff.",
+      "text": "I've got this man, Joe Klein, that's Max Scharf.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 3187.26,
@@ -10138,7 +10866,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "I've got this man, Joe Klein, that's McShariff.",
+      "contextual_corrections": [
+        {
+          "from": "\\bMcShariff\\b",
+          "to": "Max Scharf",
+          "basis": "same person named later",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -10174,7 +10912,7 @@
     {
       "start": 3206.26,
       "end": 3212.26,
-      "text": "McShariff lived close and I assumed.",
+      "text": "Max Scharf lived close and I assumed.",
       "speaker": "Unidentified speaker 1",
       "source_track": "R10",
       "source_start": 3206.26,
@@ -10183,7 +10921,17 @@
       "needs_review": true,
       "speaker_confidence": 1.0,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "McShariff lived close and I assumed.",
+      "contextual_corrections": [
+        {
+          "from": "\\bMcShariff\\b",
+          "to": "Max Scharf",
+          "basis": "same person named later",
+          "occurrences": 1
+        }
       ]
     },
     {
@@ -10534,7 +11282,7 @@
     {
       "start": 3299.8399999999997,
       "end": 3301.5,
-      "text": "Against Max Schau.",
+      "text": "Against Max Scharf.",
       "speaker": "Unidentified speaker 2",
       "source_track": "R10",
       "source_start": 3299.8399999999997,
@@ -10543,7 +11291,17 @@
       "needs_review": true,
       "speaker_confidence": 0.8638,
       "review_reasons": [
+        "contextual_correction_not_audio_verified",
         "speaker_unidentified"
+      ],
+      "asr_original_text": "Against Max Schau.",
+      "contextual_corrections": [
+        {
+          "from": "\\bMax Schau\\b",
+          "to": "Max Scharf",
+          "basis": "same person named later",
+          "occurrences": 1
+        }
       ]
     },
     {
