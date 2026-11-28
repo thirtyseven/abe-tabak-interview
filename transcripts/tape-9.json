@@ -1,0 +1,1821 @@
+{
+  "title": "Abe Tabak tapes — Tape 9",
+  "duration_seconds": 430.266,
+  "sources": [
+    {
+      "track_number": 1,
+      "track": "Tape 9 02 Track 02.m4a",
+      "start": 0.0,
+      "end": 430.266,
+      "duration_seconds": 430.266
+    }
+  ],
+  "method": "Automatic draft recognition using Whisper large-v3. Obvious repetitive recognition failures are replaced with review markers.",
+  "speaker_method": "Provisional Pyannote Community-1 speaker turns. Speaker clusters are left unidentified pending family review.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "The Belzer Rebbe. The Belzer Rebbe was the only Rebbe in Poland that could chase out a baby.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 0.0,
+      "confidence": -0.3920072505348607,
+      "asr_compression_ratio": 1.6879432624113475,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 7.0,
+      "end": 11.0,
+      "text": "They used to bring him. He could drive out a baby.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 7.0,
+      "confidence": -0.3920072505348607,
+      "asr_compression_ratio": 1.6879432624113475,
+      "needs_review": true,
+      "speaker_confidence": 0.8869,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 11.0,
+      "end": 15.0,
+      "text": "And he could win a woman to have a child.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 11.0,
+      "confidence": -0.3920072505348607,
+      "asr_compression_ratio": 1.6879432624113475,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 15.0,
+      "end": 18.0,
+      "text": "And she starts to bring him.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 15.0,
+      "confidence": -0.3920072505348607,
+      "asr_compression_ratio": 1.6879432624113475,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 18.0,
+      "end": 22.0,
+      "text": "The Belzer Rebbe, yeah.",
+      "speaker": "Multiple speakers",
+      "source_track": "R14",
+      "source_start": 18.0,
+      "confidence": -0.3920072505348607,
+      "asr_compression_ratio": 1.6879432624113475,
+      "needs_review": true,
+      "speaker_confidence": 0.5941,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 22.0,
+      "end": 30.0,
+      "text": "So that boy that came in from another town, he had relatives.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 22.0,
+      "confidence": -0.27770668852562996,
+      "asr_compression_ratio": 1.615,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 30.0,
+      "end": 33.0,
+      "text": "The father from that boy had relatives in Crossland.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 30.0,
+      "confidence": -0.27770668852562996,
+      "asr_compression_ratio": 1.615,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 33.0,
+      "end": 35.0,
+      "text": "So he passed by Crossland.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 33.0,
+      "confidence": -0.27770668852562996,
+      "asr_compression_ratio": 1.615,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 35.0,
+      "end": 37.0,
+      "text": "And the boy was crazy.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 35.0,
+      "confidence": -0.27770668852562996,
+      "asr_compression_ratio": 1.615,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 37.0,
+      "end": 40.0,
+      "text": "But I said it was a Dybbuk in him.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 37.0,
+      "confidence": -0.27770668852562996,
+      "asr_compression_ratio": 1.615,
+      "needs_review": true,
+      "speaker_confidence": 0.8926,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 40.0,
+      "end": 42.0,
+      "text": "So they took him to the Bells and Rabbits.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 40.0,
+      "confidence": -0.27770668852562996,
+      "asr_compression_ratio": 1.615,
+      "needs_review": true,
+      "speaker_confidence": 0.8737,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 42.0,
+      "end": 45.0,
+      "text": "I don't know what happened if he just started in Dybbuk.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 42.0,
+      "confidence": -0.27770668852562996,
+      "asr_compression_ratio": 1.615,
+      "needs_review": true,
+      "speaker_confidence": 0.9447,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 45.0,
+      "end": 48.0,
+      "text": "But I know it was true.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 45.0,
+      "confidence": -0.27770668852562996,
+      "asr_compression_ratio": 1.615,
+      "needs_review": true,
+      "speaker_confidence": 0.8801,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 48.0,
+      "end": 52.24,
+      "text": "through he passed by to Belz to go to the rabbit.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 48.0,
+      "confidence": -0.391655738907631,
+      "asr_compression_ratio": 1.5953488372093023,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 52.24,
+      "end": 56.24,
+      "text": "But you never saw him to find out whether or not he got cured?",
+      "speaker": "Multiple speakers",
+      "source_track": "R14",
+      "source_start": 52.24,
+      "confidence": -0.391655738907631,
+      "asr_compression_ratio": 1.5953488372093023,
+      "needs_review": true,
+      "speaker_confidence": 0.5046,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 56.24,
+      "end": 59.84,
+      "text": "No, I didn't know. The story I've attended I don't know.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 56.24,
+      "confidence": -0.391655738907631,
+      "asr_compression_ratio": 1.5953488372093023,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 59.84,
+      "end": 64.8,
+      "text": "But I know it happened. I know a woman used to go to him",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 59.84,
+      "confidence": -0.391655738907631,
+      "asr_compression_ratio": 1.5953488372093023,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 64.8,
+      "end": 72.24000000000001,
+      "text": "to the ancient Zolom Kinder. Even Christian women. I know a Christian",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 64.8,
+      "confidence": -0.391655738907631,
+      "asr_compression_ratio": 1.5953488372093023,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 72.24000000000001,
+      "end": 75.12,
+      "text": "woman. Once it happened a Jewish woman started",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 72.24000000000001,
+      "confidence": -0.391655738907631,
+      "asr_compression_ratio": 1.5953488372093023,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 75.12,
+      "end": 78.12,
+      "text": "after she came back from the Bells of Rabban.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 75.12,
+      "confidence": -0.47445742958470394,
+      "asr_compression_ratio": 1.722543352601156,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 78.12,
+      "end": 83.12,
+      "text": "So she recommended to a Christian woman to go to the Bells of Rabban also to go to the Bells of Rabban.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 78.12,
+      "confidence": -0.47445742958470394,
+      "asr_compression_ratio": 1.722543352601156,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 83.12,
+      "end": 88.12,
+      "text": "So the Rabbi said to Siddhu, I say, if you go to the Bells of Rabban, I'm not going to go.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 83.12,
+      "confidence": -0.47445742958470394,
+      "asr_compression_ratio": 1.722543352601156,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 92.12,
+      "end": 95.12,
+      "text": "The Lord is good natured about it.",
+      "speaker": "Unidentified speaker 2",
+      "source_track": "R14",
+      "source_start": 92.12,
+      "confidence": -0.47445742958470394,
+      "asr_compression_ratio": 1.722543352601156,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 95.12,
+      "end": 98.12,
+      "text": "What else could he do?",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 95.12,
+      "confidence": -0.47445742958470394,
+      "asr_compression_ratio": 1.722543352601156,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 105.12,
+      "end": 112.12,
+      "text": "So we went home to the doctor and the doctor said, the woman has no children.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 105.12,
+      "confidence": -0.6503043796705164,
+      "asr_compression_ratio": 1.873015873015873,
+      "needs_review": true,
+      "speaker_confidence": 0.8982,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 112.12,
+      "end": 127.12,
+      "text": "So I went to the doctor and the doctor said, when I went home, I saw the mask and the doctor said, a press on the hand.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 112.12,
+      "confidence": -0.6503043796705164,
+      "asr_compression_ratio": 1.873015873015873,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 127.12,
+      "end": 131.12,
+      "text": "A press on the hand? I don't get that.",
+      "speaker": "Unidentified speaker 2",
+      "source_track": "R14",
+      "source_start": 127.12,
+      "confidence": -0.6503043796705164,
+      "asr_compression_ratio": 1.873015873015873,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 131.12,
+      "end": 138.12,
+      "text": "I'm afraid I missed that one.",
+      "speaker": "Unidentified speaker 2",
+      "source_track": "R14",
+      "source_start": 131.12,
+      "confidence": -0.4667450856354277,
+      "asr_compression_ratio": 1.52,
+      "needs_review": true,
+      "speaker_confidence": 0.7253,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 138.12,
+      "end": 143.12,
+      "text": "It means a sure thing.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 138.12,
+      "confidence": -0.4667450856354277,
+      "asr_compression_ratio": 1.52,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 143.12,
+      "end": 145.12,
+      "text": "He pressed his hand.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 143.12,
+      "confidence": -0.4667450856354277,
+      "asr_compression_ratio": 1.52,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 145.12,
+      "end": 148.12,
+      "text": "I said, a press of the hand.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 145.12,
+      "confidence": -0.4667450856354277,
+      "asr_compression_ratio": 1.52,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 148.12,
+      "end": 149.12,
+      "text": "It's a sure thing.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 148.12,
+      "confidence": -0.4667450856354277,
+      "asr_compression_ratio": 1.52,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 149.12,
+      "end": 151.12,
+      "text": "A sure thing.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 149.12,
+      "confidence": -0.4667450856354277,
+      "asr_compression_ratio": 1.52,
+      "needs_review": true,
+      "speaker_confidence": 0.9278,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 151.12,
+      "end": 158.12,
+      "text": "And that's that.",
+      "speaker": "Unidentified speaker 2",
+      "source_track": "R14",
+      "source_start": 151.12,
+      "confidence": -0.4667450856354277,
+      "asr_compression_ratio": 1.52,
+      "needs_review": true,
+      "speaker_confidence": 0.8603,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 158.12,
+      "end": 162.12,
+      "text": "It used to be nice to stay in the church.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 158.12,
+      "confidence": -0.6322687149047852,
+      "asr_compression_ratio": 1.6353591160220995,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 162.12,
+      "end": 165.12,
+      "text": "Life was hard, but there's still...",
+      "speaker": "Unidentified speaker 2",
+      "source_track": "R14",
+      "source_start": 162.12,
+      "confidence": -0.6322687149047852,
+      "asr_compression_ratio": 1.6353591160220995,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 165.12,
+      "end": 166.12,
+      "text": "What?",
+      "speaker": "Unidentified speaker 2",
+      "source_track": "R14",
+      "source_start": 165.12,
+      "confidence": -0.6322687149047852,
+      "asr_compression_ratio": 1.6353591160220995,
+      "needs_review": true,
+      "speaker_confidence": 0.679,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 166.12,
+      "end": 168.12,
+      "text": "Life was hard, but there was still...",
+      "speaker": "Multiple speakers",
+      "source_track": "R14",
+      "source_start": 166.12,
+      "confidence": -0.6322687149047852,
+      "asr_compression_ratio": 1.6353591160220995,
+      "needs_review": true,
+      "speaker_confidence": 0.53,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 168.12,
+      "end": 170.12,
+      "text": "There was no one around.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 168.12,
+      "confidence": -0.6322687149047852,
+      "asr_compression_ratio": 1.6353591160220995,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 170.12,
+      "end": 172.12,
+      "text": "The people didn't believe.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 170.12,
+      "confidence": -0.6322687149047852,
+      "asr_compression_ratio": 1.6353591160220995,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 172.12,
+      "end": 175.12,
+      "text": "When I was in the city,",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 172.12,
+      "confidence": -0.6322687149047852,
+      "asr_compression_ratio": 1.6353591160220995,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 175.12,
+      "end": 178.12,
+      "text": "I was away from the Americans.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 175.12,
+      "confidence": -0.6322687149047852,
+      "asr_compression_ratio": 1.6353591160220995,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 178.12,
+      "end": 181.12,
+      "text": "We were a little bit civilized.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 178.12,
+      "confidence": -0.6322687149047852,
+      "asr_compression_ratio": 1.6353591160220995,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 181.12,
+      "end": 183.12,
+      "text": "Boys and girls.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 181.12,
+      "confidence": -0.6322687149047852,
+      "asr_compression_ratio": 1.6353591160220995,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 183.12,
+      "end": 185.12,
+      "text": "We'd go in and eat.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 183.12,
+      "confidence": -0.6322687149047852,
+      "asr_compression_ratio": 1.6353591160220995,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 185.12,
+      "end": 188.12,
+      "text": "And I said, you know, pig.",
+      "speaker": "Multiple speakers",
+      "source_track": "R14",
+      "source_start": 185.12,
+      "confidence": -0.28936587863498264,
+      "asr_compression_ratio": 6.313953488372093,
+      "needs_review": true,
+      "speaker_confidence": 0.5229,
+      "review_reasons": [
+        "high_compression",
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 188.12,
+      "end": 193.12,
+      "text": "And he said, you know, something terrible.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 188.12,
+      "confidence": -0.28936587863498264,
+      "asr_compression_ratio": 6.313953488372093,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "high_compression",
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 193.12,
+      "end": 198.12,
+      "text": "It's a little boy, a sniper, a shooter, he's in Berlin.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 193.12,
+      "confidence": -0.7552110260608149,
+      "asr_compression_ratio": 1.5544041450777202,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 198.12,
+      "end": 201.12,
+      "text": "I smoked a cigarette.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 198.12,
+      "confidence": -0.7552110260608149,
+      "asr_compression_ratio": 1.5544041450777202,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 201.12,
+      "end": 205.12,
+      "text": "So I saw them, I took them to the sanitary,",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 201.12,
+      "confidence": -0.7552110260608149,
+      "asr_compression_ratio": 1.5544041450777202,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 205.12,
+      "end": 208.12,
+      "text": "I put them on a black slip,",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 205.12,
+      "confidence": -0.7552110260608149,
+      "asr_compression_ratio": 1.5544041450777202,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 208.12,
+      "end": 212.12,
+      "text": "and they all died, we were alone,",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 208.12,
+      "confidence": -0.7552110260608149,
+      "asr_compression_ratio": 1.5544041450777202,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 212.12,
+      "end": 214.12,
+      "text": "living in this slip.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 212.12,
+      "confidence": -0.7552110260608149,
+      "asr_compression_ratio": 1.5544041450777202,
+      "needs_review": true,
+      "speaker_confidence": 0.7636,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 214.12,
+      "end": 216.12,
+      "text": "It's a great sign.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 214.12,
+      "confidence": -0.7552110260608149,
+      "asr_compression_ratio": 1.5544041450777202,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 216.12,
+      "end": 219.12,
+      "text": "And then they were buried.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 216.12,
+      "confidence": -0.7552110260608149,
+      "asr_compression_ratio": 1.5544041450777202,
+      "needs_review": true,
+      "speaker_confidence": 0.9318,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 219.12,
+      "end": 221.12,
+      "text": "Is that what they called them? The non-believers?",
+      "speaker": "Unidentified speaker 2",
+      "source_track": "R14",
+      "source_start": 219.12,
+      "confidence": -0.7552110260608149,
+      "asr_compression_ratio": 1.5544041450777202,
+      "needs_review": true,
+      "speaker_confidence": 0.8123,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 221.12,
+      "end": 222.16,
+      "text": "Believers.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 221.12,
+      "confidence": -0.7787122325736935,
+      "asr_compression_ratio": 1.880503144654088,
+      "needs_review": true,
+      "speaker_confidence": 0.8471,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 222.16,
+      "end": 224.06,
+      "text": "The chorus.",
+      "speaker": "Multiple speakers",
+      "source_track": "R14",
+      "source_start": 222.16,
+      "confidence": -0.7787122325736935,
+      "asr_compression_ratio": 1.880503144654088,
+      "needs_review": true,
+      "speaker_confidence": 0.6162,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 224.06,
+      "end": 227.12,
+      "text": "So we were in the slibs.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 224.06,
+      "confidence": -0.7787122325736935,
+      "asr_compression_ratio": 1.880503144654088,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 227.12,
+      "end": 229.24,
+      "text": "And it was almost night.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 227.12,
+      "confidence": -0.7787122325736935,
+      "asr_compression_ratio": 1.880503144654088,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 229.24,
+      "end": 230.70000000000002,
+      "text": "So we were in the slibs.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 229.24,
+      "confidence": -0.7787122325736935,
+      "asr_compression_ratio": 1.880503144654088,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 230.70000000000002,
+      "end": 232.62,
+      "text": "And we were in the mikveh.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 230.70000000000002,
+      "confidence": -0.7787122325736935,
+      "asr_compression_ratio": 1.880503144654088,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 232.62,
+      "end": 236.20000000000002,
+      "text": "And the mikveh was made.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 232.62,
+      "confidence": -0.7787122325736935,
+      "asr_compression_ratio": 1.880503144654088,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 236.20000000000002,
+      "end": 240.12,
+      "text": "And over the mikveh, it was the woman goes to the...",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 236.20000000000002,
+      "confidence": -0.7787122325736935,
+      "asr_compression_ratio": 1.880503144654088,
+      "needs_review": true,
+      "speaker_confidence": 0.8784,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 240.12,
+      "end": 240.74,
+      "text": "To the bay.",
+      "speaker": "Unidentified speaker 2",
+      "source_track": "R14",
+      "source_start": 240.12,
+      "confidence": -0.7787122325736935,
+      "asr_compression_ratio": 1.880503144654088,
+      "needs_review": true,
+      "speaker_confidence": 0.9935,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 240.74,
+      "end": 241.24,
+      "text": "To the bay.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 240.74,
+      "confidence": -0.7787122325736935,
+      "asr_compression_ratio": 1.880503144654088,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 241.24,
+      "end": 241.74,
+      "text": "Yeah.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 241.24,
+      "confidence": -0.7787122325736935,
+      "asr_compression_ratio": 1.880503144654088,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 245.02,
+      "end": 247.88,
+      "text": "Yeah, when a woman cleans herself up,",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 245.02,
+      "confidence": -0.7787122325736935,
+      "asr_compression_ratio": 1.880503144654088,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 247.88,
+      "end": 250.52,
+      "text": "she has to go to the mikveh.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 247.88,
+      "confidence": -0.7787122325736935,
+      "asr_compression_ratio": 1.880503144654088,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 250.52,
+      "end": 253.82000000000002,
+      "text": "before she have sex again with her husband.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 250.52,
+      "confidence": -0.3242548213285558,
+      "asr_compression_ratio": 1.6973180076628354,
+      "needs_review": true,
+      "speaker_confidence": 0.971,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 253.82000000000002,
+      "end": 256.12,
+      "text": "This is after menstruation or just generally?",
+      "speaker": "Unidentified speaker 2",
+      "source_track": "R14",
+      "source_start": 253.82000000000002,
+      "confidence": -0.3242548213285558,
+      "asr_compression_ratio": 1.6973180076628354,
+      "needs_review": true,
+      "speaker_confidence": 0.7604,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 256.12,
+      "end": 257.22,
+      "text": "After, after.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 256.12,
+      "confidence": -0.3242548213285558,
+      "asr_compression_ratio": 1.6973180076628354,
+      "needs_review": true,
+      "speaker_confidence": 0.9564,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 257.22,
+      "end": 259.12,
+      "text": "After menstruation.",
+      "speaker": "Multiple speakers",
+      "source_track": "R14",
+      "source_start": 257.22,
+      "confidence": -0.3242548213285558,
+      "asr_compression_ratio": 1.6973180076628354,
+      "needs_review": true,
+      "speaker_confidence": 0.5721,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 259.12,
+      "end": 261.42,
+      "text": "She has to go and make the toilet herself.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 259.12,
+      "confidence": -0.3242548213285558,
+      "asr_compression_ratio": 1.6973180076628354,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 261.42,
+      "end": 263.02,
+      "text": "So in the midst of that...",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 261.42,
+      "confidence": -0.3242548213285558,
+      "asr_compression_ratio": 1.6973180076628354,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 263.02,
+      "end": 264.32,
+      "text": "And the boys brought the...",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 263.02,
+      "confidence": -0.3242548213285558,
+      "asr_compression_ratio": 1.6973180076628354,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 264.32,
+      "end": 266.82,
+      "text": "The boys made the toilet.",
+      "speaker": "Multiple speakers",
+      "source_track": "R14",
+      "source_start": 264.32,
+      "confidence": -0.3242548213285558,
+      "asr_compression_ratio": 1.6973180076628354,
+      "needs_review": true,
+      "speaker_confidence": 0.5108,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 266.82,
+      "end": 268.52,
+      "text": "So that nobody could have sex anymore.",
+      "speaker": "Unidentified speaker 2",
+      "source_track": "R14",
+      "source_start": 266.82,
+      "confidence": -0.3242548213285558,
+      "asr_compression_ratio": 1.6973180076628354,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 268.52,
+      "end": 271.72,
+      "text": "So they had a job to clean out the olive water,",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 268.52,
+      "confidence": -0.3242548213285558,
+      "asr_compression_ratio": 1.6973180076628354,
+      "needs_review": true,
+      "speaker_confidence": 0.9919,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 271.72,
+      "end": 276.22,
+      "text": "put in other water, and it was a big job for them.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 271.72,
+      "confidence": -0.3242548213285558,
+      "asr_compression_ratio": 1.6973180076628354,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 276.22,
+      "end": 278.02,
+      "text": "It used to be a lot of fun.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 276.22,
+      "confidence": -0.3242548213285558,
+      "asr_compression_ratio": 1.6973180076628354,
+      "needs_review": true,
+      "speaker_confidence": 0.962,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 278.02,
+      "end": 279.92,
+      "text": "Were you part of the Pekoeva?",
+      "speaker": "Unidentified speaker 2",
+      "source_track": "R14",
+      "source_start": 278.02,
+      "confidence": -0.3242548213285558,
+      "asr_compression_ratio": 1.6973180076628354,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 279.92,
+      "end": 284.94,
+      "text": "I was a part of the because but I didn't then to take out the",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 279.92,
+      "confidence": -0.34017936706542967,
+      "asr_compression_ratio": 1.6596858638743455,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 284.94,
+      "end": 287.02000000000004,
+      "text": "mnemonic I heard what happened.",
+      "speaker": "Multiple speakers",
+      "source_track": "R14",
+      "source_start": 284.94,
+      "confidence": -0.34017936706542967,
+      "asr_compression_ratio": 1.6596858638743455,
+      "needs_review": true,
+      "speaker_confidence": 0.5803,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 287.02000000000004,
+      "end": 288.40000000000003,
+      "text": "You wouldn't have done that.",
+      "speaker": "Unidentified speaker 2",
+      "source_track": "R14",
+      "source_start": 287.02000000000004,
+      "confidence": -0.34017936706542967,
+      "asr_compression_ratio": 1.6596858638743455,
+      "needs_review": true,
+      "speaker_confidence": 0.9729,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 288.40000000000003,
+      "end": 290.78000000000003,
+      "text": "Not I wouldn't done that.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 288.40000000000003,
+      "confidence": -0.34017936706542967,
+      "asr_compression_ratio": 1.6596858638743455,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 290.78000000000003,
+      "end": 297.06,
+      "text": "I was too young for that. I was older, older boys.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 290.78000000000003,
+      "confidence": -0.34017936706542967,
+      "asr_compression_ratio": 1.6596858638743455,
+      "needs_review": true,
+      "speaker_confidence": 0.924,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 297.06,
+      "end": 299.46000000000004,
+      "text": "I was not considered yet",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 297.06,
+      "confidence": -0.34017936706542967,
+      "asr_compression_ratio": 1.6596858638743455,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 299.46000000000004,
+      "end": 302.46000000000004,
+      "text": "this category what those boys did.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 299.46000000000004,
+      "confidence": -0.34017936706542967,
+      "asr_compression_ratio": 1.6596858638743455,
+      "needs_review": true,
+      "speaker_confidence": 0.9381,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 302.46000000000004,
+      "end": 306.76,
+      "text": "I didn't eat no chaza, I didn't smoke no cigarettes.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 302.46000000000004,
+      "confidence": -0.34017936706542967,
+      "asr_compression_ratio": 1.6596858638743455,
+      "needs_review": true,
+      "speaker_confidence": 0.9197,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 306.76,
+      "end": 309.26,
+      "text": "Like",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 306.76,
+      "confidence": -0.34017936706542967,
+      "asr_compression_ratio": 1.6596858638743455,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 309.26,
+      "end": 317.26,
+      "text": "He heard of Moshe Nader, a Jewish writer, he used to write in Freiheit and sometimes in Tuk and Fawaz.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 309.26,
+      "confidence": -0.4819722587679639,
+      "asr_compression_ratio": 1.4566473988439306,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 317.26,
+      "end": 327.26,
+      "text": "He wrote a story in the show that on the marionette, in Dahl's play, he made a show.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 317.26,
+      "confidence": -0.4819722587679639,
+      "asr_compression_ratio": 1.4566473988439306,
+      "needs_review": true,
+      "speaker_confidence": 0.9604,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 327.26,
+      "end": 336.26,
+      "text": "So once a religious man, like a rabbi, died and a Pekorist died.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 327.26,
+      "confidence": -0.4819722587679639,
+      "asr_compression_ratio": 1.4566473988439306,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 336.26,
+      "end": 339.2,
+      "text": "They came on the other world, the Pekoras.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 336.26,
+      "confidence": -0.35263910958933276,
+      "asr_compression_ratio": 1.6325301204819278,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 339.4,
+      "end": 344.98,
+      "text": "They come to the Gneiden, the heaven.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 339.4,
+      "confidence": -0.35263910958933276,
+      "asr_compression_ratio": 1.6325301204819278,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 346.96,
+      "end": 350.06,
+      "text": "And the angel asked the Pekoras,",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 346.96,
+      "confidence": -0.35263910958933276,
+      "asr_compression_ratio": 1.6325301204819278,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 350.38,
+      "end": 353.58,
+      "text": "what did you do on the other world?",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 350.38,
+      "confidence": -0.35263910958933276,
+      "asr_compression_ratio": 1.6325301204819278,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 354.44,
+      "end": 356.26,
+      "text": "He says he played cards.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 354.44,
+      "confidence": -0.35263910958933276,
+      "asr_compression_ratio": 1.6325301204819278,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 356.48,
+      "end": 359.08,
+      "text": "He went out to every time a different woman.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 356.48,
+      "confidence": -0.35263910958933276,
+      "asr_compression_ratio": 1.6325301204819278,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 359.28,
+      "end": 363.65999999999997,
+      "text": "He had a good time in the saloons and played cards.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 359.28,
+      "confidence": -0.35263910958933276,
+      "asr_compression_ratio": 1.6325301204819278,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 363.66,
+      "end": 366.76000000000005,
+      "text": "He said, you belong in heaven.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 363.66,
+      "confidence": -0.5258493947458791,
+      "asr_compression_ratio": 1.563953488372093,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 368.26000000000005,
+      "end": 369.88000000000005,
+      "text": "And yes, that time the rabbi,",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 368.26000000000005,
+      "confidence": -0.5258493947458791,
+      "asr_compression_ratio": 1.563953488372093,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 370.46000000000004,
+      "end": 372.64000000000004,
+      "text": "he says,",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 370.46000000000004,
+      "confidence": -0.5258493947458791,
+      "asr_compression_ratio": 1.563953488372093,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 373.82000000000005,
+      "end": 374.70000000000005,
+      "text": "he had an ice cream,",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 373.82000000000005,
+      "confidence": -0.5258493947458791,
+      "asr_compression_ratio": 1.563953488372093,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 375.28000000000003,
+      "end": 376.48,
+      "text": "he lived with his own wife.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 375.28000000000003,
+      "confidence": -0.5258493947458791,
+      "asr_compression_ratio": 1.563953488372093,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 378.28000000000003,
+      "end": 380.68,
+      "text": "He says, you didn't know how to live.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 378.28000000000003,
+      "confidence": -0.5258493947458791,
+      "asr_compression_ratio": 1.563953488372093,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 382.68,
+      "end": 384.78000000000003,
+      "text": "You never lived there, you never lived here.",
+      "speaker": "Unidentified speaker 2",
+      "source_track": "R14",
+      "source_start": 382.68,
+      "confidence": -0.5258493947458791,
+      "asr_compression_ratio": 1.563953488372093,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 386.36,
+      "end": 389.14000000000004,
+      "text": "It was nice, you know,",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 386.36,
+      "confidence": -0.5258493947458791,
+      "asr_compression_ratio": 1.563953488372093,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 389.18,
+      "end": 391.8,
+      "text": "when he shows you the pictures of your rabbi",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 389.18,
+      "confidence": -0.5258493947458791,
+      "asr_compression_ratio": 1.563953488372093,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 391.8,
+      "end": 398.24,
+      "text": "[Automatic transcript unreliable; check audio.]",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 391.8,
+      "confidence": -0.47556738959418404,
+      "asr_compression_ratio": 17.041666666666668,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "probable_asr_repetition",
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 398.24,
+      "end": 399.48,
+      "text": "He fasted.",
+      "speaker": "Multiple speakers",
+      "source_track": "R14",
+      "source_start": 398.24,
+      "confidence": -0.47556738959418404,
+      "asr_compression_ratio": 17.041666666666668,
+      "needs_review": true,
+      "speaker_confidence": 0.5169,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 399.48,
+      "end": 401.0,
+      "text": "[Automatic transcript unreliable; check audio.]",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 399.48,
+      "confidence": -0.47556738959418404,
+      "asr_compression_ratio": 17.041666666666668,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "probable_asr_repetition",
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 401.0,
+      "end": 403.0,
+      "text": "Only his own way.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 401.0,
+      "confidence": -0.47110178772832306,
+      "asr_compression_ratio": 1.4149659863945578,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 405.0,
+      "end": 409.0,
+      "text": "Jewish, that thing sounds much better than English.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 405.0,
+      "confidence": -0.47110178772832306,
+      "asr_compression_ratio": 1.4149659863945578,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 409.0,
+      "end": 412.0,
+      "text": "I'm nice and fast, and I'm well-glued.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 409.0,
+      "confidence": -0.47110178772832306,
+      "asr_compression_ratio": 1.4149659863945578,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 412.0,
+      "end": 414.0,
+      "text": "Yeah, the language is better.",
+      "speaker": "Multiple speakers",
+      "source_track": "R14",
+      "source_start": 412.0,
+      "confidence": -0.47110178772832306,
+      "asr_compression_ratio": 1.4149659863945578,
+      "needs_review": true,
+      "speaker_confidence": 0.5669,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 414.0,
+      "end": 416.0,
+      "text": "The language is better.",
+      "speaker": "Unidentified speaker 2",
+      "source_track": "R14",
+      "source_start": 414.0,
+      "confidence": -0.47110178772832306,
+      "asr_compression_ratio": 1.4149659863945578,
+      "needs_review": true,
+      "speaker_confidence": 0.7358,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 424.0,
+      "end": 426.0,
+      "text": "Well, fellows, are you ready?",
+      "speaker": "Unidentified speaker 2",
+      "source_track": "R14",
+      "source_start": 424.0,
+      "confidence": -0.47110178772832306,
+      "asr_compression_ratio": 1.4149659863945578,
+      "needs_review": true,
+      "speaker_confidence": 0.725,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    },
+    {
+      "start": 426.0,
+      "end": 428.0,
+      "text": "Yeah, let's go.",
+      "speaker": "Unidentified speaker 1",
+      "source_track": "R14",
+      "source_start": 426.0,
+      "confidence": -0.47110178772832306,
+      "asr_compression_ratio": 1.4149659863945578,
+      "needs_review": true,
+      "speaker_confidence": 1.0,
+      "review_reasons": [
+        "speaker_unidentified"
+      ]
+    }
+  ]
+}

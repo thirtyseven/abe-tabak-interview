@@ -6,16 +6,42 @@ reader from `tapes/`.
 
 ## Main stages
 
-1. `transcribe_collection.py` runs Whisper large-v3-turbo with word timestamps.
+1. `transcribe_collection.py` runs the initial Whisper large-v3-turbo pass.
+   `transcribe_remaining_large.py` runs the full Whisper large-v3 model for
+   Tapes 3–9, without previous-text conditioning or word timestamps.
 2. `benchmark_yiddish.py` compares a Yiddish-focused Whisper model on a sample.
-3. `diarize_tape1.py` runs Pyannote Community-1 speaker diarization.
-4. `tag_tape1_segments.py` aligns diarization with transcript passages.
+3. `diarize_tape1.py` and `diarize_remaining_tapes.py` run Pyannote Community-1
+   speaker diarization.
+4. `align_diarization.py` aligns turns with transcript passages and collapses
+   obvious recognition loops into review markers.
 5. `import_family_corrections.py` validates and merges an exported family-review
    batch into the canonical transcript.
 6. `build_reader.py` builds a reader from recording configuration and canonical
    transcript data. `build_tape1_reader.py` remains a compatible Tape 1 command.
 7. `upload_private_youtube.py` uploads an archival video as private through the
    YouTube Data API.
+
+## Rebuild transcript drafts for Tapes 3–9
+
+The initial Whisper large-v3-turbo results had repeated words and excessive
+ellipsis fragments. Rebuild the private ASR working files from the source audio,
+then align them with the saved speaker turns and export the review drafts:
+
+```sh
+python3 pipeline/transcribe_remaining_large.py "/path/to/Abe Tabak tapes" pipeline/output/transcripts-large
+python3 pipeline/diarize_remaining_tapes.py "/path/to/Abe Tabak tapes" pipeline/output/diarization
+python3 pipeline/build_remaining_transcripts.py \
+  "/path/to/Abe Tabak tapes" \
+  pipeline/output/transcripts-large \
+  pipeline/output/diarization .
+```
+
+The ASR rerun uses cached `mlx-community/whisper-large-v3-mlx` weights. The
+diarizer uses `pyannote/speaker-diarization-community-1`. The builder aligns
+its clusters without guessing identities, marks low-confidence passages, and
+replaces clear repeated-recognition runs with audio-check markers. Its readable
+text exports group nearby turns into timestamped paragraphs; canonical JSON
+retains passage timing. These drafts still require family listening and review.
 
 ## Rebuild readers
 
