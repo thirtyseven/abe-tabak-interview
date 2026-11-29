@@ -17,6 +17,9 @@ def esc(value):
 
 
 def build(number):
+    collection = json.loads((ROOT / "site" / "collection.json").read_text())
+    if number not in collection["upcoming"]["numbers"]:
+        raise ValueError(f"Tape {number} has a published audio reader; refusing to replace it with a transcript preview")
     transcript = json.loads((ROOT / "transcripts" / f"tape-{number}.json").read_text())
     rows = transcript["segments"]
     if not rows:
@@ -85,5 +88,6 @@ def build(number):
 
 
 if __name__ == "__main__":
-    for tape in range(3, 10):
+    collection = json.loads((ROOT / "site" / "collection.json").read_text())
+    for tape in collection["upcoming"]["numbers"]:
         build(tape)

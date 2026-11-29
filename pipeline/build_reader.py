@@ -9,6 +9,7 @@ import hashlib
 import html
 import json
 import os
+import re
 from pathlib import Path
 from string import Template
 
@@ -62,12 +63,14 @@ def render_rows(rows, chapters):
     return "".join(article)
 
 
-def build(config_path, output_override=None):
+def build(config_path, output_override=None, preview=False):
     config_path = config_path.resolve()
     config = json.loads(config_path.read_text())
     for field in ("title", "eyebrow", "heading", "description", "notice", "media_title", "media_id", "speakers", "chapters", "annotations", "storage_key", "player_size_key", "export_recording", "export_filename", "transcript"):
         if field not in config:
             raise ValueError(f"Missing recording configuration: {field}")
+    if not isinstance(config["media_id"], str) or not re.fullmatch(r"[A-Za-z0-9_-]{11}", config["media_id"]):
+        raise ValueError("Reader needs a published YouTube media ID before it can be built")
     transcript_path = (config_path.parent / config["transcript"]).resolve()
     transcript = json.loads(transcript_path.read_text())
     rows = transcript["segments"]
@@ -79,6 +82,8 @@ def build(config_path, output_override=None):
         output = (config_path.parent / config["output"]).resolve()
     else:
         raise ValueError("Pass --output or set output in recording configuration")
+    if preview and (not output_override or output == ROOT / "index.html" or ROOT / "tapes" in output.parents):
+        raise ValueError("Preview output must be an explicit path outside the published site")
     output.parent.mkdir(parents=True, exist_ok=True)
     collection = json.loads((ROOT / "site" / "collection.json").read_text())
     published = []
@@ -92,15 +97,15 @@ def build(config_path, output_override=None):
             published.append((int(record["number"]), candidate_output))
     published.sort()
     current_number = next((number for number, page_path in published if page_path == output), None)
-    if current_number is None:
+    if current_number is None and not preview:
         raise ValueError("Reader config is not listed as a published tape in site/collection.json")
-    current_index = next(index for index, (number, _) in enumerate(published) if number == current_number)
+    current_index = next((index for index, (number, _) in enumerate(published) if number == current_number), None)
     collection_nav = [f'<a href="{escaped(Path(os.path.relpath(ROOT / "index.html", output.parent)).as_posix())}">All tapes</a>']
-    if current_index:
+    if current_index is not None and current_index:
         number, page_path = published[current_index - 1]
         href = Path(os.path.relpath(page_path.parent / "index.html", output.parent)).as_posix()
         collection_nav.append(f'<a rel="prev" href="{escaped(href)}">← Tape {number}</a>')
-    if current_index + 1 < len(published):
+    if current_index is not None and current_index + 1 < len(published):
         number, page_path = published[current_index + 1]
         href = Path(os.path.relpath(page_path.parent / "index.html", output.parent)).as_posix()
         collection_nav.append(f'<a rel="next" href="{escaped(href)}">Tape {number} →</a>')
@@ -133,5 +138,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("config", type=Path, nargs="?", default=ROOT / "recordings" / "tape-1.json")
     parser.add_argument("--output", type=Path, help="Override the configured output path")
+    parser.add_argument("--preview", action="store_true", help="Render an unpublished config to an explicit local output path")
     args = parser.parse_args()
-    build(args.config, args.output)
+    build(args.config, args.output, args.preview)

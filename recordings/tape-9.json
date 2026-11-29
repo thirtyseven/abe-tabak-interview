@@ -1,0 +1,45 @@
+{
+  "title": "Abe Tabak tapes · Tape 9 working transcript",
+  "eyebrow": "Family oral history · working transcript",
+  "heading": "Abe Tabak tapes",
+  "description": "Tape 9 · Abe Tabak and family · 00:07:10",
+  "notice": "This is a working transcript prepared for family review. Speaker identities and uncertain words still need listening checks. Passages marked Check audio are especially uncertain.",
+  "media_title": "The Abe Tabak Tapes — Tape 9",
+  "media_id": "653_l8Tyjhk",
+  "speakers": [
+    "Abe",
+    "Bella",
+    "Nina",
+    "Len",
+    "Dan",
+    "Multiple speakers",
+    "Unidentified speaker 1",
+    "Unidentified speaker 2"
+  ],
+  "chapters": [
+    {
+      "start": 0,
+      "title": "Beginning of recording"
+    }
+  ],
+  "annotations": [
+    {
+      "title": "Working status",
+      "text": "This transcript is an automatic draft with context corrections. Publication enables family correction; it does not mean the tape has been family reviewed."
+    },
+    {
+      "title": "Speakers",
+      "text": "Speaker clusters remain unidentified unless a family member has confirmed a voice. Use the correction controls to propose an identity at a known timestamp."
+    },
+    {
+      "title": "Language",
+      "text": "Clear Yiddish and Hebrew expressions within English speech appear in italics. Uncertain machine readings remain marked for review rather than silently normalized."
+    }
+  ],
+  "storage_key": "abe-tabak-tape9-corrections-v1",
+  "player_size_key": "abe-tabak-tape9-player-size-v1",
+  "export_recording": "Tape 9",
+  "export_filename": "Abe_Tabak_Tape_9_family_corrections.json",
+  "transcript": "../transcripts/tape-9.json",
+  "output": "../tapes/tape-9/index.html"
+}

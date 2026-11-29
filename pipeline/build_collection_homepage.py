@@ -11,6 +11,7 @@ from string import Template
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "site" / "collection.json"
 TEMPLATE = ROOT / "site" / "collection_template.html"
+UPCOMING_TEMPLATE = ROOT / "site" / "upcoming_template.html"
 OUTPUT = ROOT / "index.html"
 STATUS_FIELDS = ("asr", "speakers", "publication", "family_review")
 STATUS_LABELS = ("ASR", "Speakers", "Reader", "Family review")
@@ -48,7 +49,8 @@ def build():
     numbers = [record["number"] for record in featured if record.get("art") == "audio"] + upcoming["numbers"]
     if sorted(numbers) != list(range(1, 10)) or sum(record.get("art") == "video" for record in featured) != 1:
         raise ValueError("Collection must include the original video and each tape exactly once")
-    for record in (*featured, upcoming):
+    status_records = [*featured, *([upcoming] if upcoming["numbers"] else [])]
+    for record in status_records:
         for field in STATUS_FIELDS:
             if not record.get(field):
                 raise ValueError(f"Missing {field} status")
@@ -88,8 +90,13 @@ def build():
     for number in upcoming["numbers"]:
         if not (ROOT / "tapes" / f"tape-{number}" / "index.html").is_file():
             raise ValueError(f"Tape {number} transcript page is missing")
-    upcoming_title = f'Tapes {min(upcoming["numbers"])}–{max(upcoming["numbers"])}'
-    page = Template(TEMPLATE.read_text()).substitute(featured="".join(cards), upcoming_rows=rows, upcoming_title=upcoming_title)
+    upcoming_section = ""
+    if upcoming["numbers"]:
+        upcoming_title = f'Tapes {min(upcoming["numbers"])}–{max(upcoming["numbers"])}'
+        upcoming_section = Template(UPCOMING_TEMPLATE.read_text()).substitute(
+            upcoming_rows=rows, upcoming_title=upcoming_title
+        )
+    page = Template(TEMPLATE.read_text()).substitute(featured="".join(cards), upcoming_section=upcoming_section)
     OUTPUT.write_text(page)
     print(f"Wrote {OUTPUT} (original interview and Tapes 1–9)")
 

@@ -5,7 +5,7 @@
   "description": "A short synthetic transcript",
   "notice": "Synthetic passages for checking the shared reader build.",
   "media_title": "Fixture player",
-  "media_id": "fixture-media-id",
+  "media_id": "fixture1234",
   "speakers": ["Narrator", "Guest", "Unclear speaker"],
   "chapters": [
     {"start": 0, "title": "Opening"},

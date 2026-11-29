@@ -5,15 +5,21 @@ This repository preserves, transcribes, and annotates two related collections:
 - the July 1988 family-reunion video in which Abraham “Abe” Tabak discusses his early life in Krasnobród, Poland; and
 - nine later audio tapes of conversations among Abe, Bella (Rita), Nina, Len, and occasionally Dan.
 
-The public Tape 1 and 2 readers combine synchronized media and transcripts with a family-correction interface. Tapes 3–9 have browser-readable transcript drafts while their audio readers are being prepared. All transcripts remain working historical documents, with uncertain language marked for review.
+All nine numbered tapes have browser readers that pair audio with synchronized working transcripts and a family-correction interface. The transcripts remain working historical documents, with uncertain language marked for review.
 
 ## Read and review
 
 - [Collection homepage](https://thirtyseven.github.io/abe-tabak-interview/)
 - [Original July 1988 family video](https://thirtyseven.github.io/abe-tabak-interview/Abe_Tabak_interview.html)
-- [Tape 1 working transcript](https://thirtyseven.github.io/abe-tabak-interview/tapes/tape-1/)
-- [Tape 2 working transcript](https://thirtyseven.github.io/abe-tabak-interview/tapes/tape-2/)
-- [Tapes 3–9 transcript drafts](https://thirtyseven.github.io/abe-tabak-interview/#upcoming-title)
+- [Tape 1 reader](https://thirtyseven.github.io/abe-tabak-interview/tapes/tape-1/)
+- [Tape 2 reader](https://thirtyseven.github.io/abe-tabak-interview/tapes/tape-2/)
+- [Tape 3 reader](https://thirtyseven.github.io/abe-tabak-interview/tapes/tape-3/)
+- [Tape 4 reader](https://thirtyseven.github.io/abe-tabak-interview/tapes/tape-4/)
+- [Tape 5 reader](https://thirtyseven.github.io/abe-tabak-interview/tapes/tape-5/)
+- [Tape 6 reader](https://thirtyseven.github.io/abe-tabak-interview/tapes/tape-6/)
+- [Tape 7 reader](https://thirtyseven.github.io/abe-tabak-interview/tapes/tape-7/)
+- [Tape 8 reader](https://thirtyseven.github.io/abe-tabak-interview/tapes/tape-8/)
+- [Tape 9 reader](https://thirtyseven.github.io/abe-tabak-interview/tapes/tape-9/)
 - [Open work and feature requests](https://github.com/thirtyseven/abe-tabak-interview/issues)
 
 ## Current status
@@ -27,7 +33,7 @@ The source collection contains 14 audio files because some numbered tapes have m
 
 ## How family review works
 
-1. Open the Tape 1 or 2 reader and choose **Correct or annotate** beside a passage.
+1. Open any tape reader and choose **Correct or annotate** beside a passage.
 2. Correct the speaker or transcript and add an optional family note. The text editor includes clickable Polish place names that insert at the cursor. Changes remain in that browser's local storage.
 3. Use **Export transcript for Word (.rtf)** to download the latest transcript, including corrections saved in that browser, for reading or editing in Microsoft Word. Use **Export corrections (.json)** periodically and keep the downloaded file to share corrections with the repository maintainer.
 4. Send the correction export (.json) to the repository maintainer. The import script validates it, merges it into the canonical transcript, rebuilds the page, and publishes the result.
@@ -40,8 +46,7 @@ Exports are cumulative, so review can happen across many short sessions. Importi
   preserves the original 1988 video reader; the root transcript files accompany it.
 - `site/` contains the homepage source data, template, stylesheet, and existing
   interview still used on the homepage.
-- `tapes/` contains the published readers and downloadable draft transcripts.
-  Tapes 3–9 also have generated browser transcript pages without audio playback.
+- `tapes/` contains the published audio readers and downloadable draft transcripts.
 - `transcripts/` contains canonical structured transcript data.
 - `recordings/` contains per-recording reader configuration, including media IDs,
   chapters, speaker choices, and browser storage keys.

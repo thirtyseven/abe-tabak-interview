@@ -18,8 +18,9 @@ reader from `tapes/`.
    batch into the canonical transcript.
 6. `build_reader.py` builds a reader from recording configuration and canonical
    transcript data. `build_tape1_reader.py` remains a compatible Tape 1 command.
-7. `upload_private_youtube.py` uploads an archival video as private through the
-   YouTube Data API.
+7. `prepare_review_videos.py` wraps each Tape 3–9 audio file in an MP4 with the
+   archive still; `upload_private_youtube.py` uploads those review videos as
+   private through the YouTube Data API.
 
 ## Rebuild transcript drafts for Tapes 3–9
 
@@ -53,8 +54,20 @@ In the priestly discussion, `kohen`/`kohanim` denote the religious status;
 `Cohen` and `Cohn` are retained when the speakers discuss surnames.
 The Markdown pass italicizes clearly identified non-English terms while leaving
 proper names and uncertain machine readings alone. The preview builder creates
-browser pages for Tapes 3–9 from canonical JSON. These pages display the
-transcript and review flags; they do not contain audio players.
+browser pages only for tapes still listed under `upcoming` in
+`site/collection.json`. These pages display the transcript and review flags;
+they do not contain audio players and cannot replace a published audio reader.
+
+## Prepare review audio
+
+Run `python3 pipeline/prepare_review_videos.py "/path/to/Abe Tabak tapes"` to
+create the seven MP4 review videos in ignored `pipeline/output/review-videos/`.
+The script copies the AAC audio, adds a still image, and verifies each output's
+codecs and duration. Keep both source audio and generated videos out of Git.
+Upload through `upload_private_youtube.py` only with the owner's authorization.
+The script starts every upload as private; the owner changes visibility to
+unlisted before a public reader can play its embed. Copy the resulting video ID
+into the tape's recording config, then build and publish the reader.
 
 ## Rebuild readers
 
@@ -62,14 +75,15 @@ From the repository root:
 
 ```sh
 python3 pipeline/build_reader.py recordings/tape-1.json
-python3 pipeline/build_reader.py pipeline/fixtures/recording.json --output work/reader-fixture/index.html
+python3 pipeline/build_reader.py pipeline/fixtures/recording.json --preview --output work/reader-fixture/index.html
 ```
 
 The first command reads `transcripts/tape-1.json` and writes the published
 `tapes/tape-1/index.html`. The second builds a small synthetic recording in an
 ignored working directory, proving that the same template and assets accept a
 different media ID, speaker list, chapters, transcript, and storage key. The
-fixture media ID is deliberately not a real video. To add another recording,
+fixture media ID is deliberately not a real video. `--preview` requires an
+explicit output outside the published site. To add another recording,
 create a config following `recordings/tape-1.json`, point `transcript` at its
 canonical JSON, and set its published `output` path. Paths in a config are
 relative to that config file. `--output` overrides the configured output.
@@ -85,7 +99,7 @@ existing browser corrections and export files continue to work.
 ## Rebuild the collection homepage
 
 From the repository root, run `python3 pipeline/build_collection_homepage.py`
-after building the tape readers and transcript preview pages.
+after building the tape readers and any remaining transcript preview pages.
 It reads `site/collection.json` and `site/collection_template.html`, then writes
 the published root `index.html`. The homepage stylesheet and the original
 interview still are in `site/`. The original video reader remains unchanged at

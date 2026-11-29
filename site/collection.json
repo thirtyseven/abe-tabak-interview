@@ -1,18 +1,6 @@
 {
   "upcoming": {
-    "numbers": [
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9
-    ],
-    "asr": "Working draft",
-    "speakers": "Names not yet reviewed",
-    "publication": "Transcript online; audio pending",
-    "family_review": "Not started"
+    "numbers": []
   },
   "featured": [
     {
@@ -54,6 +42,104 @@
       "art": "audio",
       "number": 2,
       "duration": "00:58:03"
+    },
+    {
+      "label": "Tape 3",
+      "period": "Later family conversations · audio",
+      "title": "Tape 3",
+      "summary": "Continue listening with a synchronized working transcript. Speaker identities and uncertain passages remain open to family correction.",
+      "recording_config": "recordings/tape-3.json",
+      "asr": "Working draft",
+      "speakers": "Voice clusters unidentified",
+      "publication": "Working reader published",
+      "family_review": "Not started",
+      "art": "audio",
+      "number": 3,
+      "duration": "00:46:33"
+    },
+    {
+      "label": "Tape 4",
+      "period": "Later family conversations · audio",
+      "title": "Tape 4",
+      "summary": "Continue listening with a synchronized working transcript. Speaker identities and uncertain passages remain open to family correction.",
+      "recording_config": "recordings/tape-4.json",
+      "asr": "Working draft",
+      "speakers": "Voice clusters unidentified",
+      "publication": "Working reader published",
+      "family_review": "Not started",
+      "art": "audio",
+      "number": 4,
+      "duration": "00:46:25"
+    },
+    {
+      "label": "Tape 5",
+      "period": "Later family conversations · audio",
+      "title": "Tape 5",
+      "summary": "Continue listening with a synchronized working transcript. Speaker identities and uncertain passages remain open to family correction.",
+      "recording_config": "recordings/tape-5.json",
+      "asr": "Working draft",
+      "speakers": "Voice clusters unidentified",
+      "publication": "Working reader published",
+      "family_review": "Not started",
+      "art": "audio",
+      "number": 5,
+      "duration": "01:01:58"
+    },
+    {
+      "label": "Tape 6",
+      "period": "Later family conversations · audio",
+      "title": "Tape 6",
+      "summary": "Continue listening with a synchronized working transcript. Speaker identities and uncertain passages remain open to family correction.",
+      "recording_config": "recordings/tape-6.json",
+      "asr": "Working draft",
+      "speakers": "Voice clusters unidentified",
+      "publication": "Working reader published",
+      "family_review": "Not started",
+      "art": "audio",
+      "number": 6,
+      "duration": "01:07:11"
+    },
+    {
+      "label": "Tape 7",
+      "period": "Later family conversations · audio",
+      "title": "Tape 7",
+      "summary": "Continue listening with a synchronized working transcript. Speaker identities and uncertain passages remain open to family correction.",
+      "recording_config": "recordings/tape-7.json",
+      "asr": "Working draft",
+      "speakers": "Voice clusters unidentified",
+      "publication": "Working reader published",
+      "family_review": "Not started",
+      "art": "audio",
+      "number": 7,
+      "duration": "01:07:27"
+    },
+    {
+      "label": "Tape 8",
+      "period": "Later family conversations · audio",
+      "title": "Tape 8",
+      "summary": "Continue listening with a synchronized working transcript. Speaker identities and uncertain passages remain open to family correction.",
+      "recording_config": "recordings/tape-8.json",
+      "asr": "Working draft",
+      "speakers": "Voice clusters unidentified",
+      "publication": "Working reader published",
+      "family_review": "Not started",
+      "art": "audio",
+      "number": 8,
+      "duration": "00:50:00"
+    },
+    {
+      "label": "Tape 9",
+      "period": "Later family conversations · audio",
+      "title": "Tape 9",
+      "summary": "Continue listening with a synchronized working transcript. Speaker identities and uncertain passages remain open to family correction.",
+      "recording_config": "recordings/tape-9.json",
+      "asr": "Working draft",
+      "speakers": "Voice clusters unidentified",
+      "publication": "Working reader published",
+      "family_review": "Not started",
+      "art": "audio",
+      "number": 9,
+      "duration": "00:07:10"
     }
   ]
 }

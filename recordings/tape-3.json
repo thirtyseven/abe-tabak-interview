@@ -1,0 +1,62 @@
+{
+  "title": "Abe Tabak tapes · Tape 3 working transcript",
+  "eyebrow": "Family oral history · working transcript",
+  "heading": "Abe Tabak tapes",
+  "description": "Tape 3 · Abe Tabak and family · 00:46:33",
+  "notice": "This is a working transcript prepared for family review. Speaker identities and uncertain words still need listening checks. Passages marked Check audio are especially uncertain.",
+  "media_title": "The Abe Tabak Tapes — Tape 3",
+  "media_id": "i4RCvd9xs9s",
+  "speakers": [
+    "Abe",
+    "Bella",
+    "Nina",
+    "Len",
+    "Dan",
+    "Multiple speakers",
+    "Unclear speaker",
+    "Unidentified speaker 1",
+    "Unidentified speaker 2"
+  ],
+  "chapters": [
+    {
+      "start": 0,
+      "title": "Beginning of recording"
+    },
+    {
+      "start": 600,
+      "title": "10 minutes in"
+    },
+    {
+      "start": 1200,
+      "title": "20 minutes in"
+    },
+    {
+      "start": 1800,
+      "title": "30 minutes in"
+    },
+    {
+      "start": 2400,
+      "title": "40 minutes in"
+    }
+  ],
+  "annotations": [
+    {
+      "title": "Working status",
+      "text": "This transcript is an automatic draft with context corrections. Publication enables family correction; it does not mean the tape has been family reviewed."
+    },
+    {
+      "title": "Speakers",
+      "text": "Speaker clusters remain unidentified unless a family member has confirmed a voice. Use the correction controls to propose an identity at a known timestamp."
+    },
+    {
+      "title": "Language",
+      "text": "Clear Yiddish and Hebrew expressions within English speech appear in italics. Uncertain machine readings remain marked for review rather than silently normalized."
+    }
+  ],
+  "storage_key": "abe-tabak-tape3-corrections-v1",
+  "player_size_key": "abe-tabak-tape3-player-size-v1",
+  "export_recording": "Tape 3",
+  "export_filename": "Abe_Tabak_Tape_3_family_corrections.json",
+  "transcript": "../transcripts/tape-3.json",
+  "output": "../tapes/tape-3/index.html"
+}
