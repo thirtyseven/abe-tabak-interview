@@ -243,7 +243,7 @@ function rtfText(value) {
   }
   return out;
 }
-document.getElementById("exportTranscript").onclick = () => {
+function exportTranscript(includeTimestamps) {
   const parts = ["{\\rtf1\\ansi\\deff0\\uc1{\\fonttbl{\\f0 Calibri;}}\\f0\\fs22"];
   const title = document.querySelector("h1").textContent.trim() + " — " +
     config.export_recording;
@@ -255,7 +255,8 @@ document.getElementById("exportTranscript").onclick = () => {
     let turn = null;
     const writeTurn = () => {
       if (!turn) return;
-      parts.push("\\i " + rtfText(turn.timestamp) + "\\i0  \\b " +
+      if (includeTimestamps) parts.push("\\i " + rtfText(turn.timestamp) + "\\i0  ");
+      parts.push("\\b " +
         rtfText(turn.speaker) + "\\b0 " + rtfText(turn.text.join(" ")) + "\\par");
       turn = null;
     };
@@ -288,10 +289,15 @@ document.getElementById("exportTranscript").onclick = () => {
   const blob = new Blob([parts.join("")], { type: "application/rtf" });
   const url = URL.createObjectURL(blob), a = document.createElement("a");
   a.href = url;
-  a.download = config.export_filename.replace("_family_corrections.json", "_transcript.rtf");
+  const suffix = includeTimestamps ? "_transcript.rtf" : "_transcript_no_timestamps.rtf";
+  a.download = config.export_filename.replace("_family_corrections.json", suffix);
   a.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
-};
+}
+document.getElementById("exportTranscript").onclick = () => exportTranscript(true);
+document.getElementById("exportTranscriptWithoutTimestamps")?.addEventListener(
+  "click", () => exportTranscript(false),
+);
 document.getElementById("importEdits").onchange = async (event) => {
   const file = event.target.files[0];
   if (!file) return;
