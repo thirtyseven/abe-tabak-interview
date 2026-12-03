@@ -21,31 +21,51 @@
   "chapters": [
     {
       "start": 0,
-      "title": "Shoemakers, recruits, and village work"
+      "title": "Shoemaker stories and village recruits"
     },
     {
-      "start": 600,
-      "title": "Wartime flight and village weddings"
+      "start": 300,
+      "title": "Trench digging and the war"
     },
     {
-      "start": 1200,
-      "title": "Wedding feasts, musicians, and theater"
+      "start": 540,
+      "title": "Evacuation and wartime shelter"
     },
     {
-      "start": 1800,
-      "title": "Traveling theater and family estrangement"
+      "start": 900,
+      "title": "Peasants, antisemitism, and weddings"
+    },
+    {
+      "start": 1080,
+      "title": "Village wedding customs and feasts"
+    },
+    {
+      "start": 1500,
+      "title": "Wedding musicians and traveling theater"
+    },
+    {
+      "start": 1940,
+      "title": "Faith, relatives, and estrangement"
     },
     {
       "start": 2400,
-      "title": "Orphaned children and relatives' treatment"
+      "title": "Orphans and the relatives who cared for them"
     },
     {
-      "start": 3000,
-      "title": "Work in Pennsylvania and marriage customs"
+      "start": 2820,
+      "title": "A returning relative and emigration"
+    },
+    {
+      "start": 3180,
+      "title": "Marriage and divorce customs"
     },
     {
       "start": 3600,
       "title": "Priestly marriage rules and engagements"
+    },
+    {
+      "start": 3900,
+      "title": "Sabbath rules and changing times"
     }
   ],
   "annotations": [

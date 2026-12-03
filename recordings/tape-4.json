@@ -21,23 +21,39 @@
   "chapters": [
     {
       "start": 0,
-      "title": "Illness, surgery, and a childhood home"
+      "title": "Leg illness and Warsaw surgeries"
     },
     {
-      "start": 600,
-      "title": "Musicians and shoemaker relatives"
+      "start": 240,
+      "title": "Family home, songs, and neighbors"
+    },
+    {
+      "start": 540,
+      "title": "Weddings and musicians in the family"
+    },
+    {
+      "start": 960,
+      "title": "Shoemaker relatives and family nicknames"
     },
     {
       "start": 1200,
-      "title": "Family nicknames and aging relatives"
+      "title": "Aging relatives and nursing homes"
     },
     {
-      "start": 1800,
-      "title": "Bathhouses, water, and childhood accidents"
+      "start": 1780,
+      "title": "Friday baths and household washing"
     },
     {
-      "start": 2400,
-      "title": "Childhood mischief and Austrian soldiers"
+      "start": 1980,
+      "title": "Wells, lake water, and swimming"
+    },
+    {
+      "start": 2270,
+      "title": "Wagon accident and childhood mischief"
+    },
+    {
+      "start": 2570,
+      "title": "His father and Austrian soldiers"
     }
   ],
   "annotations": [

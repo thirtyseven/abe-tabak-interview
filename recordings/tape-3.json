@@ -20,23 +20,43 @@
   "chapters": [
     {
       "start": 0,
-      "title": "Engagement, courtship, and the Warsaw visa"
+      "title": "Engagement, the Warsaw visa, and courtship"
     },
     {
-      "start": 600,
-      "title": "Wedding, shoemaking, and passport trouble"
+      "start": 550,
+      "title": "Reconciliation and wedding preparations"
     },
     {
-      "start": 1200,
-      "title": "Married life and village conditions"
+      "start": 760,
+      "title": "Shoemaking partnership and family tension"
+    },
+    {
+      "start": 960,
+      "title": "Passport, draft board, and visa"
+    },
+    {
+      "start": 1180,
+      "title": "Early married life and work"
+    },
+    {
+      "start": 1360,
+      "title": "Housing and sanitation in town"
+    },
+    {
+      "start": 1620,
+      "title": "His father and family ages"
     },
     {
       "start": 1800,
-      "title": "His mother's work and Passover food"
+      "title": "His mother's cooking and business"
     },
     {
-      "start": 2400,
-      "title": "Winter food, ice, and childhood pranks"
+      "start": 2160,
+      "title": "Prayer house memories and Passover"
+    },
+    {
+      "start": 2520,
+      "title": "Winter foods, ice, and childhood pranks"
     }
   ],
   "annotations": [

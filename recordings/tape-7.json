@@ -21,31 +21,55 @@
   "chapters": [
     {
       "start": 0,
-      "title": "Religious belief and the afterlife"
+      "title": "Religion and the afterlife"
     },
     {
-      "start": 600,
-      "title": "Kosher meat and shoe factory work"
+      "start": 480,
+      "title": "Kosher meat and rabbinic judgment"
     },
     {
-      "start": 1200,
-      "title": "Wages, union disputes, and foreman work"
+      "start": 780,
+      "title": "His brother and shoe shop work"
     },
     {
-      "start": 1800,
-      "title": "Factory management and unemployment"
+      "start": 960,
+      "title": "Slipper factory wages and saving"
     },
     {
-      "start": 2400,
-      "title": "Slipper business and hospitalization"
+      "start": 1260,
+      "title": "Union pay cuts and a closing shop"
     },
     {
-      "start": 3000,
-      "title": "Business partners and a shop's closure"
+      "start": 1620,
+      "title": "A foreman job in Springfield"
     },
     {
-      "start": 3600,
-      "title": "A new factory and sales disputes"
+      "start": 1980,
+      "title": "Factory management in New Jersey"
+    },
+    {
+      "start": 2280,
+      "title": "Unemployment and job searches"
+    },
+    {
+      "start": 2500,
+      "title": "Starting a slipper business"
+    },
+    {
+      "start": 2810,
+      "title": "Hospitalization and conflict with partners"
+    },
+    {
+      "start": 3120,
+      "title": "New partners and business losses"
+    },
+    {
+      "start": 3500,
+      "title": "A new factory and its workers"
+    },
+    {
+      "start": 3780,
+      "title": "Sales disputes and a contract"
     }
   ],
   "annotations": [

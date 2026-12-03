@@ -23,23 +23,47 @@
   "chapters": [
     {
       "start": 0,
-      "title": "Factory wages, partners, and wide shoes"
+      "title": "Factory wages and Hamel"
     },
     {
-      "start": 600,
-      "title": "Business disputes and a factory's closure"
+      "start": 360,
+      "title": "Wide shoes and new partners"
     },
     {
-      "start": 1200,
-      "title": "Foreman jobs, debts, and layoffs"
+      "start": 660,
+      "title": "Krasnow, sales, and factory debts"
     },
     {
-      "start": 1800,
-      "title": "Caregiving, union work, and unemployment"
+      "start": 900,
+      "title": "Closing the factory and returning home"
     },
     {
-      "start": 2400,
-      "title": "Family memories and the dybbuk story"
+      "start": 1080,
+      "title": "Foreman jobs and troubled factories"
+    },
+    {
+      "start": 1440,
+      "title": "More foreman work and layoffs"
+    },
+    {
+      "start": 1760,
+      "title": "Caregiving and a union job"
+    },
+    {
+      "start": 1980,
+      "title": "Unemployment hearings and Social Security"
+    },
+    {
+      "start": 2340,
+      "title": "Harry and family memories"
+    },
+    {
+      "start": 2520,
+      "title": "A wedding during an epidemic"
+    },
+    {
+      "start": 2720,
+      "title": "The Dybbuk stage story"
     }
   ],
   "annotations": [
