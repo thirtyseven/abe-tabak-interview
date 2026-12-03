@@ -35,7 +35,7 @@ The source collection contains 14 audio files because some numbered tapes have m
 
 1. Open any tape reader and choose **Correct or annotate** beside a passage.
 2. Correct the speaker or transcript and add an optional family note. The text editor includes clickable Polish place names that insert at the cursor. Changes remain in that browser's local storage.
-3. Choose **Export transcript for Word (.rtf)** or **Export for Word without timestamps (.rtf)**. Both downloads include corrections to the transcript text and speaker names saved in that browser. Use **Export corrections (.json)** periodically and keep the downloaded file to share corrections with the repository maintainer.
+3. Choose **Export transcript for Word (.rtf)** or **Export for Word without timestamps (.rtf)**. Both downloads include transcript and speaker corrections saved in that browser, plus published and browser-saved family notes alongside the relevant passages. Use **Export corrections (.json)** periodically and keep the downloaded file to share corrections with the repository maintainer.
 4. Send the correction export (.json) to the repository maintainer. The import script validates it, merges it into the canonical transcript, rebuilds the page, and publishes the result.
 
 Exports are cumulative, so review can happen across many short sessions. Importing and publishing one batch does not mean that a tape is fully reviewed.

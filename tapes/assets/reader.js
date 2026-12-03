@@ -270,6 +270,17 @@ function exportTranscript(includeTimestamps) {
         writeTurn();
         turn = { timestamp, speaker, text: [passage] };
       }
+
+      const key = row.dataset.key;
+      const publishedNote = originals[key].note.trim();
+      const savedNote = String(corrections[key]?.note ?? "").trim();
+      const familyNotes = new Set([publishedNote, savedNote].filter(Boolean));
+      if (familyNotes.size) {
+        writeTurn();
+        for (const note of familyNotes) {
+          parts.push("\\i Family note:\\i0  " + rtfText(note) + "\\par");
+        }
+      }
     });
     writeTurn();
     parts.push("\\par");
